@@ -449,7 +449,7 @@ done
 # and local-network.ps1 are excluded from the zip on purpose (database passwords,
 # certificate password, signing secrets) and must never be enumerated here as
 # things to sign.
-SHIPPED_PS1="$(unzip -Z1 "$OUT" '*.ps1' 2>/dev/null | sort || true)"
+SHIPPED_PS1="$(unzip -Z1 "$OUT" 2>/dev/null | grep '\.ps1$' | sort || true)"
 N_PS1="$(printf '%s\n' "$SHIPPED_PS1" | grep -c '\.ps1$' || true)"
 [ "$N_PS1" -ge 1 ] || { echo "ERROR: no .ps1 files in the archive. Every council installs with them; a package without them installs nothing."; exit 1; }
 
