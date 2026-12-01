@@ -78,7 +78,7 @@ section('1. The source');
   const mw = read('apps/web/src/MigrationWizard.tsx');
   ok('Before you start opens the implementation guide', /<ImplementationGuide /.test(mw) && /Open the implementation guide/.test(mw));
   ok('…and every step shows its own section of the guide, beside what was there', /<GuideForStep group=\{step\.group\} \/>/.test(mw) && /Export current/.test(mw) && /Import your/.test(mw));
-  const guide = read('apps/web/src/implementationGuide.ts');
+  const guide = read('apps/web/src/implementationGuideData.ts');
   const groups = [...read('apps/api/src/migration/migration-groups.ts').matchAll(/\{ key: '([a-z_]+)', label:/g)].map((m) => m[1]).filter((g) => g !== 'other');
   ok('The guide has a section for every group of steps', groups.length >= 10 && groups.every((g) => guide.includes(`group: '${g}'`)), groups.filter((g) => !guide.includes(`group: '${g}'`)).join(', '));
   ok('…covers each phase, and is printable whole or in part', ['Initiation', 'Discovery', 'Configuration', 'Data migration', 'Testing', 'Training', 'Go-live', 'After go-live'].every((t) => guide.includes(t)) && /Print or save the whole guide as PDF/.test(read('apps/web/src/ImplementationGuide.tsx')) && /Print or save this chapter as PDF/.test(read('apps/web/src/ImplementationGuide.tsx')));
