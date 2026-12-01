@@ -372,6 +372,7 @@ zip -r -q "$OUT" "$FOLDER" \
   -x "$FOLDER/*/.runtime-port" -x "$FOLDER/*/*/.runtime-port" \
   -x "$FOLDER/*/dist/*.map" \
   -x "$FOLDER/*/.expo/*" -x "$FOLDER/apps/mobile/.expo/*" \
+  -x "$FOLDER/.claude/*" -x "$FOLDER/.github/*" -x "$FOLDER/.gitattributes" \
   -x "$FOLDER/apps/mobile/native-build/*" \
   -x "$FOLDER/shots/*" \
   -x "$FOLDER/design/*" \
