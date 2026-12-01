@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { GUIDE, GUIDE_SUBTITLE, GUIDE_TITLE, GuideChapter, GuideSection, guideForGroup, METHOD_SECTION_ID } from './implementationGuide';
+import { GUIDE, GUIDE_SUBTITLE, GUIDE_TITLE, GuideChapter, GuideSection, guideForGroup, METHOD_SECTION_ID } from './implementationGuideData';
 import { brandHex } from './ui';
 import './styles/screens/guide51.css';
 
