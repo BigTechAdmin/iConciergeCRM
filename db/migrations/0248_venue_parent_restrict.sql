@@ -1,0 +1,81 @@
+-- =============================================================================
+-- 0248_venue_parent_restrict.sql
+--
+-- DESTROYED IS DESTROYED, and a venue is not the only record a venue delete
+-- can damage.
+--
+-- -----------------------------------------------------------------------------
+-- THE FAILURE THIS MIGRATION EXISTS TO PREVENT
+-- -----------------------------------------------------------------------------
+-- A council keys the Town Hall twice and deletes the duplicate. The duplicate
+-- is the one the six meeting rooms were hung off. `venue.parent_id` is SET NULL,
+-- so the delete succeeds, and the six rooms quietly become top-level venues.
+--
+-- Nothing anywhere says so. The rooms still exist, still take bookings and still
+-- list, which is exactly why this goes unnoticed: the damage is not a missing
+-- record, it is six records that now say something untrue about themselves. The
+-- master/sub-venue hierarchy is not decoration either. `exclusionSet()` walks
+-- it to work out what a booking ties up, so a room whose parent has been cleared
+-- stops blocking the hall around it, and the hall can be let to a wedding while
+-- a room inside it is let to a committee meeting.
+--
+-- Restoring it is guesswork. There is no record of which master each room used
+-- to belong to, so somebody has to know the buildings.
+--
+-- -----------------------------------------------------------------------------
+-- WHAT CHANGES, AND WHY THIS ONE AND NOT THE OTHERS
+-- -----------------------------------------------------------------------------
+--   property.venue.parent_id   SET NULL -> RESTRICT
+--       A sub-venue is a SEPARATE record about a different space, not a piece of
+--       the venue being deleted, and SET NULL modifies it without being asked.
+--       RESTRICT rather than CASCADE because the rooms are not disposable: a
+--       delete that took six bookable spaces with the hall is the larger version
+--       of the same mistake. The council re-parents or deletes the rooms itself,
+--       deliberately, and then the hall goes.
+--
+-- The service refuses this case too (`VenueService.DELETE_BLOCKERS`), and that
+-- is the layer an officer actually reads, because it names what is in the way
+-- and how many. It is not the layer that has to be right. A guard lives in one
+-- method; the next code path that needs to delete a venue is written by somebody
+-- reading the schema, and the schema currently says the rooms will look after
+-- themselves. This is the line that survives that.
+--
+-- -----------------------------------------------------------------------------
+-- WHAT IS DELIBERATELY LEFT ALONE
+-- -----------------------------------------------------------------------------
+--   property.venue_exclusion (both directions)   stays CASCADE
+--       An exclusion row is a link between two venues and holds nothing but the
+--       pair, so once a venue has legitimately gone the row is unreadable rather
+--       than valuable, and RESTRICT would only force the service to delete the
+--       same rows by hand a line earlier. The real risk is losing the shared-use
+--       configuration SILENTLY, and that is closed in the service, which counts
+--       the spaces sharing availability and refuses until an officer clears the
+--       ticks on the Availability tab themselves.
+--
+--   property.venue_hours, venue_field, venue_fee_value   stay CASCADE
+--       The venue's own settings, in their own rows only because a venue has
+--       several of each, and meaningless without it. They are named in the
+--       confirmation instead, so what goes is stated before the officer answers.
+--
+--   property.venue_booking   stays NO ACTION
+--       Already refuses, and always has. Nothing to close.
+--
+-- -----------------------------------------------------------------------------
+-- SAFE ON A POPULATED DATABASE
+-- -----------------------------------------------------------------------------
+-- The constraint is dropped and re-added over the SAME column pointing at the
+-- SAME table; only the delete action changes. Every existing row therefore
+-- satisfies the new constraint by construction, and there is no possibility of
+-- adding a constraint over data that violates it. Checked against the live
+-- database before writing this: no orphaned `parent_id`, which the existing
+-- foreign key already made impossible.
+--
+-- Added NOT VALID and VALIDATEd separately, as 0243 did, so the scan runs under
+-- SHARE UPDATE EXCLUSIVE and staff keep working through it.
+-- =============================================================================
+
+ALTER TABLE property.venue DROP CONSTRAINT IF EXISTS venue_parent_id_fkey;
+ALTER TABLE property.venue
+  ADD CONSTRAINT venue_parent_id_fkey
+  FOREIGN KEY (parent_id) REFERENCES property.venue(id) ON DELETE RESTRICT NOT VALID;
+ALTER TABLE property.venue VALIDATE CONSTRAINT venue_parent_id_fkey;

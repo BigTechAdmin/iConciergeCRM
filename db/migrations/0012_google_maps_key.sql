@@ -1,0 +1,34 @@
+-- =============================================================================
+-- 0012_google_maps_key.sql
+--
+-- NEUTRALISED. This file used to do two things, and both were wrong to ship:
+--
+--   1. It hard-coded a live Google Maps API key — somebody else's billable
+--      credential — into the product, so EVERY install of LGERP carried it.
+--      /api/config hands the map key to the browser of any staff member who can
+--      open a map-bearing screen, so the key was published to every one of
+--      them, at every council, with no way to rotate or revoke it.
+--   2. It flipped settings.maps.provider to 'google' for every council, so a
+--      fresh install started sending property addresses and map tile requests
+--      to a third party by default. LGERP is delivered to run offline on a
+--      council machine; a default that phones out breaks that promise before
+--      anybody has made a choice about it.
+--
+-- The file's own comment admitted this belonged in a Settings screen "in
+-- production". That screen exists — Administration → GIS Integration, where a
+-- council enters its OWN key and chooses its own provider — so the correct
+-- default here is: do nothing. A council with no key configured gets the
+-- keyless OpenStreetMap basemap, which is the behaviour /api/config already
+-- falls back to.
+--
+-- The body is deliberately left as a no-op rather than the file being deleted:
+-- migrations are tracked by filename, so removing one would make every existing
+-- database look as though it had lost a migration it had already applied.
+--
+-- Installs that ALREADY applied the old version of this file are repaired by
+-- migration 0187, which clears that specific literal key and puts the provider
+-- back to 'osm' — and only where the stored key IS that literal, so a council
+-- that has since entered its own key keeps both the key and its choice.
+-- =============================================================================
+
+SELECT 1;   -- intentionally does nothing

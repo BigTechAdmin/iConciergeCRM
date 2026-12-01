@@ -1,0 +1,6 @@
+/* Build 35: title types and the title fields on a property (TitleTypes.tsx). */
+.lg-title-fields__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--lg-space-2, 8px); margin-bottom: var(--lg-space-2, 8px); }
+.lg-title-fields__readable { font-size: var(--lg-fs-md); margin-bottom: var(--lg-space-2, 8px); }
+.lg-title-types__fieldset { border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); padding: var(--lg-space-2, 8px) var(--lg-space-3, 12px); margin-top: var(--lg-space-3, 12px); }
+.lg-title-types__field-row { display: grid; grid-template-columns: 1fr 1.4fr auto auto; gap: var(--lg-space-2, 8px); align-items: center; margin-bottom: var(--lg-space-2, 8px); }
+.lg-title-types__try { border: 1px dashed var(--lg-line); border-radius: var(--lg-radius, 6px); padding: var(--lg-space-3, 12px); }

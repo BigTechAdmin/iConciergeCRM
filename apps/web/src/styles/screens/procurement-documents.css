@@ -1,0 +1,10 @@
+/* Build 59 (Changes v19): documents linked to a requisition or order, and shown to the approver. */
+.lg-procdocs { margin-top: var(--lg-sp-4); padding-top: var(--lg-sp-3); border-top: 1px solid var(--lg-row-rule); }
+.lg-procdocs__h { margin: 0 0 var(--lg-sp-2); font-size: var(--lg-fs-base); }
+.lg-procdocs__table { margin-bottom: var(--lg-sp-2); }
+.lg-procdocs__find { margin-top: var(--lg-sp-2); padding: var(--lg-sp-3); border: 1px dashed var(--lg-bd); border-radius: 6px; }
+.lg-procdocs__hits { list-style: none; margin: var(--lg-sp-2) 0; padding: 0; border: 1px solid var(--lg-bd); border-radius: 6px; max-height: 240px; overflow: auto; }
+.lg-procdocs__hits > li { display: flex; justify-content: space-between; align-items: center; gap: var(--lg-sp-2); padding: 6px 10px; border-bottom: 1px solid var(--lg-row-rule); }
+.lg-procdocs__typed { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto auto; gap: var(--lg-sp-2); align-items: end; }
+.lg-procreq__rejected { margin-bottom: var(--lg-sp-3); padding: 8px 10px; background: var(--lg-warning-wash); border-left: 3px solid var(--lg-warning-text); border-radius: 4px; }
+.lg-procreq__amend { margin-bottom: var(--lg-sp-3); padding: 8px 10px; background: var(--lg-brand-tint); border-radius: 4px; }

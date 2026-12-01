@@ -1,0 +1,161 @@
+/* =============================================================================
+ * forms55.css: ONE LOOK FOR FORM CONTROLS (build 55, Gloria's styling fixes).
+ *
+ * The screenshots of the Requisition form, the Venues & Fields dashboard and
+ * the Service Requests settings had the same few faults in different places:
+ * boxes of different heights, a monospace face in some fields, checkboxes of
+ * different sizes in the browser's own blue, labels wrapping so the boxes beside
+ * them started in different places, and a submitted record whose lines still
+ * looked editable. They are fixed here, once, for every screen:
+ *
+ *   1. One font and one height for every input and select.
+ *   2. One checkbox: same size, gap, alignment and colour everywhere.
+ *   3. One read-only style for every input, select, textarea and line grid
+ *      when a record cannot be changed, and edit actions hidden, not greyed.
+ *   4. One form row (FormRow.tsx): a label column that does not wrap and the
+ *      controls in a set grid.
+ *   5. The content area fills the window, so nothing ends in a grey band.
+ *
+ * Imported from main.tsx straight after states.css. Screen stylesheets come
+ * later in the cascade, so the rules that must win over a screen's own class
+ * are written with a pseudo-class or an element (more specific), and the font
+ * rule is !important because "no monospace in a form field" has no exceptions.
+ * ===========================================================================*/
+
+/* ---- 1. One font, one height ---------------------------------------------- */
+input, select, textarea, button { font-family: var(--lg-font) !important; }
+/* Digits that should line up get tabular figures, not a typewriter face. */
+input[type="number"], input[inputmode="numeric"], input[inputmode="decimal"], .lg-tabular-input { font-variant-numeric: tabular-nums; }
+input.lg-input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]),
+select.lg-input { min-height: var(--lg-control-h); }
+/* A register's filter row stays compact: it is a toolbar, not a form. */
+.lg-gridwrap thead .lg-input { min-height: 0; }
+
+/* ---- 2. One checkbox ------------------------------------------------------- */
+input[type="checkbox"] {
+  width: var(--lg-check-size);
+  height: var(--lg-check-size);
+  accent-color: var(--lg-brand);
+  flex: 0 0 auto;
+  vertical-align: middle;
+}
+/* The Check component (FormRow.tsx): box, then words, an 8px gap, the box level
+   with the FIRST line so wrapped lines indent under the words, not the box. */
+.lg-check {
+  display: grid;
+  grid-template-columns: var(--lg-check-size) minmax(0, 1fr);
+  column-gap: var(--lg-check-gap);
+  align-items: start;
+  font-size: var(--lg-fs-md);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--lg-ink);
+  cursor: pointer;
+  margin: 0;
+}
+.lg-check > input[type="checkbox"] { margin: calc((1.45em - var(--lg-check-size)) / 2) 0 0; }
+.lg-check__text { min-width: 0; }
+.lg-check__hint { display: block; font-size: var(--lg-fs-sm); color: var(--lg-mut); }
+.lg-check + .lg-check { margin-top: var(--lg-sp-2); }
+.lg-check:has(> input:disabled) { cursor: not-allowed; color: var(--lg-disabled-ink); }
+/* The same alignment for the many existing "checkbox then words" labels that are
+   drawn as a flex row: the box keeps its size and sits on the first line. */
+label.lg-flex:not(.lg-items-center):has(> input[type="checkbox"]:first-child) { align-items: flex-start; gap: var(--lg-check-gap); }
+label.lg-flex:not(.lg-items-center) > input[type="checkbox"]:first-child { margin: calc((1.45em - var(--lg-check-size)) / 2) 0 0; }
+
+/* ---- 3. One read-only style ------------------------------------------------ */
+:is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="color"]):not([type="hidden"]), select, textarea):disabled,
+:is(input:not([type="checkbox"]):not([type="radio"]), textarea)[readonly].lg-readonly {
+  background: var(--lg-disabled-bg);
+  color: var(--lg-disabled-ink);
+  -webkit-text-fill-color: var(--lg-disabled-ink);
+  border-color: var(--lg-disabled-bd);
+  opacity: 1;
+  box-shadow: none;
+}
+:is(input, select, textarea):disabled::placeholder { color: var(--lg-disabled-ink); -webkit-text-fill-color: var(--lg-disabled-ink); }
+/* A record that cannot be changed does not offer to change it. Edit actions
+   (add a line, remove a line) carry data-edit-action and are HIDDEN inside a
+   disabled fieldset or a read-only container, not greyed out. */
+fieldset:disabled [data-edit-action],
+[data-readonly="true"] [data-edit-action] { display: none !important; }
+
+/* ---- 4. One form row ------------------------------------------------------- */
+/* FormGrid holds the rows; FormRow draws a label cell and a controls cell. The
+   label column is as wide as the longest label (never less than 180px) and does
+   not wrap, so every control starts in the same place. */
+.lg-form-grid {
+  display: grid;
+  grid-template-columns: minmax(var(--lg-form-label-w), max-content) minmax(0, 1fr);
+  column-gap: var(--lg-sp-4);
+  row-gap: var(--lg-sp-2);
+  align-items: center;
+  font-size: var(--lg-fs-md);
+}
+.lg-form-row__label { white-space: nowrap; color: var(--lg-ink); font-size: var(--lg-fs-md); font-weight: 400; margin: 0; }
+.lg-form-row__controls { display: flex; align-items: center; gap: var(--lg-sp-2); min-width: 0; flex-wrap: wrap; }
+.lg-form-row__controls > .lg-input,
+.lg-form-row__controls > * > .lg-input { margin-bottom: 0; }
+/* A row with no words of its own (a checkbox) sits in the controls column. */
+.lg-form-row--offset { grid-column: 2; }
+.lg-form-row__hint { grid-column: 2; font-size: var(--lg-fs-sm); color: var(--lg-mut); margin-top: -2px; }
+/* The set widths: a number box, a unit or a short choice, a person picker. */
+.lg-form-num { width: 80px !important; min-width: 0 !important; flex: 0 0 80px; }
+.lg-form-unit { width: 180px !important; min-width: 0 !important; flex: 0 0 180px; }
+.lg-form-wide { width: 420px; max-width: 100%; min-width: 0; }
+@media (max-width: 640px) {
+  .lg-form-grid { grid-template-columns: minmax(0, 1fr); }
+  .lg-form-row__label { white-space: normal; }
+  .lg-form-row--offset, .lg-form-row__hint { grid-column: 1; }
+}
+
+/* The people picker: chips for the people chosen, a search box to add one. */
+.lg-people-picker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lg-sp-1); min-height: var(--lg-control-h); padding: 3px 6px; border: 1px solid var(--lg-bd); border-radius: 6px; background: var(--lg-white); box-sizing: border-box; }
+.lg-people-picker:focus-within { border-color: var(--lg-brand); }
+.lg-people-picker__chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 4px 2px 8px; border-radius: 999px; background: var(--lg-brand-chip, var(--lg-page)); color: var(--lg-ink); font-size: var(--lg-fs-sm); line-height: 1.5; max-width: 100%; }
+.lg-people-picker__chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lg-people-picker__x { border: 0; background: transparent; color: var(--lg-mut); cursor: pointer; padding: 0 4px; font-size: var(--lg-fs-md); line-height: 1; }
+.lg-people-picker__x:hover { color: var(--lg-danger-text); }
+.lg-people-picker__input { flex: 1 1 140px; min-width: 120px; border: 0; outline: none; padding: 4px 2px; font-size: var(--lg-fs-md); background: transparent; }
+.lg-people-picker--disabled { background: var(--lg-disabled-bg); border-color: var(--lg-disabled-bd); }
+
+/* ---- 5. The content area fills the window ---------------------------------- */
+/* The main area is the screen's own surface to the bottom of the window. The
+   116px gutter the corner controls need is kept, in the screen's colour rather
+   than as a grey band under a rule. */
+#lg-main.lg-focus { background: var(--lg-white); min-height: 100vh; }
+#lg-main.lg-focus > *:not(.lg-content-overlay):not(.lg-open-tabs):not(.lg-classification-band) { border-bottom: none !important; box-shadow: none; }
+
+/* ---- 6. The menu ------------------------------------------------------------- */
+/* The menu's list scrolls under the search and Ask iConcierge block. A row left
+   half out of the top of the list read as a heading hidden behind that block, so
+   the list settles on whole rows: every heading and screen is a snap point, and
+   scrolling comes to rest with a complete row at the top. */
+#lg-sidebar .lg-navlist { scroll-snap-type: y proximity; scroll-padding-top: 0; }
+#lg-sidebar .lg-navlist .lg-nav-item { scroll-snap-align: start; }
+
+/* An editable select is white like the boxes beside it (a browser left to
+   itself paints it grey, which reads as read-only next to a white box). */
+select.lg-input:not(:disabled) { background-color: var(--lg-white); }
+#lg-sidebar .lg-navlist { padding-top: 0; }
+#lg-sidebar .lg-navlist > :first-child { margin-top: var(--lg-sp-2); }
+/* A record opened as a page (PageShell) scrolls in its own box over the screen;
+   at full width it is the screen's surface to the bottom of the window too. */
+.lg-content-overlay:has(> .lg-screen-chrome__card--full) { background: var(--lg-white); }
+.lg-content-overlay > .lg-screen-chrome__card--full { min-height: 100%; border-bottom: none !important; box-shadow: none; }
+
+/* ---- 7. Compact or comfortable (build 56) ------------------------------------ */
+/* Comfortable is the standard. Compact tightens boxes, table rows and cards for an
+   officer who works long registers on a small screen; it never goes below the
+   24px target size WCAG 2.2 asks for. Chosen per officer from the account menu. */
+:root[data-density="compact"] { --lg-control-h: 30px; }
+:root[data-density="compact"] .lg-input { padding-top: 5px; padding-bottom: 5px; }
+:root[data-density="compact"] .lg-td, :root[data-density="compact"] .lg-gridwrap td { padding-top: 4px; padding-bottom: 4px; }
+:root[data-density="compact"] .lg-dash-kit__dash-card-box { padding-top: var(--lg-sp-2); padding-bottom: var(--lg-sp-2); }
+:root[data-density="compact"] .lg-dash-kit__div-i39, :root[data-density="compact"] .lg-dash-kit__button-i40 { padding: 6px 10px; }
+:root[data-density="compact"] #lg-sidebar .lg-nav-item { min-height: 30px; }
+
+/* ---- 8. Target size (build 56, WCAG 2.2 2.5.8, found by axe) ------------------- */
+/* The cross that closes an open screen's tab was about 16px across. */
+.lg-open-tabs__btn-2 { min-width: 24px; min-height: 24px; display: inline-flex; align-items: center; justify-content: center; }
+.lg-open-tabs__arrow { min-width: 24px; min-height: 24px; }

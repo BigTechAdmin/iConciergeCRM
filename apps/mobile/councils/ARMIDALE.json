@@ -1,0 +1,41 @@
+{
+  "code": "ARMIDALE",
+  "distribution": "store",
+  "notes": "WORKED EXAMPLE, not a customer. The artwork in logos/armidale.png is a stand-in drawn for this repository, not the council's crest — a real onboarding replaces it with the file the council's communications team supplies. Apple Developer Program for Organizations account: not yet opened. See NATIVE-RELEASE.md.",
+  "council": {
+    "name": "Armidale Regional Council",
+    "shortName": "Armidale",
+    "state": "NSW"
+  },
+  "app": {
+    "displayName": "Armidale",
+    "storeName": "Armidale Regional Council",
+    "slug": "armidale-resident",
+    "scheme": "armidalecouncil",
+    "version": "1.0.0",
+    "iosBundleIdentifier": "au.gov.nsw.armidale.resident",
+    "androidPackage": "au.gov.nsw.armidale.resident"
+  },
+  "api": {
+    "url": "https://resident.armidale.nsw.gov.au",
+    "configUrl": "https://www.armidale.nsw.gov.au/.well-known/lgerp-resident.json",
+    "councilCode": "ARMIDALE"
+  },
+  "brand": {
+    "colour": "#5b2338",
+    "logo": "logos/armidale.png"
+  },
+  "support": {
+    "phone": "02 6770 3600",
+    "url": "https://www.armidale.nsw.gov.au/contact-us",
+    "email": null
+  },
+  "store": {
+    "expoOwner": "armidale-regional-council",
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": "https://www.armidale.nsw.gov.au/privacy"
+  }
+}

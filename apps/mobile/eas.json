@@ -1,0 +1,66 @@
+{
+  "cli": {
+    "version": ">= 16.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "distribution": "internal"
+    },
+    "production-armidale": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "env": {
+        "LGERP_COUNCIL_APP": "ARMIDALE"
+      }
+    },
+    "production-ballina": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "env": {
+        "LGERP_COUNCIL_APP": "BALLINA"
+      }
+    },
+    "production-bigtech": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "env": {
+        "LGERP_COUNCIL_APP": "BIGTECH"
+      }
+    },
+    "internal-bigtech_dev": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "LGERP_COUNCIL_APP": "BIGTECH_DEV"
+      }
+    },
+    "production-tamworth": {
+      "distribution": "store",
+      "autoIncrement": true,
+      "env": {
+        "LGERP_COUNCIL_APP": "TAMWORTH"
+      }
+    }
+  },
+  "submit": {
+    "production-armidale": {
+      "ios": {},
+      "android": {}
+    },
+    "production-ballina": {
+      "ios": {},
+      "android": {}
+    },
+    "production-bigtech": {
+      "ios": {},
+      "android": {}
+    },
+    "production-tamworth": {
+      "ios": {},
+      "android": {}
+    }
+  }
+}

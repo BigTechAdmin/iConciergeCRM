@@ -1,0 +1,4 @@
+name,email,phone,abn,categoryCode,termsDays,openingBalance
+Boral Ltd,ar@boral.example,,13008421761,,30,18750.00
+Officeworks,,,,,30,325.50
+Local Fuel Supplies,accounts@fuel.example,02 9111 2222,,,30,4100.80

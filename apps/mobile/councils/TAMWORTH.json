@@ -1,0 +1,41 @@
+{
+  "code": "TAMWORTH",
+  "distribution": "store",
+  "notes": "WORKED EXAMPLE, not a customer. No artwork supplied, so the icon, adaptive icon and splash are all generated from brand.colour — this is the shape most councils will be in on day one.",
+  "council": {
+    "name": "Tamworth Regional Council",
+    "shortName": "Tamworth",
+    "state": "NSW"
+  },
+  "app": {
+    "displayName": "Tamworth",
+    "storeName": "Tamworth Regional Council",
+    "slug": "tamworth-resident",
+    "scheme": "tamworthcouncil",
+    "version": "1.0.0",
+    "iosBundleIdentifier": "au.gov.nsw.tamworth.resident",
+    "androidPackage": "au.gov.nsw.tamworth.resident"
+  },
+  "api": {
+    "url": "https://resident.tamworth.nsw.gov.au",
+    "configUrl": "https://www.tamworth.nsw.gov.au/.well-known/lgerp-resident.json",
+    "councilCode": "TAMWORTH"
+  },
+  "brand": {
+    "colour": "#14304f",
+    "logo": null
+  },
+  "support": {
+    "phone": "02 6767 5555",
+    "url": "https://www.tamworth.nsw.gov.au/contact-us",
+    "email": null
+  },
+  "store": {
+    "expoOwner": "tamworth-regional-council",
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": "https://www.tamworth.nsw.gov.au/privacy"
+  }
+}

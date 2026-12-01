@@ -1,0 +1,31 @@
+/* Build 50 (Changes v13): Set Up Your Council's left menu, formatted like the
+   Integrations screen: teal section bars, numbered circles and status pills. */
+.lg-mig50__rail { width: 340px; }
+.lg-mig50__group { margin-bottom: var(--lg-sp-3, 12px); }
+.lg-mig50__group-head { margin: 0 0 var(--lg-sp-2, 8px); padding: var(--lg-sp-2, 8px) var(--lg-sp-3, 12px); background: var(--lg-brand); color: var(--lg-white); border-radius: var(--lg-r-md, 6px); font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; line-height: 1.35; }
+.lg-mig50__step { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 8px; text-align: left; padding: 7px 10px; margin-bottom: 2px; border: 1px solid transparent; border-radius: var(--lg-r-md, 6px); background: transparent; color: var(--lg-grey-850-2, #1f2937); font: inherit; font-size: var(--lg-fs-base, 14px); cursor: pointer; }
+.lg-mig50__step:hover { background: var(--lg-grey-25-4, #f6f8f8); }
+.lg-mig50__step--on { background: var(--lg-brand-wash); color: var(--lg-brand); font-weight: 700; border-color: var(--lg-brand-wash); }
+.lg-mig50__lead { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.lg-mig50__num { flex-shrink: 0; width: 22px; height: 22px; border-radius: 999px; background: var(--lg-brand); color: var(--lg-white); font-size: 11px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.lg-mig50__num--done { background: var(--lg-green-700-3, #1d7a3e); }
+.lg-mig50__num--todo { background: var(--lg-blue-550, #6b7280); }
+.lg-mig50__num--live { background: var(--lg-orange-650-5, #946412); }
+.lg-mig50__name { min-width: 0; overflow-wrap: anywhere; }
+.lg-mig50__sub { display: block; font-size: var(--lg-fs-xs, 12px); color: var(--lg-mut); font-weight: 400; }
+.lg-mig50__icon { width: 16px; height: 16px; vertical-align: -3px; margin-right: 6px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.lg-mig50__io { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-bottom: 4px; }
+.lg-mig50__decide { border: 2px solid var(--lg-brand); border-radius: var(--lg-r-md, 6px); padding: 12px 14px; margin: 12px 0; background: var(--lg-brand-wash); }
+.lg-mig50__overview-card { border: 1px solid var(--lg-line); border-radius: var(--lg-r-md, 6px); padding: 14px 16px; margin-bottom: 14px; background: var(--lg-white); }
+.lg-mig50__wb { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px 16px; }
+
+/* Build 53 (Changes v16): double the space between the lines of each step's
+   Export, Import and Choose file, and between the parts of Before you start's
+   workbooks, so each line reads on its own. */
+.lg-mig50__io { line-height: 2; row-gap: 12px; margin: 10px 0 18px; }
+.lg-mig53__import { line-height: 2; margin-bottom: 18px; }
+.lg-mig53__import .lg-block { margin-bottom: 14px; }
+.lg-mig53__import input[type="file"] { margin-top: 4px; }
+.lg-mig53__lead { line-height: 2; margin-bottom: 18px; }
+.lg-mig50__wb { gap: 20px 24px; line-height: 1.9; }
+.lg-mig50__overview-card > h3 { margin-bottom: 12px; }

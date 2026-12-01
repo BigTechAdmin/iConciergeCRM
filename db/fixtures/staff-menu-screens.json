@@ -1,0 +1,2762 @@
+[
+ {
+  "key": "customers:fields",
+  "label": "Configure Fields",
+  "section": "Customers"
+ },
+ {
+  "key": "customers:create",
+  "label": "Create Customer",
+  "section": "Customers"
+ },
+ {
+  "key": "customers:settings",
+  "label": "Duplicate Detection",
+  "section": "Customers"
+ },
+ {
+  "key": "customers:export",
+  "label": "Import / Export",
+  "section": "Customers"
+ },
+ {
+  "key": "customers:merge",
+  "label": "Merge Customers",
+  "section": "Customers"
+ },
+ {
+  "key": "propertyclaims",
+  "label": "Property Claims",
+  "section": "Customers"
+ },
+ {
+  "key": "residentlinks",
+  "label": "Resident Property Links",
+  "section": "Customers"
+ },
+ {
+  "key": "customers",
+  "label": "Search Customers",
+  "section": "Customers"
+ },
+ {
+  "key": "property:fields",
+  "label": "Configure Fields",
+  "section": "Properties"
+ },
+ {
+  "key": "property:export",
+  "label": "Import / Export",
+  "section": "Properties"
+ },
+ {
+  "key": "property:import",
+  "label": "Import Titles",
+  "section": "Properties"
+ },
+ {
+  "key": "propertytools",
+  "label": "Notifications & Extracts",
+  "section": "Properties"
+ },
+ {
+  "key": "property",
+  "label": "Search Properties",
+  "section": "Properties"
+ },
+ {
+  "key": "proposals",
+  "label": "Subdivision / Consolidation Proposals",
+  "section": "Properties"
+ },
+ {
+  "key": "audittrail",
+  "label": "Audit Trail",
+  "section": "Administration"
+ },
+ {
+  "key": "council",
+  "label": "Council Details",
+  "section": "Administration"
+ },
+ {
+  "key": "councilidentity",
+  "label": "Council Identity",
+  "section": "Administration"
+ },
+ {
+  "key": "encryption",
+  "label": "Encryption & Storage",
+  "section": "Administration"
+ },
+ {
+  "key": "menulayout",
+  "label": "Menu Layout",
+  "section": "Administration"
+ },
+ {
+  "key": "modules",
+  "label": "Modules",
+  "section": "Administration"
+ },
+ {
+  "key": "numbering",
+  "label": "Number Formats",
+  "section": "Administration"
+ },
+ {
+  "key": "attributes",
+  "label": "Property Attributes",
+  "section": "Administration"
+ },
+ {
+  "key": "publicholidays",
+  "label": "Public Holidays",
+  "section": "Administration"
+ },
+ {
+  "key": "reminders",
+  "label": "Reminders",
+  "section": "Administration"
+ },
+ {
+  "key": "residentapp",
+  "label": "Resident App",
+  "section": "Administration"
+ },
+ {
+  "key": "setup",
+  "label": "Set Up Your Council",
+  "section": "Administration"
+ },
+ {
+  "key": "systemhealth",
+  "label": "System Health",
+  "section": "Administration"
+ },
+ {
+  "key": "doctemplates",
+  "label": "Templates (letters, resident notices, letterhead)",
+  "section": "Administration"
+ },
+ {
+  "key": "users",
+  "label": "Users & Roles",
+  "section": "Administration"
+ },
+ {
+  "key": "integrations",
+  "label": "All Integrations",
+  "section": "Administration"
+ },
+ {
+  "key": "integration",
+  "label": "API Clients & Webhooks",
+  "section": "Administration"
+ },
+ {
+  "key": "gis",
+  "label": "Maps, GIS, SMS & Microsoft 365",
+  "section": "Administration"
+ },
+ {
+  "key": "paygateways",
+  "label": "Payment Gateways",
+  "section": "Administration"
+ },
+ {
+  "key": "technologyone",
+  "label": "TechnologyOne",
+  "section": "Administration"
+ },
+ {
+  "key": "pushcredentials",
+  "label": "Push Credentials",
+  "section": "Administration"
+ },
+ {
+  "key": "edrmsdrop:integrations",
+  "label": "EDRMS Drop Folder",
+  "section": "Administration"
+ },
+ {
+  "key": "appointments:calendar",
+  "label": "Appointments Calendar",
+  "section": "Appointments"
+ },
+ {
+  "key": "appointments:list",
+  "label": "Customer Appointments",
+  "section": "Appointments"
+ },
+ {
+  "key": "appointments:hosts",
+  "label": "Manage Hosts",
+  "section": "Appointments"
+ },
+ {
+  "key": "plan:applications",
+  "label": "All Applications",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:types",
+  "label": "Application Types",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:complying",
+  "label": "Complying Development",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:conditions",
+  "label": "Conditions Library",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:fields",
+  "label": "Configure Fields",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:construction",
+  "label": "Construction Certificates",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:dashboard",
+  "label": "Dashboard",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:development",
+  "label": "Development Applications",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:modification",
+  "label": "Modifications (s4.55)",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:occupation",
+  "label": "Occupation Certificates",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:portal",
+  "label": "Portal",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:register",
+  "label": "Register",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:approval",
+  "label": "s68 Approvals",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:statistics",
+  "label": "Statistics",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "plan:applications:subdivision",
+  "label": "Subdivisions",
+  "section": "Building & Planning"
+ },
+ {
+  "key": "community:consultations",
+  "label": "Consultations",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:contacts",
+  "label": "Contacts",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:dashboard",
+  "label": "Dashboard",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:eventsearch",
+  "label": "Event Search",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:eventtypes",
+  "label": "Event Types",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:events",
+  "label": "Events Calendar",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:campaigns",
+  "label": "Mail-outs & SMS",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:moderation",
+  "label": "Moderation",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:organisations",
+  "label": "Organisations",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:participants",
+  "label": "Participants",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:reminders",
+  "label": "Reminders",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:reporting",
+  "label": "Reporting",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:segments",
+  "label": "Segments",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:settings",
+  "label": "Settings",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "contracts:settings",
+  "label": "Contract Management Settings",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:types",
+  "label": "Contract Types and Checklists",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:compliance",
+  "label": "Contractor Compliance",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:performance",
+  "label": "Contractor Performance",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:dashboard",
+  "label": "Dashboard",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:lessons",
+  "label": "Lessons Learned",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:milestones",
+  "label": "Milestones and Reviews",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:register",
+  "label": "Register",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:securities",
+  "label": "Retentions and Guarantees",
+  "section": "Contract Management"
+ },
+ {
+  "key": "contracts:variations",
+  "label": "Variations",
+  "section": "Contract Management"
+ },
+ {
+  "key": "governance:actions",
+  "label": "Actions Arising",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:committees",
+  "label": "Committees",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:councillors",
+  "label": "Elected Members",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:elections",
+  "label": "Elections",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:ipr",
+  "label": "Integrated Planning & Reporting",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:interests",
+  "label": "Interest Register",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:meetings",
+  "label": "Meetings & Agendas",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:public",
+  "label": "Public Record",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "governance:reports",
+  "label": "Reports to Council",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "contrib:statement",
+  "label": "Annual Statement",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:worklist",
+  "label": "Compliance Worklist",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:plans",
+  "label": "Contribution Plans",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:dashboard",
+  "label": "Contributions Dashboard",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:register",
+  "label": "Contributions Register",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:reports",
+  "label": "Contributions Reports",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:settings",
+  "label": "Contributions Settings",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:funding",
+  "label": "Funding Gap",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:forecast",
+  "label": "Income Forecast",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:projects",
+  "label": "Infrastructure Projects",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:outstanding",
+  "label": "Outstanding and Ageing",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:agreements",
+  "label": "Planning Agreements",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:reconciliation",
+  "label": "Reconciliation",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:securities",
+  "label": "Securities",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:wik",
+  "label": "Works in Kind",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "contrib:schedule",
+  "label": "Works Schedule",
+  "section": "Developer Contributions"
+ },
+ {
+  "key": "finance:annual",
+  "label": "Annual Statements (GPFS)",
+  "section": "Financials"
+ },
+ {
+  "key": "approvals",
+  "label": "Approvals Inbox",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:bankrec",
+  "label": "Bank Reconciliation",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:bas",
+  "label": "BAS / GST",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:batch",
+  "label": "Batch Import",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:budgetprep",
+  "label": "Budget Preparation",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:budget",
+  "label": "Budget vs Actual",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:budgets",
+  "label": "Budgets",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:accounts",
+  "label": "Chart of Accounts",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:commitments",
+  "label": "Commitments",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:costcentres",
+  "label": "Cost Centres",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:ledgerexports",
+  "label": "Exports for Another System",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:controls",
+  "label": "Finance Controls",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:statements",
+  "label": "Financial Statements",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:periods",
+  "label": "Fiscal Periods",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:fbt",
+  "label": "Fringe Benefits Tax",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:funds",
+  "label": "Funds",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:enquiry",
+  "label": "GL Enquiry",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:grants",
+  "label": "Grants Register",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:gstexceptions",
+  "label": "GST Exceptions",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:byfunction",
+  "label": "Income by Function",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:investments",
+  "label": "Investment Register",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:journal",
+  "label": "Journal Entry",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:journals",
+  "label": "Journals",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:ledgerhistory",
+  "label": "Ledger History (old system)",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:integrity",
+  "label": "Ledger Integrity",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:borrowings",
+  "label": "Loans & Borrowings",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:ltfp",
+  "label": "Long Term Financial Plan",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:mybudget",
+  "label": "My Budget",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:dashboards",
+  "label": "My Finance Dashboards",
+  "section": "Financials"
+ },
+ {
+  "key": "payments",
+  "label": "Payment Transactions",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:schedules",
+  "label": "Permissible Income & SPFS",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:qbrs",
+  "label": "Quarterly Review (QBRS)",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:reconciliations",
+  "label": "Reconciliations",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:reports",
+  "label": "Reports",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:reserves",
+  "label": "Restricted Reserves",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:standing",
+  "label": "Standing Journals",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:statutory",
+  "label": "Statutory & Council Reports",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:tpar",
+  "label": "TPAR",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:trial",
+  "label": "Trial Balance",
+  "section": "Financials"
+ },
+ {
+  "key": "finance:close",
+  "label": "Year-End Close",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:aged",
+  "label": "Aged Debtors",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:apply",
+  "label": "Apply Receipts",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:arrangements",
+  "label": "Arrangements",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:cashier",
+  "label": "Cashier",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:chase",
+  "label": "Chase Register",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:colsettings",
+  "label": "Collections Settings",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:credits",
+  "label": "Credit Notes",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:reports",
+  "label": "Debtor Reports",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:debtors",
+  "label": "Debtors",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:directdebit",
+  "label": "Direct Debit Plans",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:dunning",
+  "label": "Dunning",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:interest",
+  "label": "Interest Run",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:templates",
+  "label": "Invoice Groups and Templates",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:queries",
+  "label": "Invoice Queries",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:invoices",
+  "label": "Invoices",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:receipting",
+  "label": "Receipting",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:arsettings",
+  "label": "Receivables Settings",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:ladder",
+  "label": "Recovery Ladder",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:standing",
+  "label": "Standing Invoices",
+  "section": "Financials"
+ },
+ {
+  "key": "ar:trust",
+  "label": "Trust Register",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:aged",
+  "label": "Aged Creditors",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:bills",
+  "label": "Bills",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:approvals",
+  "label": "Bills Awaiting Approval",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:capture",
+  "label": "Capture and Import",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:cardapprovals",
+  "label": "Card Approvals",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:cardreports",
+  "label": "Card Reports",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:cardstatements",
+  "label": "Card Statements and Cards",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:apreports",
+  "label": "Creditor Reports",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:creditors",
+  "label": "Creditors",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:mycard",
+  "label": "My Purchasing Card",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:apsettings",
+  "label": "Payables Settings",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:paymentrun",
+  "label": "Payment Run",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:runfiles",
+  "label": "Payment Run Files",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:payments",
+  "label": "Payments",
+  "section": "Financials"
+ },
+ {
+  "key": "ap:suppliers",
+  "label": "Supplier Controls",
+  "section": "Financials"
+ },
+ {
+  "key": "screens",
+  "label": "Form Builder",
+  "section": "Forms"
+ },
+ {
+  "key": "disposalruns",
+  "label": "Disposal & Holds",
+  "section": "Information Management"
+ },
+ {
+  "key": "disposal",
+  "label": "Disposal Authorities",
+  "section": "Information Management"
+ },
+ {
+  "key": "edrmsdrop",
+  "label": "EDRMS Drop Folder",
+  "section": "Information Management"
+ },
+ {
+  "key": "recordsexport",
+  "label": "Export for EDRMS",
+  "section": "Information Management"
+ },
+ {
+  "key": "legacyarchive",
+  "label": "Legacy Archive",
+  "section": "Information Management"
+ },
+ {
+  "key": "recordsclass",
+  "label": "Records & Classification",
+  "section": "Information Management"
+ },
+ {
+  "key": "recordsmapping",
+  "label": "Records Mapping",
+  "section": "Information Management"
+ },
+ {
+  "key": "jobs:claims",
+  "label": "Agency Claims",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:schedules",
+  "label": "Agency Schedules",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:cleanse",
+  "label": "Archive & Cleanse",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:positions",
+  "label": "Budget Position",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:catalogue",
+  "label": "Codes & Job Types",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:codingrules",
+  "label": "Coding Rules",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:costby",
+  "label": "Cost by Request and Officer",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:dashboard",
+  "label": "Dashboard",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:field",
+  "label": "Field Records",
+  "section": "Field Work"
+ },
+ {
+  "key": "jobs:settings",
+  "label": "Job Costing Settings",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:register",
+  "label": "Jobs & Work Orders",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:labourplant",
+  "label": "Labour and Plant Costs",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:private",
+  "label": "Private Works",
+  "section": "Job Costing"
+ },
+ {
+  "key": "jobs:recurring",
+  "label": "Recurring Work",
+  "section": "Field Work"
+ },
+ {
+  "key": "navdesigner",
+  "label": "Navigation",
+  "section": "Navigation"
+ },
+ {
+  "key": "orders:volunteers",
+  "label": "Volunteers",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:cases",
+  "label": "Compliance Cases",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:worklist",
+  "label": "Needs Attention",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:dashboard",
+  "label": "Order Dashboard",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:settings",
+  "label": "Order Settings",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:types",
+  "label": "Order Types",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:register",
+  "label": "Orders & Notices",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:field",
+  "label": "Ranger in the Field",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:inspections",
+  "label": "Ranger Inspections",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "people:approvals",
+  "label": "Approvals",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:employees",
+  "label": "Employees",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:establishment",
+  "label": "Establishment",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:hrforms",
+  "label": "HR Forms",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:leave",
+  "label": "Leave",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:offboarding",
+  "label": "Offboarding",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:onboarding",
+  "label": "Onboarding",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:structure",
+  "label": "Org Structure",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:payhistory",
+  "label": "Pay History (old system)",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:payroll",
+  "label": "Payroll",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:performance",
+  "label": "Performance",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:positions",
+  "label": "Positions",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:recruitment",
+  "label": "Recruitment",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:risks",
+  "label": "Risk Register",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:roster",
+  "label": "Rostering",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:salary",
+  "label": "Salary Reviews",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:stp",
+  "label": "Single Touch Payroll",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:structures",
+  "label": "Structures",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:time",
+  "label": "Time & Attendance",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:whs_register",
+  "label": "WHS Register",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "people:whs",
+  "label": "WHS Report",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "plant:chargeouts",
+  "label": "Charge-outs",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:dashboard",
+  "label": "Dashboard",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:disposal",
+  "label": "Disposals",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:performance",
+  "label": "Fleet Performance",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:reports",
+  "label": "Fleet Reports",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:fuel",
+  "label": "Fuel",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:ftc",
+  "label": "Fuel Tax Credits",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:config",
+  "label": "Groups & Eligibility Codes",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:settings",
+  "label": "Plant and Fleet Settings",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:register",
+  "label": "Register",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:compliance",
+  "label": "Registration, Inspections & Insurance",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:service",
+  "label": "Services Due",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "plant:timesheets",
+  "label": "Timesheet Costing",
+  "section": "Plant and Fleet"
+ },
+ {
+  "key": "privacy",
+  "label": "Erasure Requests",
+  "section": "Privacy & Erasure"
+ },
+ {
+  "key": "procurement:budget",
+  "label": "Budget Availability",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:kpis",
+  "label": "Contract KPIs",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:contracts",
+  "label": "Contracts Register",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:claims",
+  "label": "Expense Claims",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:match",
+  "label": "Match Invoices",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:panels",
+  "label": "Panels and Quote Bands",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:dashboard",
+  "label": "Procurement & Purchasing",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:reports",
+  "label": "Procurement Reports",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:settings",
+  "label": "Procurement Settings",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:orders",
+  "label": "Purchase Orders",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:requisitions",
+  "label": "Requisitions",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:rfq",
+  "label": "RFQ Evaluation",
+  "section": "Procurement"
+ },
+ {
+  "key": "procurement:tenders",
+  "label": "Tenders & Quotes",
+  "section": "Procurement"
+ },
+ {
+  "key": "registers:setup",
+  "label": "Cemeteries and Sections",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:cemetery",
+  "label": "Cemetery",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:interments",
+  "label": "Interments",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:leases",
+  "label": "Leases and Licences",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:legal",
+  "label": "Legal Documents",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:memorials",
+  "label": "Memorials",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:plots",
+  "label": "Plots and Graves",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:settings",
+  "label": "Register Settings",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:invoicing",
+  "label": "Rent to Invoice",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:rights",
+  "label": "Rights of Burial",
+  "section": "Registers"
+ },
+ {
+  "key": "registers:find",
+  "label": "Search All Three",
+  "section": "Registers"
+ },
+ {
+  "key": "sr:bd-department",
+  "label": "Breakdown by Department",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "sr:bd-division",
+  "label": "Breakdown By Division",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "sr:bd-type",
+  "label": "Breakdown by Request Type",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "sr:bd-section",
+  "label": "Breakdown by Section",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "sr:monthly-bar",
+  "label": "Monthly Request Types Bar Chart",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "sr:reporting",
+  "label": "Service Request Reporting",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "sr:service-standards",
+  "label": "Service Standards Reporting",
+  "section": "Service Request Statistics"
+ },
+ {
+  "key": "stores:catalogue",
+  "label": "Catalogue",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:dashboard",
+  "label": "Dashboard",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:fuel",
+  "label": "Fuel Imports",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:issues",
+  "label": "Issues and Returns",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:receipts",
+  "label": "Receipts",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:reorder",
+  "label": "Reorder Report",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:costfile",
+  "label": "Stock Cost File",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:movements",
+  "label": "Stock Movements",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:trialbalance",
+  "label": "Stock Trial Balance",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:valuation",
+  "label": "Stock Valuation",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:stocktakes",
+  "label": "Stocktakes",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:settings",
+  "label": "Stores and Inventory Settings",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:transfers",
+  "label": "Transfers",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "stores:config",
+  "label": "Units, Categories and Locations",
+  "section": "Stores and Inventory"
+ },
+ {
+  "key": "suburbs:fields",
+  "label": "Configure Fields",
+  "section": "Suburbs"
+ },
+ {
+  "key": "suburbs:export",
+  "label": "Import / Export",
+  "section": "Suburbs"
+ },
+ {
+  "key": "suburbs",
+  "label": "Search Suburbs",
+  "section": "Suburbs"
+ },
+ {
+  "key": "waste:annual",
+  "label": "Annual Parameters",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:calendar",
+  "label": "Booking Calendar",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:types",
+  "label": "Booking Types",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:bookings",
+  "label": "Bookings",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:slots",
+  "label": "Collection Slots",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:dashboard",
+  "label": "Dashboard",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:future",
+  "label": "Future Collections",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:noticeboard",
+  "label": "iWasteless Noticeboard",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:kerbside",
+  "label": "Kerbside Collections",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:today",
+  "label": "Today's Collections",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:guide",
+  "label": "Which Bin? Guide",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "custom:7ef5e392-f01f-475e-aec0-d7424a23ff6c",
+  "label": "Recent Service Requests",
+  "section": "Custom Menu"
+ },
+ {
+  "key": "custom:9c48cda8-658d-46fc-bd45-c009b83d81f5",
+  "label": "Report a Complaint",
+  "section": "Custom Menu"
+ },
+ {
+  "key": "assets:classes",
+  "label": "Asset Classes",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:plans",
+  "label": "Asset Management Plans",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:register",
+  "label": "Asset Register",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:reports",
+  "label": "Asset Reports",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:attractive",
+  "label": "Attractive Items",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:fields",
+  "label": "Configure Fields",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:dashboard",
+  "label": "Dashboard",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:depreciation",
+  "label": "Depreciation Run",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:deterioration",
+  "label": "Deterioration Modelling",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:service",
+  "label": "Levels of Service",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:renewal",
+  "label": "Renewal Forecast",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:ss7",
+  "label": "Special Schedule 7",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:wip",
+  "label": "Work in Progress",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:workorders",
+  "label": "Work Orders",
+  "section": "Assets"
+ },
+ {
+  "key": "assets:works",
+  "label": "Works Program",
+  "section": "Assets"
+ },
+ {
+  "key": "certificates:register",
+  "label": "Certificate Register",
+  "section": "Certificates"
+ },
+ {
+  "key": "certificates:issue",
+  "label": "Issue a Certificate",
+  "section": "Certificates"
+ },
+ {
+  "key": "certificates:s603",
+  "label": "Section 603 Certificates",
+  "section": "Certificates"
+ },
+ {
+  "key": "certificates:s721",
+  "label": "Section 721 Certificates",
+  "section": "Certificates"
+ },
+ {
+  "key": "costalloc",
+  "label": "Cost Allocation",
+  "section": "Cost Allocation"
+ },
+ {
+  "key": "fees:charges",
+  "label": "Charges",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "fees:categories",
+  "label": "Fee Categories",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "fees:modules",
+  "label": "Fee Modules",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "fees:structures",
+  "label": "Fee Structures",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "fees:catalogue",
+  "label": "Fees",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "fees:venuelines",
+  "label": "Venue Fee Lines",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "fees:venuewizard",
+  "label": "Venue Fee Wizard",
+  "section": "Fees & Charges"
+ },
+ {
+  "key": "forms",
+  "label": "Forms",
+  "section": "Forms"
+ },
+ {
+  "key": "kb:articles",
+  "label": "Articles",
+  "section": "Knowledge Base"
+ },
+ {
+  "key": "kb:categories",
+  "label": "Categories",
+  "section": "Knowledge Base"
+ },
+ {
+  "key": "kb:dashboard",
+  "label": "Dashboard",
+  "section": "Knowledge Base"
+ },
+ {
+  "key": "kb:favorites",
+  "label": "My Favourites",
+  "section": "Knowledge Base"
+ },
+ {
+  "key": "kb:resident-feedback",
+  "label": "Resident Feedback",
+  "section": "Knowledge Base"
+ },
+ {
+  "key": "parking:parking-verify",
+  "label": "Address Verification",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking-check",
+  "label": "Check a Registration",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking-identity",
+  "label": "Identity Checks",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking",
+  "label": "Parking Dashboard",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking-register",
+  "label": "Parking Permits",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking-areas",
+  "label": "Permit Areas & Streets",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking-rules",
+  "label": "Permit Rules & Fees",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "parking:parking-checks",
+  "label": "Registration Checks",
+  "section": "Parking Permits"
+ },
+ {
+  "key": "poolfire:returns",
+  "label": "Annual Report Figures",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:firesafety",
+  "label": "Fire Safety Register",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:worklist",
+  "label": "Needs Attention",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:dashboard",
+  "label": "Pool & Fire Dashboard",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:settings",
+  "label": "Pool & Fire Settings",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:classes",
+  "label": "Pool Classes",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:pools",
+  "label": "Swimming Pools",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "field",
+  "label": "Field Inspections",
+  "section": "Field Inspections"
+ },
+ {
+  "key": "fieldcaptures",
+  "label": "Field Captures",
+  "section": "Field Inspections"
+ },
+ {
+  "key": "rates:assessments",
+  "label": "Assessments",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:receipting",
+  "label": "Receipting",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:refunds",
+  "label": "Refunds & Credits",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:hardship",
+  "label": "Hardship & Remission",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:exemptions",
+  "label": "Exemptions",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:postponements",
+  "label": "Postponed Rates",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:statement",
+  "label": "Rating Statement",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:reporting",
+  "label": "Reporting",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:recovery",
+  "label": "Debt Recovery",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:arrears",
+  "label": "Arrears",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:writeoffs",
+  "label": "Write-Offs",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:disputes",
+  "label": "Disputes",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:reviews",
+  "label": "Rating Reviews",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:arrangements",
+  "label": "Payment Arrangements",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:supplementary",
+  "label": "Supplementary",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:modelling",
+  "label": "Modelling",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:vg",
+  "label": "VG Import",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:s603",
+  "label": "Section 603 Certificates",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:s721",
+  "label": "Section 721 Certificates",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:levy",
+  "label": "Levy Run",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:interest",
+  "label": "Interest Run",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:ddrun",
+  "label": "Direct Debit Run",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:subsidy",
+  "label": "Subsidy Claim",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:sync",
+  "label": "Assessment Sync",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:eofy",
+  "label": "EOFY Process",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:gl",
+  "label": "General Ledger",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:bpay",
+  "label": "BPAY Import",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:settlements",
+  "label": "Payment Settlements",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:notices",
+  "label": "Notice Dispatch",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:classifications",
+  "label": "Classifications",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:importexport",
+  "label": "Import / Export",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:paymentmethods",
+  "label": "Payment Methods",
+  "section": "Rates"
+ },
+ {
+  "key": "rateconfig",
+  "label": "Rates Configuration",
+  "section": "Rates"
+ },
+ {
+  "key": "ratenotice",
+  "label": "Rate Notice Template",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:fields",
+  "label": "Configure Fields",
+  "section": "Rates"
+ },
+ {
+  "key": "sr:ai-settings",
+  "label": "AI Intake Settings",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:assistant-handoffs",
+  "label": "Assistant Handoffs",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:complaints",
+  "label": "Complaints and Feedback",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:contact-centre",
+  "label": "Contact Centre",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:letter-templates",
+  "label": "Correspondence Templates",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:create",
+  "label": "Create",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:surveys",
+  "label": "Customer Surveys",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:dashboard",
+  "label": "Dashboard",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:drafts",
+  "label": "Draft Requests",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:email-in",
+  "label": "Email In",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:group",
+  "label": "Group Requests",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:kanban",
+  "label": "Kanban Board",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:types",
+  "label": "Manage Request Types",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:workflows",
+  "label": "Manage Workflows",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:my-open",
+  "label": "My Open Service Requests",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:authorities",
+  "label": "Other Authorities",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:possible-claims",
+  "label": "Possible Claims",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:possible-hazards",
+  "label": "Possible Hazards",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:created-by-staff",
+  "label": "Requests Created By All Staff",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:created-by-customers",
+  "label": "Requests Created By Customers",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:created-by-me",
+  "label": "Requests Created By Me",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:ratings",
+  "label": "Requests Ratings",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:search",
+  "label": "Search",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:smart-search",
+  "label": "Search by Meaning",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:service-levels",
+  "label": "Service Levels and Escalation",
+  "section": "Service Requests"
+ },
+ {
+  "key": "sr:triage",
+  "label": "Triage Queue",
+  "section": "Service Requests"
+ },
+ {
+  "key": "venue:bookings",
+  "label": "Bookings",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:calendar",
+  "label": "Bookings Calendar",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:breakdown",
+  "label": "Breakdown by Field or Venue",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:browse",
+  "label": "Browse Venues & Fields",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:closures",
+  "label": "Closures & Changes",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:dashboard",
+  "label": "Dashboard",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:debtorrules",
+  "label": "Debtor Rules on Bookings",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:eventtypes",
+  "label": "Event Types",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:events",
+  "label": "Events, Proposals & Orders",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:facilitytypes",
+  "label": "Facility Types",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:fees",
+  "label": "Fee Schedules",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:hirerules",
+  "label": "Hire Terms, Pricing & Resources",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:incomplete",
+  "label": "Incomplete Hours or Fees",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:masters",
+  "label": "Master Venues & Fields",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:programs",
+  "label": "Programs & Public View",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:settings",
+  "label": "Settings",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:multispace",
+  "label": "Several Spaces in One Booking",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:ticketing",
+  "label": "Ticketing",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:venuetypes",
+  "label": "Venue Types",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "venue:map",
+  "label": "Venues & Fields Map",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:dashboard",
+  "label": "Dashboard",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:board",
+  "label": "Bay Board",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:bookings",
+  "label": "Bookings",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:coaching",
+  "label": "Coaching",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:programs",
+  "label": "Programs",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:households",
+  "label": "Households",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:vouchers",
+  "label": "Vouchers",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:payments",
+  "label": "Payments",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:closures",
+  "label": "Closures",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:balls",
+  "label": "Ball Accounts",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:bays",
+  "label": "Bays",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:products",
+  "label": "Products",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:devices",
+  "label": "Devices",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:notifications",
+  "label": "Notifications",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "range:config",
+  "label": "Configuration",
+  "section": "Venues & Fields"
+ },
+ {
+  "key": "animals:dashboard",
+  "label": "Animal Dashboard",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:register",
+  "label": "Animal Register",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:settings",
+  "label": "Animal Settings",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:return",
+  "label": "Annual Return",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:incidents",
+  "label": "Attacks & Nuisance",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:declarations",
+  "label": "Dangerous Dog Declarations",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:renewals",
+  "label": "Renewals Due",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:pound",
+  "label": "The Pound",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "animals:history",
+  "label": "Warnings & History",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "cr:create",
+  "label": "Create",
+  "section": "Councillor Requests"
+ },
+ {
+  "key": "cr:dashboard",
+  "label": "Dashboard",
+  "section": "Councillor Requests"
+ },
+ {
+  "key": "cr:types",
+  "label": "Manage Councillor Request Types",
+  "section": "Councillor Requests"
+ },
+ {
+  "key": "cr:my-open",
+  "label": "My Open Councillor Requests",
+  "section": "Councillor Requests"
+ },
+ {
+  "key": "cr:search",
+  "label": "Search Councillor Requests",
+  "section": "Councillor Requests"
+ },
+ {
+  "key": "inf:stages",
+  "label": "Enforcement Stages",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:dashboard",
+  "label": "Infringement Dashboard",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:reports",
+  "label": "Infringement Reports",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:settings",
+  "label": "Infringement Settings",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:offences",
+  "label": "Offences & Penalties",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:enforcement",
+  "label": "Overdue & Enforcement",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:register",
+  "label": "Penalty Notices",
+  "section": "Infringements"
+ },
+ {
+  "key": "inf:prosecutions",
+  "label": "Write-offs & Prosecutions",
+  "section": "Infringements"
+ },
+ {
+  "key": "permits:register",
+  "label": "All Permits",
+  "section": "Permits & Approvals"
+ },
+ {
+  "key": "permits:fields",
+  "label": "Configure Fields",
+  "section": "Permits & Approvals"
+ },
+ {
+  "key": "permits:types",
+  "label": "Configure Permit Types",
+  "section": "Permits & Approvals"
+ },
+ {
+  "key": "permits:dashboard",
+  "label": "Permits Dashboard",
+  "section": "Permits & Approvals"
+ },
+ {
+  "key": "querybuilder",
+  "label": "Query Builder",
+  "section": "Reporting"
+ },
+ {
+  "key": "reports",
+  "label": "Reports",
+  "section": "Reporting"
+ },
+ {
+  "key": "water:accounts",
+  "label": "Accounts",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:arrears",
+  "label": "Arrears & Recovery",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:billing",
+  "label": "Billing Runs",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:bills",
+  "label": "Bills",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:alerts",
+  "label": "Consumption Alerts",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:dashboard",
+  "label": "Dashboard",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:readings",
+  "label": "Readings",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:config",
+  "label": "Schemes & Tariffs",
+  "section": "Water Billing"
+ },
+ {
+  "key": "water:settings",
+  "label": "Settings",
+  "section": "Water Billing"
+ },
+ {
+  "key": "customers:duplicates",
+  "label": "Possible Duplicate Customers",
+  "section": "Customers"
+ },
+ {
+  "key": "councilsvc:dashboard",
+  "label": "Dashboard",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:utilities",
+  "label": "Utility Accounts",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:registry",
+  "label": "Registry & Licensing",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:enterprises",
+  "label": "Council Enterprises",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:records",
+  "label": "All Records",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:due",
+  "label": "Due for Renewal",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:runs",
+  "label": "Billing Runs",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:types",
+  "label": "Service Types",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:packs",
+  "label": "Service Packs",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "animals:apps",
+  "label": "Applications from the App",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "poolfire:poolapps",
+  "label": "Pool Applications from the App",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "poolfire:fireapps",
+  "label": "Fire Safety Applications from the App",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "councilsvc:titles",
+  "label": "Land Titles Register",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:dealings",
+  "label": "Land Dealings",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:searches",
+  "label": "Title Searches",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:ltfees",
+  "label": "Land Title Fees",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:vehicles",
+  "label": "Vehicle Registry",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:mvdue",
+  "label": "Registrations Due",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:plates",
+  "label": "Number Plates",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:mvfees",
+  "label": "Vehicle Fees",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:licences",
+  "label": "Driver Licences",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:photocards",
+  "label": "Photo Identity Cards",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:dlfees",
+  "label": "Licensing Fees",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:biznames",
+  "label": "Business Names",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:liquor",
+  "label": "Liquor Licences",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:regfees",
+  "label": "Registry Fees",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:wcemployers",
+  "label": "Workers Comp Employers",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:wcclaims",
+  "label": "Workers Comp Claims",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:wcdue",
+  "label": "Wage Declarations Due",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:wcrates",
+  "label": "Workers Comp Rates",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:bonded",
+  "label": "Bonded Liquor Store",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:timber",
+  "label": "Treated Timber Plant",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:entaccounts",
+  "label": "Trade Accounts",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:entorders",
+  "label": "Orders for Collection",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:entprices",
+  "label": "Enterprise Price Lists",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:lighterage",
+  "label": "Lighterage",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:airport",
+  "label": "Airport Movements",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:radio",
+  "label": "Radio Advertising",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "councilsvc:entrates",
+  "label": "Enterprise Rates",
+  "section": "Utilities, Registry & Enterprises"
+ },
+ {
+  "key": "permits:reviews",
+  "label": "Reviews of Determination",
+  "section": "Permits & Approvals"
+ },
+ {
+  "key": "ar:bondclaims",
+  "label": "Bond Refund Claims",
+  "section": "Financials"
+ },
+ {
+  "key": "certificates:orders",
+  "label": "Certificate Orders",
+  "section": "Certificates"
+ },
+ {
+  "key": "addressing",
+  "label": "Street Address Requests",
+  "section": "Streets"
+ },
+ {
+  "key": "governance:speakers",
+  "label": "Public Speakers",
+  "section": "Council Meetings"
+ },
+ {
+  "key": "people:claims",
+  "label": "Claims Against Council",
+  "section": "People & Payroll"
+ },
+ {
+  "key": "community:volunteers",
+  "label": "Volunteer Applications",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "community:plaques",
+  "label": "Plaque Nominations",
+  "section": "Community Engagement"
+ },
+ {
+  "key": "orders:impounded",
+  "label": "Impounded Goods",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "orders:surrenders",
+  "label": "Vehicle Surrenders",
+  "section": "Orders & Notices"
+ },
+ {
+  "key": "animals:changes",
+  "label": "Changes from the App",
+  "section": "Companion Animals"
+ },
+ {
+  "key": "waste:assisted",
+  "label": "Assisted Bin Services",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "languages",
+  "label": "Languages",
+  "section": "Administration"
+ },
+ {
+  "key": "jobs:scheduling",
+  "label": "Works Scheduling",
+  "section": "Field Work"
+ },
+ {
+  "key": "jobs:myjobs",
+  "label": "My Jobs",
+  "section": "Field Work"
+ },
+ {
+  "key": "poolfire:firetime",
+  "label": "Fire Safety Time Requests",
+  "section": "Pool & Fire Safety"
+ },
+ {
+  "key": "permits:inspections",
+  "label": "Final Inspections",
+  "section": "Permits & Approvals"
+ },
+ {
+  "key": "rates:classreq",
+  "label": "Rating Classification Requests",
+  "section": "Rates"
+ },
+ {
+  "key": "rates:rebateapps",
+  "label": "Rebate Applications",
+  "section": "Rates"
+ },
+ {
+  "key": "waste:bins",
+  "label": "Bin Service Requests",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "waste:zones",
+  "label": "Collection Zones",
+  "section": "Waste Bookings"
+ },
+ {
+  "key": "jobs:naturestrip",
+  "label": "Nature Strip Help",
+  "section": "Field Work"
+ }
+]

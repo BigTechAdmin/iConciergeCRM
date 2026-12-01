@@ -1,0 +1,49 @@
+/* =============================================================================
+ * states.css: hover, active, focus and disabled, in one place (S2).
+ *
+ * The global keyboard focus ring for EVERY interactive element is the rule in
+ * index.html (3px brand outline, 2px offset, !important so it beats inline
+ * outline:none). It stays there because the accessibility checks read it there.
+ * This file adds the states an inline style cannot express, for the lg- classes
+ * and for the controls every screen already draws, and honours a person's
+ * reduced-motion setting.
+ * ===========================================================================*/
+
+/* ---- Focus ------------------------------------------------------------------ */
+/* Inside a register's header band the ring must not be clipped by the sticky
+   cell, so it is drawn inside the control. */
+.lg-gridwrap thead :where(button, input, select):focus-visible { outline-offset: -2px !important; }
+/* Tabs and menu items, which are buttons with a role, get the same ring. */
+:where([role="tab"], [role="menuitem"], [role="option"]):focus-visible {
+  outline: var(--lg-focus-width) solid var(--lg-brand) !important;
+  outline-offset: var(--lg-focus-offset) !important;
+}
+
+/* ---- Hover and press (classes) ----------------------------------------------- */
+.lg-btn:not(:disabled):hover { background: var(--lg-brand-hover); border-color: var(--lg-brand-hover); filter: none; }
+.lg-btn:not(:disabled):active { background: var(--lg-brand-active); border-color: var(--lg-brand-active); }
+.lg-btn--ghost:not(:disabled):hover { background: var(--lg-brand-wash); color: var(--lg-brand); border-color: var(--lg-brand); }
+.lg-btn--ghost:not(:disabled):active { background: var(--lg-brand-tint); }
+.lg-btn--danger:not(:disabled):hover { background: var(--lg-danger-wash); color: var(--lg-danger-text); }
+.lg-input:hover:not(:disabled):not(:focus) { border-color: var(--lg-ink); }
+.lg-chip[role="button"]:hover, button.lg-chip:hover { background: var(--lg-brand-tint); }
+
+/* ---- Disabled ------------------------------------------------------------------ */
+/* Build 55: a disabled FIELD is drawn by the one read-only style in forms55.css
+   (grey wash, muted text), not faded; only a button fades. */
+.lg-btn:disabled { opacity: .45; cursor: not-allowed; }
+.lg-input:disabled { cursor: not-allowed; }
+input:disabled, select:disabled, textarea:disabled { cursor: not-allowed; }
+
+/* ---- Pressed (a toggle button that is on) ---------------------------------------------------- */
+[aria-pressed="true"].lg-btn--ghost { background: var(--lg-brand-chip); border-color: var(--lg-brand); }
+
+/* ---- Reduced motion -------------------------------------------------------------- */
+/* A person who has asked their system for less movement gets none: no smooth
+   scrolling, no transitions, no pulsing status dots. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important; scroll-behavior: auto !important;
+  }
+}

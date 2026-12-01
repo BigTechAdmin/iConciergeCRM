@@ -1,0 +1,69 @@
+-- =============================================================================
+-- 0082_first_run_administrator.sql
+--
+-- Clears `must_change_password` on the shipped first-run administrator, on a
+-- DEMONSTRATION install and nowhere else.
+--
+-- WHY THIS FILE EXISTS AT ALL
+-- `must_change_password` used to be decoration: migration 0055 set it on the
+-- seeded `gloria` account, but no server code ever read it. Login issued a full
+-- session token regardless and AuthService.validate returned the account's
+-- complete permission set, so the flag was enforced by exactly one thing, the
+-- web app choosing to render a change-password form. One curl went straight
+-- past it.
+--
+-- AuthGuard now enforces the flag for real: while it is set, a session reaches
+-- only /api/auth/change-password, /api/auth/me and /api/auth/logout. That is the
+-- security property that was missing, and it now applies where it actually
+-- matters:
+--
+--   • every staff account an administrator creates (AuthService.saveUser sets
+--     must_change_password = true on insert), and
+--   • every administrator-driven password reset (resetPassword sets it, and
+--     signs the person out everywhere).
+--
+-- Those are the cases where a person is handed a password by somebody else, and
+-- they can now genuinely do nothing until they have chosen their own.
+--
+-- WHY THE CLEARING IS NOW FENCED, AND WHAT THAT DECIDES
+-- This file used to clear the flag on every install, and said so: `gloria` is
+-- the first-run sign-in printed in the README, and it is the account all 43
+-- self-test suites sign in with. That reasoning is still exactly right for an
+-- EVALUATION. It was never right for a council.
+--
+-- A real council install is `node run.js seed --clean`, which strips every
+-- `-- @demo-begin … -- @demo-end` region before the file is executed. So the
+-- fence below is the whole mechanism, and it splits the two cases the way the
+-- installer already splits them:
+--
+--   DEMONSTRATION install  (Setup.bat option 1, and every self-test suite)
+--     The statement runs. The flag is cleared, `gloria` / `lgerp` signs in and
+--     works, the documentation is true and the suites are unaffected.
+--
+--   CLEAN install  (Setup.bat option 2, "real council use")
+--     The statement is stripped. The flag stays as migration 0055 set it, so the
+--     very first sign-in on the council's own system can reach nothing but the
+--     change-password screen. The published password gets somebody exactly as
+--     far as choosing a new one, and the password policy refuses `lgerp` as a
+--     new password (five characters against a floor of eight, and 'lgerp' is an
+--     organisation word it rejects outright).
+--
+-- It is not something an installer can skip, because it is the ABSENCE of a
+-- step rather than the presence of one. Choosing the demonstration profile for
+-- a real council would keep the published sign-in, but it would also load ten
+-- invented Armidale properties and their invented ratepayers into the register,
+-- which is not a thing that goes unnoticed.
+--
+-- Installs that already exist are reached instead by migration 0250, because a
+-- seed that has already been applied is never re-run and so cannot revisit them.
+--
+-- Idempotent: sets a boolean that is already false on re-run. Scoped to the one
+-- seeded username, so a council's own accounts are never touched.
+-- =============================================================================
+
+-- @demo-begin   demonstration data, stripped by `node run.js seed --clean` (see "SEED PROFILES" in db/run.js)
+UPDATE platform.app_user
+   SET must_change_password = false
+ WHERE username = 'gloria'
+   AND must_change_password;
+-- @demo-end

@@ -1,0 +1,46 @@
+# Writes against an AUDITED table that are issued through TenantService.query()
+# rather than TenantService.withUser(), so the audit row records no acting user.
+#
+# db/attributiontest.js holds this list and a budget. The budget may fall and may
+# not rise. A line here is a decision somebody made, not a thing nobody noticed —
+# the reason is beside it.
+#
+# To remove a line: thread the acting user through (most controllers already have
+# @ActingUser()), switch the call to tenant.withUser, delete the line, and lower
+# UNATTRIBUTED_BUDGET.
+#
+# ---- The server acting on its own behalf, where there is no person ----------
+# A sign-in attempt is made by somebody who has not yet proved who they are, so
+# stamping them on the row would assert something the server does not know.
+apps/api/src/auth/auth.service.ts:188  UPDATE platform.app_user
+apps/api/src/auth/auth.service.ts:202  UPDATE platform.app_user
+apps/api/src/auth/auth.service.ts:331  UPDATE platform.app_user
+apps/api/src/auth/auth.service.ts:410  UPDATE platform.app_user
+apps/api/src/auth/auth.service.ts:521  UPDATE platform.app_user
+
+# ---- A resident, who is not a staff user --------------------------------------
+# app.current_user_id is a platform.app_user id. A resident has a portal account,
+# not a staff account, so there is no value to put in it. The portal's own
+# records carry the customer id instead.
+apps/api/src/portal/portal.service.ts:5922  UPDATE property.customer_direct_debit
+
+# ---- Still to do, in rough order of consequence --------------------------------
+# Each of these is a change a person made and the audit row cannot name them.
+apps/api/src/auspost/auspost.service.ts:53  UPDATE platform.council
+apps/api/src/community/event-management.service.ts:1209  INSERT INTO property.communication
+apps/api/src/config/modules.service.ts:111  UPDATE platform.council
+apps/api/src/customers/customers.service.ts:78  UPDATE platform.council
+apps/api/src/email/email.service.ts:212  UPDATE platform.council
+apps/api/src/email/email.service.ts:229  UPDATE platform.council
+apps/api/src/identity/mfa.service.ts:137  UPDATE platform.app_user
+apps/api/src/identity/mfa.service.ts:164  UPDATE platform.app_user
+apps/api/src/identity/mfa.service.ts:187  UPDATE platform.app_user
+apps/api/src/identity/mfa.service.ts:306  UPDATE platform.app_user
+apps/api/src/identity/mfa.service.ts:334  UPDATE platform.app_user
+apps/api/src/identity/mfa.service.ts:348  UPDATE platform.app_user
+apps/api/src/identity/oidc.service.ts:551  UPDATE platform.app_user
+apps/api/src/notifications/notifications.service.ts:1212  INSERT INTO property.communication
+apps/api/src/privacy/privacy.service.ts:1063  UPDATE property.erasure_request
+apps/api/src/privacy/privacy.service.ts:1213  UPDATE property.erasure_request
+apps/api/src/rates/rates.service.ts:1306  UPDATE property.levy_run
+apps/api/src/rates/rates.service.ts:3936  UPDATE property.direct_debit_run

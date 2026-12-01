@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Build 46 (Changes for Claude version 11): OpenStreetMap blocks tile requests that do
+         not say which site they come from ("Access blocked ... tile usage policy"). This is
+         carried in the page itself, so it holds whatever server or proxy sends the page. -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>iConciergeCRM</title>
+    <!-- The tab icon. Generated from the council's colour and name at startup
+         (branding.tsx); this file is the pre-JavaScript default and the thing a
+         council can simply overwrite in the unzipped folder. Before this the app
+         had no icon at all, so every one of the dozen tabs a rates officer keeps
+         open showed the browser's blank-document glyph. -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <!-- serve.cjs generates this from brand.json, so the installed-app name and
+         splash colour are the council's without a rebuild. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#0b5e56" />
+    <style>
+      /* ---- Inter, served from this build --------------------------------------
+         This used to be a <link> to Google's font CDN, and on a council PC
+         that request can never succeed: the install is offline by policy on most
+         NSW council networks. So it bought nothing and cost three things — first
+         paint waited on a DNS/TCP attempt to a host that will never answer
+         (seconds, on a network that black-holes rather than refuses), the
+         typeface the product was designed in never actually rendered, and every
+         staff page load made an outbound Google request that procurement is
+         entitled to ask about. (The host is not named anywhere in this file on
+         purpose: vite keeps HTML comments, so a council security scan grepping
+         the shipped page for it should find nothing at all — not a mention in
+         an explanation of why it is gone.)
+
+         Two files, both the VARIABLE face, so weights 400/500/600/700/800 — all
+         five the app uses — come out of one download per subset instead of five.
+         Latin plus Latin Extended, because a NSW council's customer register is
+         full of European surnames; the other nine subsets Google served are not.
+         133 KB total, inside the zip, licensed SIL OFL (see fonts/Inter-OFL.txt).
+         Italic is not vendored: the one italic in the product is the "—"
+         placeholder in an empty table cell, and a synthesised oblique is the
+         right trade for another 52 KB. `font-display: swap` keeps text visible
+         either way. */
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url(/fonts/inter-latin.woff2) format('woff2-variations');
+        unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+      }
+      @font-face {
+        font-family: 'Inter';
+        font-style: normal;
+        font-display: swap;
+        font-weight: 100 900;
+        src: url(/fonts/inter-latin-ext.woff2) format('woff2-variations');
+        unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+      }
+
+      /* ---- The council's brand ------------------------------------------------
+         The FLOOR, not the answer. branding.tsx derives the council's nine tokens
+         from the one colour in brand.json and writes them onto <html> as inline
+         custom properties before React renders — an element's own style attribute
+         outranks this rule, so the council's colour always wins and this block is
+         what `var()` resolves to when there is no config, no JavaScript, or a
+         plain `vite dev`. Values are the shipped teal put through deriveBrand(),
+         so they are the same numbers the runtime produces for #0b5e56.
+         Do not hand-edit: a council changes brand.json, not this file. */
+      :root {
+        --lg-brand: #0b5e56;
+        --lg-brand-on: #ffffff;
+        --lg-brand-hover: #0a534c;
+        --lg-brand-active: #094943;
+        --lg-brand-light: #27716a;
+        --lg-brand-wash: #f8fafa;
+        --lg-brand-tint: #eff5f4;
+        --lg-brand-chip: #eaf1f1;
+        --lg-brand-edge: #e2eceb;
+      }
+
+      /* Inter is the primary UI typeface; the system stack is the offline fallback. */
+      html, body { margin: 0; font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+      /* one font across the whole app, including native form controls + dropdown options */
+      input, select, textarea, button, option, optgroup { font-family: inherit; font-size: 14px; }
+      /* a disabled button must LOOK disabled, so it never appears clickable */
+      button:disabled { opacity: .45 !important; cursor: not-allowed !important; }
+      * { box-sizing: border-box; }
+
+      /* ---- Hover feedback: make it obvious what you're pointing at ---- */
+      /* Left-hand menu rows (the brand colour): a white overlay on hover. !important beats the
+         inline background:transparent the menu rows set. */
+      .lg-nav-item { transition: background .12s ease; }
+      .lg-nav-item:hover { background: rgba(255,255,255,.20) !important; cursor: pointer; }
+      /* Table rows in every search screen: a soft brand tint on the row you're on.
+         Only where the row actually DOES something. The tint was unconditional,
+         so the Customers, Property, Streets and Suburbs registers lit a row up
+         under the cursor and then ignored the click: those grids open a record
+         from the row menu, not from the row. A hover cue that promises an
+         action the row does not have is a small lie the officer re-tests every
+         time. DataGrid marks a clickable row with lg-rowclick. */
+      tr.lg-row { transition: background .12s ease; }
+      tr.lg-row.lg-rowclick:hover > td { background: var(--lg-brand-tint) !important; }
+      /* Every button gives a subtle press-ready cue on hover. */
+      button:not(:disabled):hover { filter: brightness(0.95); }
+      /* Clickable breadcrumb segments: underline + full white on hover. */
+      .lg-crumb:hover { color: var(--lg-brand-on, #fff) !important; text-decoration: underline; text-underline-offset: 2px; }
+      /* Redesigned dashboards: main chart + right rail, collapsing to one column. */
+      .lg-dash-2col { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(280px, 1fr); gap: 16px; align-items: start; }
+      @media (max-width: 959.98px) { .lg-dash-2col { grid-template-columns: 1fr; } }
+      /* Dashboard tab strip: scrolls horizontally but hides the native scrollbar
+         (navigated with the chevron arrows instead). */
+      .lg-tabstrip { scrollbar-width: none; -ms-overflow-style: none; scroll-behavior: smooth; }
+      .lg-tabstrip::-webkit-scrollbar { display: none; height: 0; }
+      /* ===================================================================
+         THE MAIN MENU'S OWN SCROLLBAR, AND THE CUE THAT IT HAS BEEN SCROLLED.
+
+         The menu is longer than any window, so it scrolls. It was scrolling
+         with the operating system's default scrollbar, which on Windows is an
+         opaque light-grey track with a raised arrow button at each end — drawn
+         straight down the middle of a dark teal panel, in a widget style from
+         another decade. It looked like damage, and it was reported as damage.
+
+         Worse than the ornament was what it did NOT say. A scrolled list clips
+         whatever row happens to straddle the top edge, so the first thing in
+         the menu was half a word with nothing above it explaining why, which
+         reads as a layout that has broken rather than as a list with more above
+         it. The arrow buttons were the only hint, and they are the part that
+         looks least like this product.
+
+         So: a slim translucent thumb with no buttons and no track, in the
+         menu's own colour, plus a soft band at each end that appears ONLY when
+         there is something beyond that edge. The band is a background-attachment
+         trick (two fixed shadows under two scrolling covers), which means it is
+         driven by the scroll position itself with no scroll listener and no
+         re-render — it cannot get out of step with the list.
+
+         `--lg-brand` is the menu's background, so the covers stay correct when
+         a council sets its own colour. Both halves of the scrollbar styling are
+         written: `scrollbar-width`/`scrollbar-color` is the standard property
+         (Firefox, and Chrome 121+), `::-webkit-scrollbar-*` is what older Edge
+         and Chrome on a council SOE actually read, and
+         `::-webkit-scrollbar-button` is the line that removes the arrows.
+         =================================================================== */
+      .lg-navlist {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255, 255, 255, .32) transparent;
+        scroll-padding-block: 10px;
+        background-image:
+          linear-gradient(var(--lg-brand, #0b5e56) 30%, rgba(0, 0, 0, 0)),
+          linear-gradient(rgba(0, 0, 0, 0), var(--lg-brand, #0b5e56) 70%),
+          linear-gradient(rgba(0, 0, 0, .38), rgba(0, 0, 0, 0)),
+          linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, .38));
+        background-position: 0 0, 0 100%, 0 0, 0 100%;
+        background-repeat: no-repeat;
+        background-size: 100% 24px, 100% 24px, 100% 16px, 100% 16px;
+        background-attachment: local, local, scroll, scroll;
+      }
+      .lg-navlist::-webkit-scrollbar { width: 10px; }
+      .lg-navlist::-webkit-scrollbar-track { background: transparent; }
+      .lg-navlist::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+      .lg-navlist::-webkit-scrollbar-corner { background: transparent; }
+      .lg-navlist::-webkit-scrollbar-thumb {
+        background-color: rgba(255, 255, 255, .28);
+        border: 3px solid transparent;
+        background-clip: content-box;
+        border-radius: 999px;
+      }
+      .lg-navlist::-webkit-scrollbar-thumb:hover { background-color: rgba(255, 255, 255, .46); background-clip: content-box; }
+      /* Shared list/register scroll region: the table scrolls INSIDE this box so
+         its column headers stay pinned (position:sticky) and never scroll away,
+         on any screen. Wrap a register table's <table> in <div class="lg-gridwrap">
+         — or, from React, render <RegisterScroll> from GridChrome, which is this
+         box and the table together. Header cells are given an opaque background
+         so body rows never show through behind the pinned header.
+
+         The header block is ONE quiet band closed by ONE hairline (see the long
+         note on `th` in src/ui.ts). Two things used to fight that here:
+
+           • `box-shadow: inset 0 -1px 0 #8a9099` painted a second, paler rule on
+             the same edge as the real border, so Properties, Rates and Assets
+             drew a visible 2px double line under their headers. The border is
+             the rule; the shadow is gone.
+           • `tr:nth-child(2) th { top: 30px }` guessed the label row's height.
+             It is 43px wherever the columns are sortable (`.lg-sortbtn` carries
+             `min-height: 24px` for WCAG 2.5.8), so the filter row rode 13px up
+             over the labels the moment a register scrolled. GridChrome MEASURES
+             the label row and publishes its height as `--lg-head-h`; the value
+             below is only the pre-measurement fallback. */
+      /* position: relative so the grid's own scroller is the containing block
+         for the visually hidden labels inside it. Without it those absolutely
+         positioned spans escaped the scroller and stretched the PAGE, so a short
+         register could be scrolled down past the end of the app into blank
+         space (testers, 6 November). */
+      .lg-gridwrap { overflow: auto; max-height: calc(100vh - 150px); position: relative; }
+      .lg-gridwrap table { border-collapse: separate !important; border-spacing: 0; }
+      .lg-gridwrap thead th { position: sticky; top: 0; z-index: 3; background: var(--lg-head-fill, #fbfbfc); }
+      .lg-gridwrap thead tr:nth-child(2) th { top: var(--lg-head-h, 43px); }
+      /* The one rule, on the LAST row of the header block, whether that is a
+         filter row or a lone row of labels. A cell that states its own
+         border-bottom inline (a table with a style of its own) still wins. */
+      .lg-gridwrap thead tr:last-child th { border-bottom: 1px solid var(--lg-bd, #656b74); }
+
+      /* ---- A REGISTER CELL IS ONE LINE ---------------------------------------
+         A register is read by scanning down a column. A cell that wraps to five
+         lines turns twenty rows into four, and the officer scrolls to compare a
+         list that was meant to fit on one screen. So a data cell keeps to one
+         line and shortens with an ellipsis, and DataGrid puts the whole value in
+         the cell's tooltip so nothing is lost.
+
+         The clip is on the CELL and on nothing inside it. An earlier version
+         put it on the cell's children too, so that a two-line cell shortened
+         each line separately — and that made every one of those children a
+         clipped element with no tooltip of its own, which is the exact fault
+         this product measures for. The cell carries the tooltip, so the cell
+         is the one thing allowed to do the clipping. */
+      td.lg-cellreg {
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+      }
+
+      /* ---- Keyboard focus (WCAG 2.4.7 Focus Visible) --------------------------
+         Three controls used `outline: none` with nothing put back, which makes
+         the app unusable by keyboard: you tab and nothing visibly moves. One
+         global :focus-visible rule gives every interactive element the same
+         strong ring — :focus-visible rather than :focus, so a MOUSE click on a
+         button does not leave a ring behind, which is the reason people reach
+         for `outline:none` in the first place. It is !important on purpose: it
+         has to beat the inline styles that would otherwise remove it. */
+      :where(a, button, input, select, textarea, summary, [tabindex], [contenteditable="true"]):focus-visible {
+        outline: 3px solid var(--lg-brand) !important;
+        outline-offset: 2px !important;
+      }
+      /* Date and time boxes (WF-H5, measured on the timesheet, roster and leave
+         screens): the last Tab stop inside one is its own calendar or clock
+         button, and while that button has focus the box matches neither :focus
+         nor :focus-visible, so the ring vanished on every date and time field.
+         :focus-within holds it for the whole time focus is anywhere in the box. */
+      input:is([type="date"], [type="time"], [type="datetime-local"], [type="month"], [type="week"]):focus-within {
+        outline: 3px solid var(--lg-brand) !important;
+        outline-offset: 2px !important;
+      }
+      /* On the brand-coloured sidebar and drawer header a brand-coloured ring is invisible. */
+      .lg-sidebar :where(a, button, input, [tabindex]):focus-visible,
+      .lg-drawer-head :where(a, button, input, [tabindex]):focus-visible {
+        outline-color: var(--lg-brand-on) !important;
+      }
+      /* ---- The left menu's search box (WCAG 1.4.3, AA) ----------------------
+         The menu search sits on a white wash over the brand colour, and its
+         placeholder was never given a colour, so it painted in the browser's
+         own default (#757575). Measured on the composited render, that is
+         1.30:1 against the teal, on every signed-in screen: the box reads as an
+         empty slot, and a menu search nobody can see is one of the mechanisms
+         this product cites for 2.4.5 Multiple Ways. An automatic checker cannot
+         see it either, because ::placeholder is out of reach of the DOM.
+         A white overlay keeps it brand-derived, so it stays right whatever
+         colour the council chooses, and `opacity: 1` is needed because Firefox
+         still fades a placeholder by default. */
+      .lg-sidebar input::placeholder {
+        color: rgba(255, 255, 255, .85);
+        opacity: 1;
+      }
+      /* Skip link: off-screen until focused, then the first thing you reach. */
+      .lg-skip { position: absolute; left: -9999px; top: 0; z-index: 200; min-height: 24px; display: inline-flex; align-items: center; }
+      .lg-skip:focus { left: 8px; top: 8px; background: var(--lg-brand); color: var(--lg-brand-on); padding: 10px 16px; border-radius: 8px; font-weight: 700; font-size: 14px; text-decoration: none; min-height: 24px; display: inline-flex; align-items: center; }
+      /* Sortable column headers: the whole cell is the hit area, and the button
+         inside it inherits the header's own type styling. */
+      .lg-sortbtn { all: unset; display: inline-flex; align-items: center; gap: 4px; cursor: pointer; width: 100%; min-height: 24px; }
+
+      /* ---- Target Size (Minimum) — WCAG 2.2, 2.5.8, Level AA -----------------
+         New in WCAG 2.2 and easy to miss, because nothing looks wrong: a control
+         can be perfectly legible and still be a 13-pixel-tall target. Measured
+         across the app, 810 controls were under the 24x24 CSS-pixel minimum, on
+         244 of the 273 screens. They fall into four shared shapes, and all four
+         are fixed here rather than at 810 call sites.
+
+         Every rule below sets a MINIMUM BOX, not a new size. The controls
+         concerned already sit inside padded rows that are taller than 24px, so
+         growing the control to fill the row it is already in changes the hit
+         area and nothing else on screen. The one visible change is the checkbox,
+         and that is unavoidable: a 13px checkbox cannot be a 24px target while
+         staying 13px. 18px plus the row spacing around it is the smallest that
+         passes, and it is easier to hit for everyone. */
+      .lg-nav-item, .lg-sidebar button { min-height: 24px; }
+
+      /* ---- Focus Not Obscured (Minimum) — WCAG 2.2, 2.4.11, Level AA -------
+         The left menu's user badge and search box were once `position: sticky`
+         at the top of a 181px-tall header with the menu scrolling UNDERNEATH
+         them. Tabbing down the menu therefore reached rows that the browser
+         scrolled into view but the header then completely covered: focus was on
+         "Asset Register", the ring was drawn behind the header, and a sighted
+         keyboard user could not see where they were. Measured: a row scrolled
+         to that position had zero visible pixels.
+
+         The sidebar's own layout is what fixed that — the header is a fixed
+         flex row and only the LIST scrolls, so nothing can pass under anything
+         (see the long note on the <nav> in App.tsx). These margins are the belt
+         to that braces: `scroll-margin` is the mechanism for telling the browser
+         how much room to leave around an element when it scrolls it into view
+         for focus, so a row tabbed to at either end of the list is never flush
+         against the edge of its scroll box, half-clipped by a rounding error or
+         a focus ring drawn outside the row (2.4.11), and never a partly-covered
+         click target (2.5.8). */
+      .lg-sidebar button, .lg-sidebar .lg-nav-item { scroll-margin-top: 8px; scroll-margin-bottom: 12px; }
+      /* And the sticky screen header on the content side, for the same reason. */
+      .lg-screen input, .lg-screen select, .lg-screen textarea, .lg-screen button, .lg-screen a { scroll-margin-top: 84px; }
+      /* The sub-module chevron in the left menu was 13.5 x 13. */
+      .lg-sidebar button[aria-expanded] { min-width: 24px; }
+      /* Row-select and filter checkboxes across every register. */
+      /* :where() so a screen that sets its own margin or size on a box, with a
+         class now rather than an inline style, still gets it (Styling S5). */
+      :where(input[type="checkbox"], input[type="radio"]) { width: 18px; height: 18px; margin: 3px; }
+      /* Small icon buttons in toolbars, drawer headers and row cogs. */
+      button, [role="button"], [role="menuitem"] { min-height: 24px; }
+
+      /* ---- Reflow — WCAG 1.4.10, Level AA ------------------------------------
+         At 320 CSS pixels every register screen scrolled sideways: the fixed
+         240px menu, the centred card's 24px margins and the register table all
+         insisted on their desktop width at once, so the CONTENT scrolled with
+         the page instead of inside its own box. Two-dimensional scrolling of a
+         data table is allowed by 1.4.10; scrolling the whole page to read a row
+         is not.
+
+         Below 960px the menu becomes a drawer behind a Menu button instead of a
+         full-height sticky column, the card loses its margins, and
+         the register scroll box takes over horizontal scrolling — so the page
+         itself fits 320px and only the table moves. */
+      @media (max-width: 959.98px) {
+        /* The menu does NOT stack above the content here (9 November). Below
+           960px it becomes a drawer behind a Menu button in a slim bar at the
+           top, so the screen keeps the whole width and the menu is one press
+           away: see "The shell below 960px" in src/styles/components.css. */
+        .lg-screen { margin: 0 !important; border-left: none !important; border-right: none !important; border-radius: 0 !important; max-width: none !important; }
+        .lg-gridwrap { max-height: none; }
+      }
+      /* The register's own scroll box owns horizontal overflow at every width,
+         so a wide table never widens the document. */
+      .lg-gridwrap { max-width: 100%; overflow-x: auto; }
+
+      /* ---- Reflow, part two: what a SCREEN does inside the stacked column ----
+         WCAG 1.4.10, Level AA.
+
+         The rules above reflow the SHELL: below 900px the menu becomes a block
+         above the content and the card loses its margins, so the frame fits
+         320 CSS pixels. Measuring all 288 menu destinations in a browser at 320
+         px showed that was only half the job. 65 screens still made the PAGE
+         scroll sideways (the widest 938px) and 14 pushed content past the right
+         edge with no scroll box and no page scroll to reach it at all, which is
+         worse than scrolling: 163 pieces of text that simply could not be read.
+
+         Six shapes accounted for every one of them, so they are fixed here once
+         rather than on 65 screens:
+
+           1. A TABLE WITH NO SCROLL BOX. Registers are fine - they render
+              through RegisterScroll and their table already sits in
+              `.lg-gridwrap`. 34 screens hand-roll a <table> instead, and a data
+              table is exactly what 1.4.10 exempts, PROVIDED the two-dimensional
+              scrolling belongs to the table and not to the page. So the element
+              holding an unwrapped table becomes that scroll box. The table's own
+              layout is untouched, which matters: a register squashed into
+              unreadable columns would be a worse defect than the one being
+              fixed.
+           2. A FLEX ROW THAT WILL NOT WRAP - a toolbar, a tab strip, a scope
+              bar. Wrapping costs nothing at desktop width, because a row only
+              wraps when it has run out of room.
+           3. A FORM CONTROL WIDER THAN ITS COLUMN. A <select> is as wide as its
+              longest option, and as a flex item its automatic minimum size
+              beats `max-width`, so it needs `min-width: 0` as well. A file input
+              cannot shrink below its intrinsic width without an explicit one.
+           4. A <fieldset>, whose default `min-inline-size: min-content` stops it
+              shrinking however narrow the screen gets.
+           5. A LAYOUT GRID with a fixed sidebar column or a fixed column count.
+              Below 640px these stack. A grid whose columns carry MEANING, such
+              as the seven days of a month, carries `lg-calendar` and keeps them.
+           6. A TWO-PANE ROW whose second pane is `flex: 1 1 0%`. A zero basis
+              fits any line, so the pane never wraps: it is handed whatever is
+              left beside a fixed sidebar (measured: 52px) and its content is
+              clipped. A real basis below 640px makes the two panes stack.
+
+         The narrow widths are the only ones affected. Both blocks are inside a
+         media query, and all 288 screens were photographed at 1440px before and
+         after: 274 came back byte-identical and the other 14 differ only in
+         content that moves on its own anyway, a clock, an uptime, a live
+         dashboard figure, the pulsing dot in the environment chip.
+
+         `:has()` is what lets a stylesheet put the scroll box on the element
+         that HOLDS the table, which is the only way to leave the table's own
+         layout alone. Chromium, Edge, Safari and Firefox have all shipped it; a
+         browser without it simply keeps today's behaviour at narrow widths. */
+      @media (max-width: 959.98px) {
+        #lg-main *:has(> table):not(.lg-gridwrap) { overflow-x: auto !important; }
+        /* The class forms (.lg-flex, .lg-col, .lg-grid, .lg-flex-1) are the same
+           layouts after the screens moved off inline styles (Styling S5). */
+        #lg-main :is([style*="display: flex"], .lg-flex):not([style*="flex-direction: column"]):not(.lg-col):not(.lg-tabstrip),
+        #lg-main :is([style*="display: inline-flex"], .lg-inline-flex):not([style*="flex-direction: column"]):not(.lg-col):not(button) { flex-wrap: wrap; }
+        #lg-main input, #lg-main select, #lg-main textarea { max-width: 100%; min-width: 0; }
+        #lg-main input[type="file"] { width: 100%; }
+        #lg-main fieldset { min-width: 0; }
+        /* A month grid scrolls sideways inside its own box instead of stacking:
+           see the note in CommunityWorkspace.tsx. 560px is seven columns still
+           wide enough to hold a date and an event chip. */
+        .lg-calendar { min-width: 560px; }
+      }
+      @media (max-width: 640px) {
+        #lg-main :is([style*="display: grid"], .lg-grid):not(.lg-calendar) { grid-template-columns: minmax(0, 1fr) !important; }
+        #lg-main [style*="min-width"]:not(table):not(.lg-gridwrap *) { min-width: 0 !important; }
+        #lg-main :is([style*="display: flex"], .lg-flex) { min-width: 0; }
+        #lg-main :is([style*="display: flex"], .lg-flex):not([style*="flex-direction: column"]):not(.lg-col) > :is([style*="flex: 1 1 0%"], .lg-flex-1, .lg-flex-2, .lg-flex-3) { flex-basis: 16rem !important; }
+      }
+      /* A required field a refused press found empty, in the alert's own red
+         (General Requirements, 6 November): every form that uses the shared
+         required-field rule marks the field aria-invalid, and the guided forms
+         add lg-missing on Next. */
+      input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="true"], .lg-missing {
+        border-color: var(--lg-danger-text, #a03) !important; background-color: var(--lg-danger-wash, #fdecea) !important; box-shadow: 0 0 0 2px rgba(170, 0, 51, .16) !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

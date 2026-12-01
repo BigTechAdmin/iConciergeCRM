@@ -1,0 +1,77 @@
+# =============================================================================
+# DEVELOPMENT ONLY (build 56, remediation plan SEC-04 and ARC-03).
+#
+# This file is for a developer's own machine. The database password here is a
+# development value, and the database port is published on 127.0.0.1 only, so
+# nothing else on the network can reach it. Do NOT run this on a server.
+#
+# A server uses docker-compose.production.yml, which has no default secrets
+# (it refuses to start without them), publishes no database port, runs the
+# built images rather than installing packages at start-up, and keeps the API
+# behind the TLS proxy.
+# =============================================================================
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: lgerp
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-lgerp-dev-only}
+      POSTGRES_DB: LGERP
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lgerp -d LGERP"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  migrate:
+    image: node:22-alpine
+    working_dir: /app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://lgerp:${POSTGRES_PASSWORD:-lgerp-dev-only}@db:5432/LGERP
+    volumes:
+      - ./:/app
+    # The db folder ships its own locked dependencies; nothing is installed here.
+    command: sh -c "cd db && node run.js migrate && node run.js seed"
+
+  api:
+    build: ./apps/api
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      PORT: "3000"
+      DEFAULT_COUNCIL: DEMO
+      LGERP_ENVIRONMENT: development
+      # one database per council; the DEMO council maps to the LGERP database
+      TENANT_REGISTRY: '[{"code":"DEMO","connectionString":"postgres://lgerp:${POSTGRES_PASSWORD:-lgerp-dev-only}@db:5432/LGERP"}]'
+      # Build 40: where Administration, Backups writes a Back up now. A folder of the
+      # server's (LGERP_BACKUP_HOST_DIR, for example /mnt/lgerp-backups/manual) is mounted
+      # there, so the file outlives the container.
+      BACKUP_DIR: /backups
+    volumes:
+      - ${LGERP_BACKUP_HOST_DIR:-./backups}:/backups
+    ports:
+      - "127.0.0.1:3000:3000"
+
+  web:
+    image: node:22-alpine
+    working_dir: /app
+    depends_on:
+      - api
+    environment:
+      VITE_API_BASE: http://localhost:3000
+    volumes:
+      - ./apps/web:/app
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "127.0.0.1:5173:5173"
+
+volumes:
+  pgdata:

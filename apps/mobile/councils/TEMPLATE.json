@@ -1,0 +1,47 @@
+{
+  "code": "REPLACE_ME",
+  "distribution": "store",
+  "notes": "Who at the council owns this app, who holds the Apple Developer account, and when its certificates were last renewed. Free text; use null if you have nothing to say yet.",
+
+  "council": {
+    "name": "Replace Me Shire Council",
+    "shortName": "Replace Me",
+    "state": "NSW"
+  },
+
+  "app": {
+    "displayName": "Replace Me",
+    "storeName": "Replace Me Shire Council",
+    "slug": "replaceme-resident",
+    "scheme": "replacemecouncil",
+    "version": "1.0.0",
+    "iosBundleIdentifier": "au.gov.nsw.replaceme.resident",
+    "androidPackage": "au.gov.nsw.replaceme.resident"
+  },
+
+  "api": {
+    "url": "https://resident.replaceme.nsw.gov.au",
+    "configUrl": "https://www.replaceme.nsw.gov.au/.well-known/lgerp-resident.json",
+    "councilCode": "REPLACE_ME"
+  },
+
+  "brand": {
+    "colour": "#14304f",
+    "logo": null
+  },
+
+  "support": {
+    "phone": "02 0000 0000",
+    "url": "https://www.replaceme.nsw.gov.au/contact-us",
+    "email": null
+  },
+
+  "store": {
+    "expoOwner": null,
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": "https://www.replaceme.nsw.gov.au/privacy"
+  }
+}

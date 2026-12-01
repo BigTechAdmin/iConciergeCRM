@@ -1,0 +1,17 @@
+/* Build 61: the Overview tab on Home (HomeOverview.tsx), from the design brief. */
+.lg-overview { padding: var(--lg-sp-4) 0; display: flex; flex-direction: column; gap: var(--lg-sp-4); }
+.lg-overview__hello { display: flex; align-items: baseline; gap: var(--lg-sp-3); flex-wrap: wrap; }
+.lg-overview__title { margin: 0; font-size: 20px; font-weight: 700; color: var(--lg-ink); }
+.lg-overview__metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--lg-sp-3); }
+.lg-overview__value { font-size: 26px; font-weight: 800; color: var(--lg-ink); line-height: 1.15; }
+.lg-overview__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--lg-sp-3); align-items: start; }
+.lg-overview__bars { display: flex; align-items: flex-end; gap: 10px; height: 150px; padding-top: 6px; }
+.lg-overview__bar { flex: 1 1 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; min-width: 0; }
+.lg-overview__bar-fill { width: 100%; max-width: 38px; height: var(--lg-bar-h, 0%); min-height: 2px; background: var(--lg-brand); border-radius: 4px 4px 0 0; }
+.lg-overview__bar-label { font-size: 11.5px; color: var(--lg-mut); }
+.lg-overview__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.lg-overview__quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; }
+.lg-overview__quick .lg-btn--ghost { text-align: left; }
+.lg-overview__recent { list-style: none; margin: 0; padding: 0; }
+.lg-overview__recent > li { display: flex; justify-content: space-between; gap: var(--lg-sp-2); padding: 7px 0; border-bottom: 1px solid var(--lg-row-rule, var(--lg-bd)); font-size: 13px; }
+.lg-overview__recent > li:last-child { border-bottom: 0; }

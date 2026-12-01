@@ -1,0 +1,2001 @@
+AssessmentNo,PropertyAddress,Suburb,Postcode,RatingCategory,LandValue,OwnerName,OwnerType,Pensioner,OpeningArrears
+BSC100001,119 Hill Drive,Mount Ivory,2889,Residential,721000,"Okafor, Liam",person,N,0.00
+BSC100002,361 Hill Place,Wattle Flat,2890,Farmland,1443000,Kowalski Pastoral Co,organisation,N,0.00
+BSC100003,223 Park Road,Mount Ivory,2889,Residential,182000,"Andersson, Hemi",person,N,0.00
+BSC100004,479 Station Road,Ardenvale,2891,Farmland,2877000,Andersson Holdings,organisation,N,0.00
+BSC100005,172 River Street,Cobbers Creek,2892,Residential,181000,"Brown, David",person,N,0.00
+BSC100006,302 Church Drive,Mount Ivory,2889,Residential,255000,"Nguyen, Fatima",person,N,0.00
+BSC100007,256 Station Drive,Barunga,2887,Farmland,501000,Okafor Holdings,organisation,N,0.00
+BSC100008,373 Hill Drive,Barunga,2887,Business,1970000,Fletcher Pastoral Co,organisation,N,0.00
+BSC100009,322 Hill Drive,Ardenvale,2891,Business,609000,"Romano, Chloe",person,N,0.00
+BSC100010,159 Kurrajong Place,Barunga,2887,Farmland,2415000,"Yilmaz, Sam",person,N,766.22
+BSC100011,286 Banksia Place,Kellerton,2888,Farmland,1290000,"Patel, Grace",person,N,1761.56
+BSC100012,243 Hill Lane,Kellerton,2888,Residential,555000,"Fletcher, Grace",person,N,0.00
+BSC100013,50 Hill Place,Ardenvale,2891,Residential,447000,"Yilmaz, Aroha",person,N,0.00
+BSC100014,390 Banksia Place,Kellerton,2888,Business,892000,"Andersson, Tom",person,N,0.00
+BSC100015,323 Park Lane,Cobbers Creek,2892,Residential,853000,"Romano, Sophie",person,N,337.10
+BSC100016,431 Mill Avenue,Wattle Flat,2890,Residential,296000,"Singh, Chloe",person,N,0.00
+BSC100017,75 Mill Avenue,Mount Ivory,2889,Residential,750000,"Brown, James",person,N,0.00
+BSC100018,346 Banksia Place,Cobbers Creek,2892,Business,485000,"Singh, Fatima",person,N,0.00
+BSC100019,62 Banksia Road,Kellerton,2888,Mixed,816000,"Nguyen, Wei",person,N,0.00
+BSC100020,441 Hill Drive,Wattle Flat,2890,Residential,324000,"Singh, Sophie",person,N,3301.79
+BSC100021,469 Kurrajong Lane,Kellerton,2888,Residential,315000,"Haddad, Wei",person,N,0.00
+BSC100022,277 Banksia Drive,Ardenvale,2891,Business,434000,Singh Nominees,organisation,N,0.00
+BSC100023,421 Station Road,Ardenvale,2891,Residential,264000,"Romano, Priya",person,Y,0.00
+BSC100024,15 Mill Lane,Wattle Flat,2890,Mixed,1242000,"Rossi, James",person,N,1909.69
+BSC100025,262 Park Lane,Cobbers Creek,2892,Residential,279000,"Rossi, Sam",person,N,2918.88
+BSC100026,472 Church Drive,Mount Ivory,2889,Farmland,622000,Patel Holdings,organisation,N,4718.02
+BSC100027,396 Forest Lane,Wattle Flat,2890,Business,1480000,Rossi Rural Pty Ltd,organisation,N,0.00
+BSC100028,111 Forest Avenue,Mount Ivory,2889,Residential,488000,"Singh, Fatima",person,N,1176.20
+BSC100029,307 River Street,Cobbers Creek,2892,Residential,340000,"Kelly, Fatima",person,N,0.00
+BSC100030,404 Park Avenue,Mount Ivory,2889,Residential,246000,"Okafor, Liam",person,N,0.00
+BSC100031,396 Mill Road,Barunga,2887,Business,1986000,"Rossi, Liam",person,N,0.00
+BSC100032,24 River Drive,Mount Ivory,2889,Mixed,1106000,"Patel, Tom",person,N,0.00
+BSC100033,65 Forest Avenue,Mount Ivory,2889,Residential,515000,"Patel, Liam",person,N,3767.55
+BSC100034,28 Kurrajong Lane,Wattle Flat,2890,Residential,318000,"Nguyen, Hemi",person,N,1363.35
+BSC100035,250 Mill Lane,Kellerton,2888,Residential,402000,"Haddad, Ruby",person,N,2281.36
+BSC100036,398 River Street,Cobbers Creek,2892,Residential,252000,"Zhang, Hemi",person,N,0.00
+BSC100037,167 Mill Avenue,Wattle Flat,2890,Farmland,1052000,Okafor Enterprises,organisation,N,0.00
+BSC100038,394 Federation Avenue,Cobbers Creek,2892,Farmland,1672000,"Okafor, Sophie",person,N,0.00
+BSC100039,4 Bridge Drive,Cobbers Creek,2892,Residential,616000,"Papadopoulos, Priya",person,N,0.00
+BSC100040,454 Hill Avenue,Cobbers Creek,2892,Residential,708000,"Kowalski, Margaret",person,N,0.00
+BSC100041,87 Park Place,Barunga,2887,Mining,1823000,Papadopoulos Rural Pty Ltd,organisation,N,0.00
+BSC100042,455 Forest Place,Mount Ivory,2889,Residential,788000,"Zhang, Sophie",person,Y,0.00
+BSC100043,10 Banksia Road,Kellerton,2888,Residential,637000,"Singh, Liam",person,N,2795.43
+BSC100044,22 Forest Avenue,Barunga,2887,Mixed,897000,"Zhang, Aroha",person,N,417.78
+BSC100045,351 Kurrajong Road,Mount Ivory,2889,Residential,795000,"Patel, Ruby",person,N,520.00
+BSC100046,173 Federation Avenue,Ardenvale,2891,Residential,863000,"Rossi, Margaret",person,Y,0.00
+BSC100047,278 Forest Road,Ardenvale,2891,Business,1227000,"Andersson, Wei",person,N,0.00
+BSC100048,452 Bridge Avenue,Wattle Flat,2890,Residential,517000,"Yilmaz, David",person,N,0.00
+BSC100049,197 Market Lane,Barunga,2887,Business,2267000,"Rossi, Chloe",person,N,0.00
+BSC100050,27 Bridge Lane,Kellerton,2888,Residential,510000,"Yilmaz, Grace",person,Y,1848.31
+BSC100051,206 Market Lane,Kellerton,2888,Business,761000,"Kelly, Chloe",person,N,0.00
+BSC100052,310 Market Lane,Barunga,2887,Residential,489000,"Brown, Tom",person,N,0.00
+BSC100053,17 Banksia Drive,Mount Ivory,2889,Mining,1139000,Nguyen Holdings,organisation,N,2546.90
+BSC100054,87 Banksia Lane,Mount Ivory,2889,Residential,289000,"Yilmaz, Chloe",person,N,0.00
+BSC100055,286 River Avenue,Barunga,2887,Residential,448000,"Kowalski, David",person,Y,2245.23
+BSC100056,62 Bridge Place,Barunga,2887,Residential,277000,"Yilmaz, Grace",person,N,2897.05
+BSC100057,295 Park Road,Wattle Flat,2890,Farmland,2489000,"Rossi, Margaret",person,N,2545.59
+BSC100058,257 Kurrajong Street,Mount Ivory,2889,Residential,370000,"Fletcher, Tom",person,Y,0.00
+BSC100059,305 Station Street,Barunga,2887,Residential,855000,"Okafor, Sophie",person,N,0.00
+BSC100060,163 Forest Place,Kellerton,2888,Mixed,433000,"Kelly, Wei",person,N,0.00
+BSC100061,387 Mill Lane,Ardenvale,2891,Residential,530000,"Papadopoulos, Tom",person,N,0.00
+BSC100062,21 Bridge Place,Barunga,2887,Residential,188000,"Zhang, Margaret",person,N,3699.79
+BSC100063,398 Church Avenue,Ardenvale,2891,Farmland,2792000,Kelly Enterprises,organisation,N,0.00
+BSC100064,356 Park Drive,Mount Ivory,2889,Residential,502000,"Kowalski, Sam",person,N,2099.95
+BSC100065,238 Banksia Place,Kellerton,2888,Residential,630000,"Okafor, Sam",person,N,0.00
+BSC100066,125 Church Lane,Ardenvale,2891,Farmland,2929000,"Brown, Fatima",person,N,0.00
+BSC100067,432 Park Street,Barunga,2887,Residential,812000,"Fletcher, Tom",person,N,0.00
+BSC100068,295 Kurrajong Drive,Barunga,2887,Mixed,1109000,"Kelly, Sam",person,N,0.00
+BSC100069,132 River Lane,Wattle Flat,2890,Business,1197000,"Zhang, Liam",person,N,0.00
+BSC100070,224 Park Drive,Mount Ivory,2889,Mixed,358000,Kelly Nominees,organisation,N,0.00
+BSC100071,145 Federation Lane,Cobbers Creek,2892,Residential,941000,"Andersson, Grace",person,Y,0.00
+BSC100072,54 Park Road,Kellerton,2888,Residential,488000,"Fletcher, Grace",person,N,0.00
+BSC100073,415 Park Lane,Barunga,2887,Residential,789000,"Fletcher, Sam",person,N,0.00
+BSC100074,406 Kurrajong Street,Kellerton,2888,Residential,638000,"Brown, Grace",person,N,3997.91
+BSC100075,16 Banksia Drive,Ardenvale,2891,Residential,245000,"Kelly, Grace",person,N,3402.89
+BSC100076,134 Hill Place,Wattle Flat,2890,Farmland,2965000,Rossi Investments,organisation,N,1061.60
+BSC100077,323 Park Avenue,Wattle Flat,2890,Residential,797000,"Nguyen, David",person,Y,0.00
+BSC100078,260 Park Road,Cobbers Creek,2892,Mixed,741000,Papadopoulos Enterprises,organisation,N,0.00
+BSC100079,182 Hill Drive,Cobbers Creek,2892,Residential,189000,"Nguyen, Tom",person,N,0.00
+BSC100080,169 Church Road,Kellerton,2888,Farmland,1116000,"Fletcher, Wei",person,N,0.00
+BSC100081,83 Park Avenue,Wattle Flat,2890,Business,1252000,"Yilmaz, James",person,N,0.00
+BSC100082,295 Forest Road,Cobbers Creek,2892,Residential,847000,"Patel, Priya",person,N,3991.88
+BSC100083,316 Federation Lane,Wattle Flat,2890,Residential,928000,"Okafor, James",person,N,0.00
+BSC100084,15 Kurrajong Street,Mount Ivory,2889,Farmland,980000,"Okafor, Ruby",person,N,242.08
+BSC100085,131 Church Lane,Cobbers Creek,2892,Residential,815000,"Singh, David",person,N,3129.48
+BSC100086,184 Bridge Avenue,Ardenvale,2891,Residential,457000,"Kowalski, Margaret",person,N,0.00
+BSC100087,299 Federation Avenue,Mount Ivory,2889,Residential,661000,"Papadopoulos, Fatima",person,N,4466.65
+BSC100088,363 Park Avenue,Ardenvale,2891,Mining,4974000,"Kowalski, Priya",person,N,0.00
+BSC100089,30 Federation Street,Barunga,2887,Farmland,849000,"Rossi, Hemi",person,N,0.00
+BSC100090,129 Forest Street,Ardenvale,2891,Residential,948000,"Okafor, Sam",person,N,0.00
+BSC100091,372 River Drive,Cobbers Creek,2892,Business,276000,Yilmaz Property Group,organisation,N,0.00
+BSC100092,90 River Place,Barunga,2887,Residential,512000,"Singh, David",person,N,0.00
+BSC100093,471 Kurrajong Place,Barunga,2887,Business,2303000,Papadopoulos Rural Pty Ltd,organisation,N,3250.05
+BSC100094,405 Church Avenue,Kellerton,2888,Residential,767000,"Yilmaz, David",person,Y,0.00
+BSC100095,152 Kurrajong Avenue,Kellerton,2888,Residential,440000,"Okafor, James",person,N,0.00
+BSC100096,453 River Street,Mount Ivory,2889,Residential,400000,"Zhang, Sam",person,N,0.00
+BSC100097,194 Kurrajong Avenue,Cobbers Creek,2892,Residential,666000,"Patel, Sam",person,Y,0.00
+BSC100098,374 Station Lane,Barunga,2887,Business,583000,Zhang Pastoral Co,organisation,N,588.96
+BSC100099,393 Market Avenue,Kellerton,2888,Business,439000,Andersson Investments,organisation,N,0.00
+BSC100100,227 Forest Place,Ardenvale,2891,Business,2160000,"Fletcher, Wei",person,N,337.48
+BSC100101,478 Kurrajong Lane,Barunga,2887,Residential,806000,"Papadopoulos, Fatima",person,N,0.00
+BSC100102,291 Hill Drive,Cobbers Creek,2892,Residential,454000,"Okafor, Sophie",person,N,0.00
+BSC100103,11 Park Street,Mount Ivory,2889,Residential,217000,"Kelly, Ruby",person,N,0.00
+BSC100104,272 Station Drive,Barunga,2887,Residential,934000,"Yilmaz, Sophie",person,N,1984.55
+BSC100105,139 Mill Place,Cobbers Creek,2892,Farmland,2826000,Romano Property Group,organisation,N,0.00
+BSC100106,266 Church Avenue,Cobbers Creek,2892,Farmland,1083000,"Haddad, Sam",person,N,0.00
+BSC100107,348 Forest Road,Barunga,2887,Residential,239000,"Kowalski, Sophie",person,N,0.00
+BSC100108,191 Hill Place,Cobbers Creek,2892,Business,472000,"Papadopoulos, Ruby",person,N,1056.70
+BSC100109,132 Federation Place,Kellerton,2888,Farmland,1918000,Papadopoulos Holdings,organisation,N,0.00
+BSC100110,293 River Lane,Kellerton,2888,Residential,455000,"Kowalski, Hemi",person,N,0.00
+BSC100111,434 Station Street,Ardenvale,2891,Residential,413000,"Kelly, Priya",person,N,0.00
+BSC100112,381 Kurrajong Drive,Ardenvale,2891,Residential,863000,"Okafor, Aroha",person,N,0.00
+BSC100113,94 Kurrajong Road,Cobbers Creek,2892,Residential,406000,"Romano, Margaret",person,N,0.00
+BSC100114,339 Station Street,Ardenvale,2891,Farmland,1258000,"Yilmaz, Sophie",person,N,0.00
+BSC100115,327 River Avenue,Mount Ivory,2889,Business,1211000,"Fletcher, Margaret",person,N,0.00
+BSC100116,305 Station Street,Mount Ivory,2889,Business,821000,Fletcher Enterprises,organisation,N,0.00
+BSC100117,218 Market Avenue,Wattle Flat,2890,Mixed,421000,Singh Investments,organisation,N,0.00
+BSC100118,136 Kurrajong Street,Ardenvale,2891,Residential,690000,"Nguyen, Ruby",person,Y,0.00
+BSC100119,66 Mill Avenue,Wattle Flat,2890,Residential,659000,"Romano, Sam",person,N,0.00
+BSC100120,196 Church Place,Cobbers Creek,2892,Residential,693000,"Okafor, David",person,Y,1808.48
+BSC100121,233 Forest Lane,Ardenvale,2891,Residential,883000,"Papadopoulos, Chloe",person,Y,0.00
+BSC100122,45 Church Place,Mount Ivory,2889,Residential,597000,"Yilmaz, Grace",person,N,0.00
+BSC100123,55 Church Drive,Barunga,2887,Residential,388000,"Kelly, Chloe",person,N,0.00
+BSC100124,248 Bridge Drive,Cobbers Creek,2892,Residential,364000,"Haddad, David",person,N,0.00
+BSC100125,169 Mill Drive,Ardenvale,2891,Residential,854000,"Andersson, Liam",person,N,0.00
+BSC100126,193 Federation Drive,Wattle Flat,2890,Business,971000,Andersson Rural Pty Ltd,organisation,N,0.00
+BSC100127,267 Park Street,Cobbers Creek,2892,Business,2167000,Fletcher Rural Pty Ltd,organisation,N,3850.45
+BSC100128,269 Mill Road,Mount Ivory,2889,Mixed,1481000,"Kowalski, Margaret",person,N,0.00
+BSC100129,96 Forest Avenue,Kellerton,2888,Residential,609000,"Zhang, Hemi",person,N,3869.11
+BSC100130,199 Kurrajong Place,Wattle Flat,2890,Business,784000,Singh Pastoral Co,organisation,N,0.00
+BSC100131,346 Market Avenue,Kellerton,2888,Business,416000,Romano Investments,organisation,N,0.00
+BSC100132,32 Hill Road,Kellerton,2888,Business,1184000,"Yilmaz, James",person,N,0.00
+BSC100133,175 Federation Drive,Wattle Flat,2890,Residential,439000,"Zhang, Grace",person,N,4153.50
+BSC100134,212 Market Lane,Mount Ivory,2889,Residential,731000,"Patel, Wei",person,N,0.00
+BSC100135,350 Church Street,Barunga,2887,Farmland,2543000,"Romano, Margaret",person,N,0.00
+BSC100136,153 Park Street,Mount Ivory,2889,Residential,427000,"Fletcher, Fatima",person,N,4172.57
+BSC100137,175 Mill Avenue,Barunga,2887,Farmland,422000,Rossi Holdings,organisation,N,3947.52
+BSC100138,170 Church Drive,Cobbers Creek,2892,Residential,579000,"Andersson, Margaret",person,N,0.00
+BSC100139,387 Park Lane,Cobbers Creek,2892,Business,1356000,"Kowalski, Ruby",person,N,3003.54
+BSC100140,388 Banksia Street,Kellerton,2888,Residential,720000,"Patel, Wei",person,N,0.00
+BSC100141,252 Bridge Drive,Barunga,2887,Business,1773000,Zhang Pastoral Co,organisation,N,0.00
+BSC100142,317 Hill Lane,Cobbers Creek,2892,Residential,480000,"Fletcher, Tom",person,N,0.00
+BSC100143,225 Market Street,Barunga,2887,Mining,2682000,"Andersson, Liam",person,N,0.00
+BSC100144,436 Mill Street,Kellerton,2888,Business,843000,"Okafor, Margaret",person,N,0.00
+BSC100145,152 Forest Avenue,Cobbers Creek,2892,Business,434000,Singh Enterprises,organisation,N,0.00
+BSC100146,51 River Place,Cobbers Creek,2892,Residential,504000,"Andersson, Aroha",person,N,3736.21
+BSC100147,133 Hill Road,Ardenvale,2891,Residential,424000,"Singh, David",person,N,1320.05
+BSC100148,305 Kurrajong Place,Ardenvale,2891,Residential,187000,"Kowalski, Fatima",person,N,870.44
+BSC100149,432 Mill Avenue,Wattle Flat,2890,Residential,306000,"Fletcher, Grace",person,N,0.00
+BSC100150,81 Mill Street,Ardenvale,2891,Farmland,3002000,Papadopoulos Property Group,organisation,N,0.00
+BSC100151,299 Hill Avenue,Cobbers Creek,2892,Residential,309000,"Brown, Grace",person,N,0.00
+BSC100152,388 Federation Lane,Cobbers Creek,2892,Residential,467000,"Singh, David",person,Y,0.00
+BSC100153,195 Bridge Avenue,Kellerton,2888,Residential,504000,"Brown, Ruby",person,N,0.00
+BSC100154,268 Station Road,Ardenvale,2891,Residential,914000,"Papadopoulos, Liam",person,Y,4559.93
+BSC100155,374 Bridge Lane,Kellerton,2888,Business,1816000,Papadopoulos Nominees,organisation,N,1820.41
+BSC100156,192 Bridge Lane,Cobbers Creek,2892,Farmland,592000,"Papadopoulos, Grace",person,N,3937.47
+BSC100157,89 Station Road,Cobbers Creek,2892,Business,1895000,Kelly Rural Pty Ltd,organisation,N,0.00
+BSC100158,145 Mill Street,Cobbers Creek,2892,Residential,829000,"Romano, Tom",person,N,0.00
+BSC100159,463 Forest Lane,Mount Ivory,2889,Residential,532000,"Nguyen, Ruby",person,N,2486.96
+BSC100160,119 Federation Drive,Kellerton,2888,Residential,622000,"Fletcher, James",person,N,0.00
+BSC100161,172 Kurrajong Road,Barunga,2887,Residential,396000,"Nguyen, Liam",person,N,101.88
+BSC100162,353 Market Lane,Mount Ivory,2889,Business,1897000,"Okafor, Grace",person,N,0.00
+BSC100163,360 Forest Street,Cobbers Creek,2892,Residential,705000,"Brown, Sophie",person,N,0.00
+BSC100164,107 Bridge Street,Kellerton,2888,Residential,941000,"Zhang, Sophie",person,N,3153.11
+BSC100165,111 Hill Drive,Cobbers Creek,2892,Residential,759000,"Singh, Sam",person,N,0.00
+BSC100166,160 Mill Street,Kellerton,2888,Residential,938000,"Singh, Sophie",person,Y,0.00
+BSC100167,347 Kurrajong Street,Ardenvale,2891,Business,1694000,"Kowalski, Chloe",person,N,420.08
+BSC100168,184 Banksia Road,Cobbers Creek,2892,Farmland,2798000,"Singh, Wei",person,N,0.00
+BSC100169,428 Federation Drive,Barunga,2887,Residential,787000,"Kowalski, Margaret",person,N,559.28
+BSC100170,216 Kurrajong Street,Kellerton,2888,Farmland,2177000,Brown Pastoral Co,organisation,N,3028.74
+BSC100171,409 River Street,Barunga,2887,Residential,298000,"Papadopoulos, Ruby",person,N,0.00
+BSC100172,367 Banksia Road,Barunga,2887,Residential,381000,"Okafor, Aroha",person,N,0.00
+BSC100173,142 Federation Avenue,Ardenvale,2891,Residential,682000,"Okafor, James",person,N,151.69
+BSC100174,94 Forest Drive,Cobbers Creek,2892,Farmland,2928000,Kelly Holdings,organisation,N,0.00
+BSC100175,327 Federation Street,Cobbers Creek,2892,Mining,1644000,Yilmaz Property Group,organisation,N,0.00
+BSC100176,141 Station Place,Kellerton,2888,Residential,722000,"Zhang, Margaret",person,N,1636.09
+BSC100177,214 Forest Lane,Mount Ivory,2889,Residential,578000,"Patel, Sam",person,Y,0.00
+BSC100178,383 Banksia Street,Cobbers Creek,2892,Farmland,1987000,"Andersson, David",person,N,0.00
+BSC100179,169 Bridge Drive,Wattle Flat,2890,Business,1384000,"Romano, Priya",person,N,0.00
+BSC100180,14 River Drive,Cobbers Creek,2892,Mining,1582000,Papadopoulos Pastoral Co,organisation,N,0.00
+BSC100181,74 Federation Lane,Wattle Flat,2890,Business,1138000,"Yilmaz, Margaret",person,N,0.00
+BSC100182,107 Forest Lane,Kellerton,2888,Residential,479000,"Zhang, Hemi",person,N,0.00
+BSC100183,295 Forest Street,Barunga,2887,Residential,444000,"Yilmaz, Hemi",person,N,0.00
+BSC100184,299 River Avenue,Mount Ivory,2889,Residential,319000,"Patel, Sophie",person,N,0.00
+BSC100185,430 River Street,Kellerton,2888,Residential,592000,"Yilmaz, Hemi",person,N,2944.00
+BSC100186,266 Bridge Street,Cobbers Creek,2892,Residential,356000,"Rossi, David",person,N,0.00
+BSC100187,373 River Road,Barunga,2887,Farmland,1023000,Brown Nominees,organisation,N,0.00
+BSC100188,479 Market Road,Wattle Flat,2890,Residential,609000,"Okafor, Sophie",person,N,382.73
+BSC100189,380 Market Place,Kellerton,2888,Farmland,2773000,"Singh, Sophie",person,N,2320.07
+BSC100190,329 Mill Road,Cobbers Creek,2892,Residential,641000,"Andersson, David",person,Y,1409.96
+BSC100191,27 Station Drive,Cobbers Creek,2892,Residential,391000,"Okafor, Sam",person,N,0.00
+BSC100192,261 Mill Avenue,Mount Ivory,2889,Residential,696000,"Nguyen, James",person,N,0.00
+BSC100193,435 Hill Road,Cobbers Creek,2892,Residential,497000,"Kelly, Aroha",person,N,0.00
+BSC100194,411 River Drive,Wattle Flat,2890,Residential,671000,"Papadopoulos, David",person,N,2375.00
+BSC100195,321 Park Street,Kellerton,2888,Residential,698000,"Fletcher, David",person,N,0.00
+BSC100196,92 Kurrajong Road,Ardenvale,2891,Residential,629000,"Yilmaz, Liam",person,N,0.00
+BSC100197,264 Hill Drive,Ardenvale,2891,Business,1125000,Kowalski Nominees,organisation,N,892.73
+BSC100198,40 Kurrajong Lane,Cobbers Creek,2892,Farmland,2058000,"Kowalski, Priya",person,N,0.00
+BSC100199,458 Kurrajong Place,Kellerton,2888,Farmland,982000,"Romano, Ruby",person,N,4456.29
+BSC100200,394 Kurrajong Road,Kellerton,2888,Residential,375000,"Fletcher, Aroha",person,Y,0.00
+BSC100201,71 Hill Street,Wattle Flat,2890,Farmland,2733000,"Fletcher, James",person,N,0.00
+BSC100202,125 Bridge Road,Ardenvale,2891,Residential,832000,"Papadopoulos, Sophie",person,N,0.00
+BSC100203,340 Forest Avenue,Ardenvale,2891,Business,1985000,Patel Holdings,organisation,N,4101.92
+BSC100204,181 Market Drive,Kellerton,2888,Residential,900000,"Okafor, Tom",person,N,0.00
+BSC100205,446 Station Drive,Kellerton,2888,Business,1459000,"Singh, Ruby",person,N,3598.22
+BSC100206,369 River Street,Kellerton,2888,Business,819000,"Rossi, Sophie",person,N,0.00
+BSC100207,196 Kurrajong Drive,Barunga,2887,Business,2171000,Haddad Property Group,organisation,N,0.00
+BSC100208,354 Hill Road,Wattle Flat,2890,Residential,484000,"Singh, Sam",person,N,0.00
+BSC100209,51 River Lane,Mount Ivory,2889,Residential,465000,"Kelly, Sophie",person,Y,0.00
+BSC100210,174 Station Place,Wattle Flat,2890,Residential,849000,"Okafor, Chloe",person,N,0.00
+BSC100211,457 Church Lane,Barunga,2887,Mixed,972000,"Romano, Sophie",person,N,3843.49
+BSC100212,467 Station Street,Cobbers Creek,2892,Residential,398000,"Andersson, Ruby",person,N,0.00
+BSC100213,325 Federation Drive,Mount Ivory,2889,Farmland,1975000,Zhang Nominees,organisation,N,0.00
+BSC100214,466 Market Street,Wattle Flat,2890,Residential,780000,"Okafor, Ruby",person,Y,0.00
+BSC100215,175 Mill Drive,Mount Ivory,2889,Residential,870000,"Kowalski, Margaret",person,N,0.00
+BSC100216,268 Church Avenue,Wattle Flat,2890,Residential,278000,"Nguyen, Margaret",person,N,0.00
+BSC100217,235 Federation Street,Cobbers Creek,2892,Business,1267000,"Romano, David",person,N,1599.43
+BSC100218,135 Kurrajong Road,Kellerton,2888,Residential,201000,"Andersson, Aroha",person,N,769.68
+BSC100219,310 Hill Drive,Ardenvale,2891,Residential,575000,"Rossi, Sam",person,N,0.00
+BSC100220,191 Federation Lane,Barunga,2887,Residential,565000,"Papadopoulos, Sam",person,N,0.00
+BSC100221,174 Hill Avenue,Wattle Flat,2890,Residential,495000,"Haddad, Ruby",person,Y,0.00
+BSC100222,408 River Lane,Kellerton,2888,Farmland,562000,Singh Holdings,organisation,N,0.00
+BSC100223,265 Church Lane,Cobbers Creek,2892,Residential,532000,"Brown, Margaret",person,N,0.00
+BSC100224,94 Banksia Street,Wattle Flat,2890,Residential,463000,"Romano, Liam",person,N,0.00
+BSC100225,455 River Lane,Barunga,2887,Residential,874000,"Haddad, Sophie",person,N,0.00
+BSC100226,149 Forest Lane,Kellerton,2888,Business,2119000,"Patel, Sam",person,N,0.00
+BSC100227,260 Church Avenue,Kellerton,2888,Farmland,2398000,"Brown, Chloe",person,N,4032.74
+BSC100228,268 Kurrajong Place,Cobbers Creek,2892,Residential,635000,"Fletcher, Tom",person,N,0.00
+BSC100229,452 Kurrajong Avenue,Mount Ivory,2889,Mixed,713000,"Singh, Aroha",person,N,0.00
+BSC100230,142 Forest Drive,Ardenvale,2891,Residential,287000,"Haddad, Liam",person,N,0.00
+BSC100231,170 Church Road,Kellerton,2888,Residential,922000,"Kelly, James",person,N,2494.76
+BSC100232,20 River Road,Wattle Flat,2890,Residential,595000,"Patel, Ruby",person,Y,0.00
+BSC100233,378 Market Road,Barunga,2887,Residential,829000,"Fletcher, David",person,Y,2680.72
+BSC100234,236 Hill Avenue,Barunga,2887,Farmland,2795000,Zhang Enterprises,organisation,N,0.00
+BSC100235,442 Mill Drive,Kellerton,2888,Residential,575000,"Kowalski, Priya",person,N,0.00
+BSC100236,235 Mill Avenue,Mount Ivory,2889,Residential,900000,"Okafor, Margaret",person,N,0.00
+BSC100237,73 Hill Avenue,Cobbers Creek,2892,Residential,419000,"Zhang, Sam",person,N,3113.72
+BSC100238,249 Station Drive,Barunga,2887,Residential,717000,"Kowalski, Tom",person,N,1814.95
+BSC100239,75 Mill Drive,Barunga,2887,Residential,827000,"Nguyen, Chloe",person,N,1159.30
+BSC100240,435 Church Street,Mount Ivory,2889,Residential,264000,"Haddad, James",person,N,0.00
+BSC100241,251 Market Drive,Barunga,2887,Business,1225000,"Yilmaz, David",person,N,0.00
+BSC100242,382 River Drive,Ardenvale,2891,Business,1463000,"Yilmaz, Fatima",person,N,0.00
+BSC100243,178 Market Lane,Ardenvale,2891,Residential,595000,"Kelly, Sophie",person,Y,4563.70
+BSC100244,455 Forest Place,Cobbers Creek,2892,Residential,447000,"Singh, Ruby",person,N,1761.69
+BSC100245,112 Banksia Place,Cobbers Creek,2892,Residential,589000,"Rossi, Tom",person,Y,0.00
+BSC100246,115 Federation Drive,Cobbers Creek,2892,Farmland,797000,"Patel, Sam",person,N,0.00
+BSC100247,272 Park Place,Ardenvale,2891,Residential,650000,"Zhang, Sophie",person,N,388.14
+BSC100248,326 Kurrajong Place,Wattle Flat,2890,Residential,655000,"Zhang, Fatima",person,N,0.00
+BSC100249,106 Market Avenue,Ardenvale,2891,Residential,838000,"Nguyen, Ruby",person,N,3213.56
+BSC100250,68 Park Lane,Ardenvale,2891,Mining,3461000,Romano Property Group,organisation,N,0.00
+BSC100251,351 Church Road,Barunga,2887,Residential,462000,"Okafor, Sophie",person,N,0.00
+BSC100252,223 Kurrajong Avenue,Barunga,2887,Business,912000,"Nguyen, Aroha",person,N,0.00
+BSC100253,18 Park Lane,Barunga,2887,Farmland,2308000,"Yilmaz, Aroha",person,N,709.09
+BSC100254,463 Federation Street,Barunga,2887,Business,1242000,Rossi Investments,organisation,N,0.00
+BSC100255,442 Station Drive,Kellerton,2888,Business,941000,Haddad Enterprises,organisation,N,0.00
+BSC100256,206 Park Drive,Cobbers Creek,2892,Residential,257000,"Okafor, Tom",person,N,0.00
+BSC100257,84 Hill Lane,Barunga,2887,Business,1476000,"Fletcher, James",person,N,0.00
+BSC100258,435 Federation Lane,Kellerton,2888,Residential,795000,"Zhang, Grace",person,N,0.00
+BSC100259,313 Forest Road,Barunga,2887,Residential,633000,"Rossi, Ruby",person,N,534.20
+BSC100260,319 Park Avenue,Barunga,2887,Residential,469000,"Kowalski, Chloe",person,N,0.00
+BSC100261,135 Hill Avenue,Kellerton,2888,Business,252000,Nguyen Rural Pty Ltd,organisation,N,3166.70
+BSC100262,451 Banksia Street,Cobbers Creek,2892,Residential,703000,"Zhang, Priya",person,N,0.00
+BSC100263,206 Park Avenue,Cobbers Creek,2892,Residential,778000,"Haddad, Sophie",person,N,0.00
+BSC100264,2 Station Place,Ardenvale,2891,Business,1533000,Yilmaz Property Group,organisation,N,0.00
+BSC100265,467 Banksia Road,Wattle Flat,2890,Residential,252000,"Nguyen, Margaret",person,N,4309.45
+BSC100266,184 River Drive,Ardenvale,2891,Farmland,911000,"Kowalski, Margaret",person,N,4605.05
+BSC100267,190 Market Place,Barunga,2887,Residential,943000,"Nguyen, James",person,N,0.00
+BSC100268,320 Park Drive,Mount Ivory,2889,Residential,416000,"Okafor, Sam",person,N,0.00
+BSC100269,383 River Lane,Wattle Flat,2890,Residential,891000,"Singh, Wei",person,N,0.00
+BSC100270,419 River Avenue,Barunga,2887,Residential,448000,"Brown, Margaret",person,N,0.00
+BSC100271,337 Hill Road,Wattle Flat,2890,Farmland,1829000,"Haddad, Tom",person,N,0.00
+BSC100272,115 Church Drive,Cobbers Creek,2892,Residential,318000,"Singh, James",person,N,0.00
+BSC100273,349 Church Street,Mount Ivory,2889,Farmland,2788000,Okafor Rural Pty Ltd,organisation,N,0.00
+BSC100274,402 Church Street,Mount Ivory,2889,Business,1909000,"Andersson, James",person,N,2963.90
+BSC100275,99 River Avenue,Kellerton,2888,Business,2048000,"Romano, Hemi",person,N,0.00
+BSC100276,275 Park Lane,Wattle Flat,2890,Residential,211000,"Rossi, Tom",person,N,0.00
+BSC100277,453 Federation Road,Barunga,2887,Mixed,901000,"Patel, James",person,N,0.00
+BSC100278,319 Hill Drive,Kellerton,2888,Business,1849000,"Rossi, James",person,N,3896.11
+BSC100279,198 Federation Drive,Kellerton,2888,Residential,515000,"Patel, Tom",person,Y,0.00
+BSC100280,264 Market Avenue,Barunga,2887,Residential,315000,"Nguyen, Fatima",person,N,1136.99
+BSC100281,279 Banksia Lane,Cobbers Creek,2892,Residential,775000,"Okafor, Aroha",person,N,1364.65
+BSC100282,166 Station Street,Cobbers Creek,2892,Business,766000,Brown Investments,organisation,N,287.67
+BSC100283,298 River Drive,Wattle Flat,2890,Residential,893000,"Yilmaz, Hemi",person,N,0.00
+BSC100284,122 Forest Avenue,Cobbers Creek,2892,Residential,247000,"Fletcher, Wei",person,Y,0.00
+BSC100285,154 Market Lane,Wattle Flat,2890,Residential,665000,"Haddad, Aroha",person,N,0.00
+BSC100286,461 Church Drive,Ardenvale,2891,Business,346000,"Andersson, Sophie",person,N,2202.52
+BSC100287,448 Kurrajong Drive,Cobbers Creek,2892,Business,2370000,"Romano, Chloe",person,N,0.00
+BSC100288,39 Banksia Road,Mount Ivory,2889,Residential,860000,"Haddad, David",person,N,0.00
+BSC100289,410 Mill Street,Cobbers Creek,2892,Farmland,1421000,"Okafor, Priya",person,N,0.00
+BSC100290,145 Park Place,Mount Ivory,2889,Residential,824000,"Andersson, Chloe",person,N,0.00
+BSC100291,66 River Street,Ardenvale,2891,Residential,828000,"Haddad, James",person,N,0.00
+BSC100292,313 Bridge Street,Barunga,2887,Residential,303000,"Brown, Margaret",person,N,0.00
+BSC100293,427 Church Drive,Cobbers Creek,2892,Residential,495000,"Kelly, Grace",person,N,0.00
+BSC100294,197 Mill Street,Kellerton,2888,Business,2195000,Papadopoulos Rural Pty Ltd,organisation,N,3458.22
+BSC100295,276 Federation Place,Cobbers Creek,2892,Business,1587000,Rossi Holdings,organisation,N,0.00
+BSC100296,119 Federation Place,Barunga,2887,Farmland,1539000,"Haddad, Priya",person,N,0.00
+BSC100297,233 Federation Avenue,Mount Ivory,2889,Farmland,2895000,Okafor Holdings,organisation,N,0.00
+BSC100298,240 Park Lane,Kellerton,2888,Residential,816000,"Romano, Hemi",person,N,1686.21
+BSC100299,452 Bridge Lane,Mount Ivory,2889,Residential,667000,"Okafor, Tom",person,N,0.00
+BSC100300,98 Forest Avenue,Cobbers Creek,2892,Residential,611000,"Singh, Fatima",person,N,406.62
+BSC100301,131 Mill Place,Wattle Flat,2890,Business,1354000,"Yilmaz, Fatima",person,N,0.00
+BSC100302,125 Federation Avenue,Ardenvale,2891,Mining,4395000,Andersson Pastoral Co,organisation,N,0.00
+BSC100303,134 Station Street,Ardenvale,2891,Farmland,1169000,Andersson Pastoral Co,organisation,N,0.00
+BSC100304,434 River Lane,Barunga,2887,Business,2131000,Kowalski Nominees,organisation,N,0.00
+BSC100305,392 Hill Street,Kellerton,2888,Residential,347000,"Nguyen, Aroha",person,N,4685.16
+BSC100306,166 Station Drive,Barunga,2887,Residential,778000,"Brown, Aroha",person,N,0.00
+BSC100307,433 Federation Avenue,Mount Ivory,2889,Residential,725000,"Nguyen, Wei",person,N,826.31
+BSC100308,288 Park Street,Cobbers Creek,2892,Residential,799000,"Okafor, Chloe",person,N,4439.16
+BSC100309,355 River Avenue,Barunga,2887,Farmland,2760000,"Haddad, Chloe",person,N,0.00
+BSC100310,14 Bridge Lane,Cobbers Creek,2892,Residential,474000,"Haddad, Fatima",person,N,0.00
+BSC100311,131 Park Lane,Wattle Flat,2890,Residential,888000,"Okafor, Sam",person,N,0.00
+BSC100312,460 Bridge Lane,Kellerton,2888,Residential,665000,"Nguyen, Aroha",person,N,0.00
+BSC100313,242 Hill Avenue,Cobbers Creek,2892,Residential,558000,"Zhang, Priya",person,Y,546.44
+BSC100314,124 Forest Drive,Ardenvale,2891,Residential,828000,"Patel, Sam",person,N,0.00
+BSC100315,197 Hill Place,Kellerton,2888,Residential,793000,"Andersson, Liam",person,N,0.00
+BSC100316,294 Banksia Street,Cobbers Creek,2892,Business,1694000,"Papadopoulos, Ruby",person,N,0.00
+BSC100317,443 Market Avenue,Kellerton,2888,Residential,241000,"Papadopoulos, David",person,N,0.00
+BSC100318,348 Kurrajong Road,Kellerton,2888,Residential,215000,"Singh, Tom",person,N,2619.78
+BSC100319,195 Church Drive,Ardenvale,2891,Residential,422000,"Haddad, Ruby",person,N,0.00
+BSC100320,252 Church Avenue,Barunga,2887,Farmland,1191000,"Singh, Liam",person,N,0.00
+BSC100321,102 Mill Place,Cobbers Creek,2892,Residential,649000,"Kowalski, Chloe",person,N,0.00
+BSC100322,253 Church Avenue,Wattle Flat,2890,Residential,619000,"Brown, Hemi",person,N,0.00
+BSC100323,135 Station Drive,Barunga,2887,Residential,500000,"Fletcher, Aroha",person,Y,0.00
+BSC100324,293 Park Street,Wattle Flat,2890,Residential,193000,"Kelly, Sam",person,N,1137.01
+BSC100325,156 Bridge Street,Mount Ivory,2889,Residential,321000,"Kowalski, Grace",person,N,0.00
+BSC100326,432 Park Place,Barunga,2887,Residential,216000,"Papadopoulos, Liam",person,N,0.00
+BSC100327,39 Hill Place,Barunga,2887,Farmland,2932000,"Papadopoulos, Wei",person,N,0.00
+BSC100328,64 Mill Lane,Wattle Flat,2890,Residential,647000,"Fletcher, David",person,Y,0.00
+BSC100329,84 Market Avenue,Barunga,2887,Farmland,2092000,"Okafor, Margaret",person,N,1414.23
+BSC100330,288 Station Lane,Mount Ivory,2889,Farmland,3008000,"Rossi, David",person,N,3355.54
+BSC100331,429 Bridge Drive,Barunga,2887,Residential,560000,"Papadopoulos, James",person,N,0.00
+BSC100332,174 Bridge Avenue,Wattle Flat,2890,Farmland,2904000,"Patel, Liam",person,N,0.00
+BSC100333,243 River Avenue,Cobbers Creek,2892,Mining,4434000,Haddad Pastoral Co,organisation,N,1227.39
+BSC100334,51 Hill Avenue,Barunga,2887,Residential,570000,"Rossi, Tom",person,Y,346.12
+BSC100335,450 Hill Lane,Mount Ivory,2889,Farmland,2970000,"Zhang, Sam",person,N,0.00
+BSC100336,4 Station Drive,Ardenvale,2891,Residential,455000,"Nguyen, Aroha",person,N,0.00
+BSC100337,291 Park Lane,Cobbers Creek,2892,Residential,826000,"Patel, Chloe",person,N,0.00
+BSC100338,113 Market Lane,Mount Ivory,2889,Residential,545000,"Kowalski, Chloe",person,N,0.00
+BSC100339,454 Market Place,Barunga,2887,Farmland,1169000,"Okafor, Aroha",person,N,0.00
+BSC100340,406 Park Street,Kellerton,2888,Farmland,1107000,"Fletcher, Chloe",person,N,0.00
+BSC100341,433 Bridge Place,Cobbers Creek,2892,Residential,818000,"Patel, Margaret",person,N,0.00
+BSC100342,184 Station Drive,Ardenvale,2891,Residential,458000,"Yilmaz, Tom",person,N,0.00
+BSC100343,236 Mill Place,Mount Ivory,2889,Business,1463000,"Papadopoulos, Grace",person,N,0.00
+BSC100344,187 Forest Drive,Ardenvale,2891,Residential,500000,"Zhang, Tom",person,N,0.00
+BSC100345,345 Hill Avenue,Wattle Flat,2890,Mining,3953000,"Yilmaz, Grace",person,N,0.00
+BSC100346,58 Forest Place,Ardenvale,2891,Farmland,3137000,Patel Investments,organisation,N,0.00
+BSC100347,221 Hill Drive,Barunga,2887,Residential,720000,"Nguyen, Fatima",person,N,0.00
+BSC100348,312 Market Lane,Barunga,2887,Mixed,1233000,"Rossi, Chloe",person,N,0.00
+BSC100349,179 Kurrajong Avenue,Ardenvale,2891,Residential,937000,"Rossi, Fatima",person,N,0.00
+BSC100350,479 Station Road,Kellerton,2888,Residential,576000,"Singh, Sophie",person,N,0.00
+BSC100351,34 Station Drive,Kellerton,2888,Business,1544000,"Zhang, Grace",person,N,0.00
+BSC100352,116 Market Drive,Ardenvale,2891,Residential,659000,"Andersson, Margaret",person,N,1643.84
+BSC100353,51 Bridge Avenue,Barunga,2887,Business,1807000,Okafor Rural Pty Ltd,organisation,N,0.00
+BSC100354,146 Federation Street,Wattle Flat,2890,Farmland,1825000,"Fletcher, Ruby",person,N,0.00
+BSC100355,3 Banksia Avenue,Ardenvale,2891,Business,2367000,"Kowalski, Margaret",person,N,2417.77
+BSC100356,404 Church Road,Mount Ivory,2889,Business,1861000,Papadopoulos Property Group,organisation,N,0.00
+BSC100357,163 Park Lane,Cobbers Creek,2892,Residential,848000,"Haddad, Priya",person,N,0.00
+BSC100358,189 River Road,Mount Ivory,2889,Farmland,610000,Patel Property Group,organisation,N,0.00
+BSC100359,101 Church Place,Cobbers Creek,2892,Residential,346000,"Okafor, Margaret",person,N,0.00
+BSC100360,360 Bridge Place,Wattle Flat,2890,Residential,593000,"Nguyen, Ruby",person,N,0.00
+BSC100361,7 Station Road,Wattle Flat,2890,Residential,203000,"Singh, Sophie",person,N,0.00
+BSC100362,363 Kurrajong Street,Ardenvale,2891,Residential,948000,"Patel, Priya",person,N,0.00
+BSC100363,33 Federation Street,Wattle Flat,2890,Residential,442000,"Brown, Chloe",person,N,0.00
+BSC100364,205 Market Place,Cobbers Creek,2892,Residential,701000,"Brown, Sophie",person,N,0.00
+BSC100365,441 Banksia Place,Kellerton,2888,Mining,4471000,"Rossi, Chloe",person,N,0.00
+BSC100366,466 Kurrajong Place,Wattle Flat,2890,Residential,813000,"Fletcher, Sophie",person,Y,0.00
+BSC100367,44 Church Street,Barunga,2887,Residential,610000,"Fletcher, Ruby",person,Y,0.00
+BSC100368,366 Kurrajong Drive,Wattle Flat,2890,Residential,368000,"Fletcher, Ruby",person,N,0.00
+BSC100369,467 Station Avenue,Barunga,2887,Farmland,703000,"Rossi, Liam",person,N,2995.25
+BSC100370,411 Market Drive,Wattle Flat,2890,Farmland,2765000,"Kowalski, David",person,N,0.00
+BSC100371,302 Bridge Lane,Wattle Flat,2890,Residential,381000,"Fletcher, Tom",person,N,0.00
+BSC100372,190 Forest Place,Barunga,2887,Business,1126000,Kowalski Rural Pty Ltd,organisation,N,0.00
+BSC100373,320 Market Place,Ardenvale,2891,Residential,292000,"Papadopoulos, Ruby",person,N,0.00
+BSC100374,360 Bridge Place,Barunga,2887,Mixed,1047000,"Patel, Ruby",person,N,0.00
+BSC100375,302 Church Avenue,Kellerton,2888,Residential,749000,"Romano, Chloe",person,N,3438.01
+BSC100376,259 Kurrajong Place,Ardenvale,2891,Farmland,3122000,Papadopoulos Rural Pty Ltd,organisation,N,0.00
+BSC100377,231 Federation Street,Kellerton,2888,Business,514000,"Kowalski, David",person,N,0.00
+BSC100378,414 Federation Road,Cobbers Creek,2892,Farmland,994000,Singh Holdings,organisation,N,0.00
+BSC100379,24 Church Lane,Barunga,2887,Residential,413000,"Rossi, Liam",person,N,0.00
+BSC100380,295 Mill Place,Barunga,2887,Residential,845000,"Nguyen, Ruby",person,N,0.00
+BSC100381,462 Kurrajong Street,Kellerton,2888,Business,828000,Haddad Holdings,organisation,N,1281.12
+BSC100382,96 Bridge Drive,Barunga,2887,Business,1853000,"Kelly, Ruby",person,N,0.00
+BSC100383,260 Forest Drive,Cobbers Creek,2892,Residential,181000,"Papadopoulos, Aroha",person,N,0.00
+BSC100384,200 Church Lane,Barunga,2887,Residential,694000,"Romano, Sophie",person,N,0.00
+BSC100385,46 Mill Lane,Kellerton,2888,Residential,614000,"Romano, Hemi",person,N,0.00
+BSC100386,331 Federation Avenue,Ardenvale,2891,Business,1406000,"Brown, Tom",person,N,3988.19
+BSC100387,383 Park Road,Wattle Flat,2890,Business,1227000,"Zhang, James",person,N,0.00
+BSC100388,125 Hill Avenue,Wattle Flat,2890,Residential,723000,"Singh, Grace",person,N,0.00
+BSC100389,472 Hill Road,Ardenvale,2891,Farmland,813000,Nguyen Holdings,organisation,N,0.00
+BSC100390,295 Church Avenue,Kellerton,2888,Residential,788000,"Yilmaz, Priya",person,N,0.00
+BSC100391,33 Market Place,Cobbers Creek,2892,Residential,556000,"Fletcher, Ruby",person,N,0.00
+BSC100392,224 Church Place,Kellerton,2888,Residential,726000,"Zhang, Chloe",person,N,0.00
+BSC100393,126 Park Lane,Kellerton,2888,Farmland,1204000,Papadopoulos Enterprises,organisation,N,3230.49
+BSC100394,197 Hill Lane,Ardenvale,2891,Residential,262000,"Zhang, Hemi",person,N,0.00
+BSC100395,17 Forest Avenue,Kellerton,2888,Farmland,457000,"Andersson, Liam",person,N,0.00
+BSC100396,259 Hill Road,Mount Ivory,2889,Residential,821000,"Haddad, Fatima",person,N,4851.82
+BSC100397,132 Station Place,Cobbers Creek,2892,Residential,420000,"Haddad, Priya",person,N,3656.95
+BSC100398,230 Mill Drive,Kellerton,2888,Farmland,1270000,Kowalski Investments,organisation,N,1676.20
+BSC100399,153 Federation Place,Wattle Flat,2890,Residential,651000,"Singh, Ruby",person,N,0.00
+BSC100400,298 Hill Road,Kellerton,2888,Residential,384000,"Brown, Wei",person,N,4519.89
+BSC100401,441 Bridge Avenue,Barunga,2887,Residential,673000,"Rossi, Aroha",person,N,0.00
+BSC100402,170 Bridge Street,Barunga,2887,Residential,739000,"Romano, David",person,N,164.24
+BSC100403,405 Market Drive,Mount Ivory,2889,Residential,424000,"Papadopoulos, Hemi",person,N,4544.57
+BSC100404,404 Market Street,Mount Ivory,2889,Farmland,2181000,"Rossi, Aroha",person,N,0.00
+BSC100405,374 Forest Road,Ardenvale,2891,Residential,305000,"Rossi, James",person,N,0.00
+BSC100406,369 Bridge Street,Cobbers Creek,2892,Residential,548000,"Zhang, Aroha",person,N,0.00
+BSC100407,51 Church Street,Kellerton,2888,Farmland,1408000,"Patel, Tom",person,N,1039.40
+BSC100408,444 Mill Street,Mount Ivory,2889,Farmland,2832000,Okafor Property Group,organisation,N,649.22
+BSC100409,303 River Lane,Barunga,2887,Residential,354000,"Nguyen, Sophie",person,N,0.00
+BSC100410,410 Kurrajong Street,Cobbers Creek,2892,Residential,762000,"Kowalski, Wei",person,N,0.00
+BSC100411,299 Market Place,Cobbers Creek,2892,Residential,291000,"Okafor, Fatima",person,N,2532.74
+BSC100412,87 Park Road,Kellerton,2888,Residential,614000,"Haddad, Hemi",person,N,0.00
+BSC100413,213 Market Place,Mount Ivory,2889,Residential,224000,"Papadopoulos, Wei",person,N,0.00
+BSC100414,365 Banksia Street,Wattle Flat,2890,Residential,222000,"Nguyen, Grace",person,N,0.00
+BSC100415,169 Kurrajong Place,Wattle Flat,2890,Residential,718000,"Yilmaz, Grace",person,N,3406.34
+BSC100416,238 Park Road,Barunga,2887,Mixed,1341000,Haddad Property Group,organisation,N,0.00
+BSC100417,36 Federation Lane,Cobbers Creek,2892,Residential,539000,"Zhang, Sophie",person,N,0.00
+BSC100418,351 Forest Place,Wattle Flat,2890,Farmland,1824000,Romano Rural Pty Ltd,organisation,N,1459.62
+BSC100419,462 Hill Street,Ardenvale,2891,Farmland,1364000,"Singh, Liam",person,N,1769.95
+BSC100420,281 Bridge Lane,Mount Ivory,2889,Residential,623000,"Zhang, Margaret",person,N,3205.25
+BSC100421,274 Bridge Street,Barunga,2887,Residential,927000,"Papadopoulos, David",person,N,0.00
+BSC100422,470 Station Avenue,Barunga,2887,Farmland,2743000,Nguyen Rural Pty Ltd,organisation,N,1087.93
+BSC100423,417 Market Drive,Barunga,2887,Residential,268000,"Yilmaz, Sophie",person,Y,0.00
+BSC100424,178 Bridge Lane,Ardenvale,2891,Business,2193000,Haddad Holdings,organisation,N,0.00
+BSC100425,41 Mill Avenue,Kellerton,2888,Business,2099000,Romano Property Group,organisation,N,1638.24
+BSC100426,271 Hill Drive,Barunga,2887,Farmland,1162000,Zhang Rural Pty Ltd,organisation,N,2858.96
+BSC100427,179 River Street,Kellerton,2888,Farmland,1085000,Patel Pastoral Co,organisation,N,3206.58
+BSC100428,225 Banksia Place,Mount Ivory,2889,Business,289000,"Kelly, Grace",person,N,0.00
+BSC100429,109 Kurrajong Avenue,Barunga,2887,Residential,779000,"Kowalski, Priya",person,N,0.00
+BSC100430,380 Mill Street,Cobbers Creek,2892,Farmland,756000,Brown Rural Pty Ltd,organisation,N,0.00
+BSC100431,301 Market Place,Wattle Flat,2890,Residential,206000,"Papadopoulos, Aroha",person,N,0.00
+BSC100432,237 Mill Street,Barunga,2887,Residential,948000,"Zhang, Chloe",person,N,1411.54
+BSC100433,112 Banksia Avenue,Cobbers Creek,2892,Residential,362000,"Rossi, Priya",person,N,1643.63
+BSC100434,101 Hill Place,Wattle Flat,2890,Residential,945000,"Singh, Sophie",person,Y,0.00
+BSC100435,280 Mill Place,Mount Ivory,2889,Residential,611000,"Nguyen, Aroha",person,N,2637.00
+BSC100436,364 River Lane,Kellerton,2888,Residential,331000,"Romano, Ruby",person,N,0.00
+BSC100437,451 River Drive,Wattle Flat,2890,Residential,274000,"Papadopoulos, Chloe",person,N,0.00
+BSC100438,214 River Avenue,Ardenvale,2891,Business,2152000,"Rossi, Sophie",person,N,0.00
+BSC100439,54 Banksia Road,Wattle Flat,2890,Residential,920000,"Zhang, Priya",person,Y,0.00
+BSC100440,415 Bridge Drive,Ardenvale,2891,Residential,447000,"Romano, Sophie",person,N,0.00
+BSC100441,441 Federation Lane,Mount Ivory,2889,Farmland,1675000,Rossi Rural Pty Ltd,organisation,N,0.00
+BSC100442,41 Church Lane,Barunga,2887,Residential,556000,"Patel, Aroha",person,N,0.00
+BSC100443,227 Mill Road,Kellerton,2888,Business,1380000,"Fletcher, David",person,N,0.00
+BSC100444,71 Kurrajong Road,Kellerton,2888,Business,1005000,Nguyen Pastoral Co,organisation,N,0.00
+BSC100445,202 Banksia Place,Ardenvale,2891,Residential,294000,"Patel, Fatima",person,Y,0.00
+BSC100446,23 Mill Avenue,Barunga,2887,Farmland,613000,"Andersson, Wei",person,N,388.20
+BSC100447,7 Market Drive,Kellerton,2888,Residential,193000,"Okafor, Priya",person,N,962.25
+BSC100448,89 Bridge Avenue,Barunga,2887,Residential,769000,"Romano, Grace",person,N,0.00
+BSC100449,303 Bridge Street,Barunga,2887,Mixed,1078000,"Nguyen, Liam",person,N,0.00
+BSC100450,164 Station Lane,Kellerton,2888,Residential,557000,"Fletcher, Priya",person,N,4838.12
+BSC100451,163 Forest Street,Ardenvale,2891,Farmland,3109000,"Papadopoulos, Grace",person,N,0.00
+BSC100452,69 Mill Lane,Ardenvale,2891,Residential,346000,"Haddad, Grace",person,Y,0.00
+BSC100453,236 Kurrajong Street,Mount Ivory,2889,Mining,4253000,"Zhang, Fatima",person,N,1695.54
+BSC100454,20 Church Road,Mount Ivory,2889,Residential,899000,"Kowalski, Grace",person,N,0.00
+BSC100455,459 Market Drive,Barunga,2887,Residential,537000,"Zhang, Fatima",person,Y,0.00
+BSC100456,61 Federation Street,Ardenvale,2891,Business,2200000,Okafor Investments,organisation,N,1966.08
+BSC100457,428 Mill Road,Cobbers Creek,2892,Residential,293000,"Kowalski, Tom",person,N,1467.29
+BSC100458,474 Market Road,Cobbers Creek,2892,Farmland,1028000,"Romano, James",person,N,223.54
+BSC100459,253 Bridge Avenue,Mount Ivory,2889,Residential,718000,"Zhang, Fatima",person,N,2201.82
+BSC100460,289 Hill Lane,Kellerton,2888,Residential,842000,"Papadopoulos, Liam",person,Y,0.00
+BSC100461,202 Bridge Drive,Wattle Flat,2890,Residential,794000,"Kowalski, Tom",person,N,0.00
+BSC100462,228 River Drive,Wattle Flat,2890,Residential,661000,"Rossi, Chloe",person,N,0.00
+BSC100463,165 Kurrajong Road,Mount Ivory,2889,Residential,816000,"Brown, Aroha",person,N,0.00
+BSC100464,299 Church Lane,Wattle Flat,2890,Residential,302000,"Papadopoulos, Ruby",person,Y,0.00
+BSC100465,360 Banksia Road,Kellerton,2888,Residential,756000,"Okafor, Ruby",person,N,4274.29
+BSC100466,119 Market Lane,Ardenvale,2891,Farmland,2212000,Kowalski Pastoral Co,organisation,N,2505.77
+BSC100467,264 Church Street,Ardenvale,2891,Residential,616000,"Rossi, Ruby",person,Y,4618.72
+BSC100468,133 Church Place,Mount Ivory,2889,Residential,520000,"Haddad, Priya",person,N,0.00
+BSC100469,58 Hill Street,Wattle Flat,2890,Residential,503000,"Okafor, Fatima",person,N,0.00
+BSC100470,193 Bridge Street,Wattle Flat,2890,Business,829000,"Nguyen, David",person,N,0.00
+BSC100471,431 Banksia Road,Barunga,2887,Farmland,3185000,Zhang Holdings,organisation,N,0.00
+BSC100472,98 River Lane,Barunga,2887,Business,1459000,Rossi Holdings,organisation,N,2864.89
+BSC100473,330 Park Drive,Barunga,2887,Residential,251000,"Fletcher, Sam",person,N,0.00
+BSC100474,325 Kurrajong Street,Mount Ivory,2889,Mixed,386000,"Romano, Wei",person,N,0.00
+BSC100475,479 Church Avenue,Barunga,2887,Business,969000,"Papadopoulos, Hemi",person,N,0.00
+BSC100476,172 Park Place,Kellerton,2888,Residential,751000,"Haddad, Sam",person,N,4854.02
+BSC100477,235 Kurrajong Lane,Kellerton,2888,Business,1625000,Singh Property Group,organisation,N,1838.01
+BSC100478,271 Market Drive,Barunga,2887,Residential,721000,"Zhang, Sophie",person,Y,0.00
+BSC100479,433 Forest Avenue,Ardenvale,2891,Farmland,2820000,"Okafor, Wei",person,N,0.00
+BSC100480,441 River Road,Cobbers Creek,2892,Residential,545000,"Kowalski, Hemi",person,N,0.00
+BSC100481,253 Hill Road,Cobbers Creek,2892,Farmland,1759000,"Singh, Wei",person,N,0.00
+BSC100482,122 Kurrajong Road,Wattle Flat,2890,Residential,363000,"Yilmaz, Margaret",person,Y,1007.62
+BSC100483,123 Kurrajong Street,Cobbers Creek,2892,Business,2338000,"Yilmaz, James",person,N,0.00
+BSC100484,416 Station Avenue,Ardenvale,2891,Farmland,2361000,"Brown, Chloe",person,N,901.91
+BSC100485,440 Forest Avenue,Ardenvale,2891,Residential,352000,"Romano, Sam",person,N,0.00
+BSC100486,94 Kurrajong Place,Ardenvale,2891,Business,2322000,"Brown, Aroha",person,N,0.00
+BSC100487,126 Market Street,Cobbers Creek,2892,Mining,2702000,"Andersson, Grace",person,N,0.00
+BSC100488,419 Hill Lane,Cobbers Creek,2892,Residential,192000,"Kelly, Priya",person,N,2290.14
+BSC100489,433 Mill Drive,Wattle Flat,2890,Residential,807000,"Yilmaz, Wei",person,N,3643.80
+BSC100490,338 Kurrajong Place,Mount Ivory,2889,Residential,391000,"Nguyen, Ruby",person,N,0.00
+BSC100491,459 Hill Road,Mount Ivory,2889,Business,1843000,Fletcher Enterprises,organisation,N,0.00
+BSC100492,137 Park Road,Wattle Flat,2890,Residential,597000,"Okafor, David",person,N,0.00
+BSC100493,215 Bridge Place,Cobbers Creek,2892,Residential,465000,"Kelly, Wei",person,Y,4291.37
+BSC100494,140 Mill Avenue,Cobbers Creek,2892,Residential,208000,"Nguyen, James",person,N,1841.10
+BSC100495,244 Park Street,Cobbers Creek,2892,Farmland,2367000,"Andersson, Liam",person,N,0.00
+BSC100496,344 Station Lane,Mount Ivory,2889,Residential,938000,"Singh, Sophie",person,N,4071.97
+BSC100497,360 Bridge Place,Mount Ivory,2889,Residential,183000,"Okafor, James",person,Y,0.00
+BSC100498,425 River Lane,Wattle Flat,2890,Farmland,2317000,Yilmaz Investments,organisation,N,1977.80
+BSC100499,431 Market Place,Kellerton,2888,Residential,655000,"Rossi, Grace",person,N,0.00
+BSC100500,442 Forest Road,Kellerton,2888,Residential,224000,"Kowalski, Aroha",person,N,3780.63
+BSC100501,31 Hill Street,Mount Ivory,2889,Residential,893000,"Yilmaz, Fatima",person,Y,0.00
+BSC100502,295 Station Lane,Ardenvale,2891,Residential,210000,"Papadopoulos, Grace",person,N,0.00
+BSC100503,323 River Place,Cobbers Creek,2892,Residential,784000,"Okafor, Fatima",person,N,4425.83
+BSC100504,137 Federation Place,Ardenvale,2891,Farmland,2333000,Singh Property Group,organisation,N,3414.04
+BSC100505,331 Station Drive,Cobbers Creek,2892,Business,1797000,Patel Nominees,organisation,N,2794.26
+BSC100506,135 Bridge Avenue,Barunga,2887,Farmland,2854000,"Okafor, Chloe",person,N,0.00
+BSC100507,78 Station Drive,Ardenvale,2891,Mining,3455000,Andersson Pastoral Co,organisation,N,0.00
+BSC100508,312 Hill Drive,Barunga,2887,Residential,920000,"Romano, Fatima",person,N,3991.11
+BSC100509,154 Kurrajong Avenue,Mount Ivory,2889,Farmland,1896000,"Okafor, Priya",person,N,0.00
+BSC100510,311 Forest Drive,Mount Ivory,2889,Business,512000,Brown Property Group,organisation,N,0.00
+BSC100511,245 Mill Street,Cobbers Creek,2892,Farmland,1953000,"Andersson, Margaret",person,N,0.00
+BSC100512,329 Church Road,Barunga,2887,Residential,712000,"Kowalski, Aroha",person,N,1549.52
+BSC100513,345 Banksia Drive,Wattle Flat,2890,Farmland,2560000,Nguyen Pastoral Co,organisation,N,0.00
+BSC100514,56 Market Drive,Ardenvale,2891,Residential,265000,"Haddad, Wei",person,N,4406.17
+BSC100515,469 Bridge Road,Cobbers Creek,2892,Residential,620000,"Patel, Aroha",person,N,3182.72
+BSC100516,444 Church Place,Mount Ivory,2889,Mining,3478000,"Nguyen, David",person,N,0.00
+BSC100517,207 Forest Avenue,Ardenvale,2891,Residential,497000,"Okafor, Fatima",person,N,0.00
+BSC100518,46 Station Avenue,Mount Ivory,2889,Residential,829000,"Romano, Margaret",person,Y,0.00
+BSC100519,15 Federation Place,Barunga,2887,Farmland,2094000,Romano Rural Pty Ltd,organisation,N,0.00
+BSC100520,284 Mill Lane,Barunga,2887,Residential,476000,"Zhang, Fatima",person,N,4854.33
+BSC100521,289 River Road,Barunga,2887,Farmland,1937000,"Nguyen, Sophie",person,N,0.00
+BSC100522,153 Market Place,Barunga,2887,Farmland,1351000,Okafor Pastoral Co,organisation,N,0.00
+BSC100523,326 Market Avenue,Barunga,2887,Farmland,1290000,"Fletcher, David",person,N,0.00
+BSC100524,213 Federation Street,Kellerton,2888,Residential,469000,"Fletcher, Chloe",person,N,282.32
+BSC100525,133 Hill Road,Barunga,2887,Residential,626000,"Romano, Priya",person,N,1787.38
+BSC100526,424 Forest Lane,Mount Ivory,2889,Residential,635000,"Okafor, James",person,Y,0.00
+BSC100527,72 Hill Drive,Ardenvale,2891,Residential,835000,"Papadopoulos, Tom",person,N,0.00
+BSC100528,326 Church Road,Ardenvale,2891,Residential,536000,"Singh, Hemi",person,Y,0.00
+BSC100529,126 Park Lane,Wattle Flat,2890,Residential,558000,"Brown, Tom",person,N,190.14
+BSC100530,336 River Street,Mount Ivory,2889,Residential,911000,"Kelly, Margaret",person,N,0.00
+BSC100531,14 Park Road,Cobbers Creek,2892,Residential,333000,"Haddad, Priya",person,Y,1209.03
+BSC100532,181 Kurrajong Road,Barunga,2887,Business,339000,Patel Holdings,organisation,N,4309.42
+BSC100533,433 Federation Street,Wattle Flat,2890,Farmland,1174000,"Kelly, Grace",person,N,4149.16
+BSC100534,210 Mill Lane,Mount Ivory,2889,Residential,226000,"Fletcher, Aroha",person,N,0.00
+BSC100535,139 Kurrajong Street,Ardenvale,2891,Mixed,1393000,"Papadopoulos, Tom",person,N,4131.63
+BSC100536,357 River Road,Barunga,2887,Residential,206000,"Rossi, Wei",person,N,0.00
+BSC100537,136 Market Road,Cobbers Creek,2892,Residential,515000,"Singh, Grace",person,N,534.16
+BSC100538,211 Banksia Lane,Kellerton,2888,Business,1099000,"Patel, Sam",person,N,670.85
+BSC100539,381 River Street,Mount Ivory,2889,Business,398000,"Andersson, Hemi",person,N,0.00
+BSC100540,39 Banksia Place,Wattle Flat,2890,Residential,543000,"Kowalski, Sophie",person,N,4301.93
+BSC100541,235 Bridge Lane,Cobbers Creek,2892,Residential,248000,"Romano, Priya",person,Y,4046.29
+BSC100542,311 Forest Street,Wattle Flat,2890,Residential,920000,"Yilmaz, Chloe",person,N,1321.74
+BSC100543,357 Park Street,Cobbers Creek,2892,Business,1778000,"Patel, Sam",person,N,3718.91
+BSC100544,226 Station Drive,Barunga,2887,Residential,231000,"Kelly, Hemi",person,N,0.00
+BSC100545,253 Station Street,Kellerton,2888,Residential,753000,"Fletcher, Liam",person,N,0.00
+BSC100546,262 Forest Place,Ardenvale,2891,Residential,543000,"Nguyen, Priya",person,Y,0.00
+BSC100547,359 Hill Lane,Mount Ivory,2889,Business,1282000,"Andersson, Priya",person,N,0.00
+BSC100548,132 Kurrajong Place,Ardenvale,2891,Farmland,1604000,Zhang Rural Pty Ltd,organisation,N,0.00
+BSC100549,366 Kurrajong Lane,Ardenvale,2891,Residential,888000,"Andersson, Tom",person,N,0.00
+BSC100550,343 Mill Road,Kellerton,2888,Mining,4201000,Brown Property Group,organisation,N,0.00
+BSC100551,466 Bridge Avenue,Kellerton,2888,Farmland,1026000,"Brown, Liam",person,N,0.00
+BSC100552,95 Station Place,Barunga,2887,Farmland,1590000,Brown Enterprises,organisation,N,0.00
+BSC100553,385 Market Lane,Kellerton,2888,Residential,265000,"Singh, Wei",person,N,0.00
+BSC100554,241 Market Lane,Kellerton,2888,Mixed,708000,"Nguyen, Liam",person,N,0.00
+BSC100555,123 Forest Drive,Wattle Flat,2890,Residential,345000,"Nguyen, Liam",person,N,4161.50
+BSC100556,265 Kurrajong Street,Barunga,2887,Farmland,914000,Yilmaz Pastoral Co,organisation,N,1896.32
+BSC100557,316 Hill Avenue,Barunga,2887,Residential,945000,"Kowalski, Tom",person,N,1199.40
+BSC100558,119 Kurrajong Lane,Kellerton,2888,Mixed,775000,Haddad Rural Pty Ltd,organisation,N,0.00
+BSC100559,164 Federation Road,Ardenvale,2891,Residential,480000,"Singh, Sophie",person,N,0.00
+BSC100560,318 Kurrajong Street,Mount Ivory,2889,Residential,614000,"Fletcher, Liam",person,N,0.00
+BSC100561,33 Hill Place,Mount Ivory,2889,Business,2024000,Okafor Rural Pty Ltd,organisation,N,3115.87
+BSC100562,444 Kurrajong Avenue,Kellerton,2888,Residential,292000,"Andersson, Liam",person,N,0.00
+BSC100563,60 Park Place,Barunga,2887,Residential,818000,"Rossi, Wei",person,N,0.00
+BSC100564,134 Mill Road,Mount Ivory,2889,Farmland,1440000,"Kelly, Liam",person,N,4799.44
+BSC100565,133 Kurrajong Place,Kellerton,2888,Business,365000,Yilmaz Holdings,organisation,N,0.00
+BSC100566,76 Forest Avenue,Mount Ivory,2889,Residential,899000,"Yilmaz, Fatima",person,N,0.00
+BSC100567,47 Banksia Lane,Kellerton,2888,Farmland,2082000,"Haddad, Wei",person,N,0.00
+BSC100568,349 Market Avenue,Ardenvale,2891,Residential,611000,"Patel, Hemi",person,N,0.00
+BSC100569,375 Banksia Place,Mount Ivory,2889,Residential,492000,"Nguyen, Grace",person,N,0.00
+BSC100570,102 Banksia Drive,Kellerton,2888,Residential,623000,"Rossi, Grace",person,N,0.00
+BSC100571,1 Bridge Lane,Mount Ivory,2889,Residential,333000,"Patel, Hemi",person,N,0.00
+BSC100572,9 Kurrajong Street,Mount Ivory,2889,Residential,869000,"Fletcher, Hemi",person,N,0.00
+BSC100573,467 Market Drive,Kellerton,2888,Residential,352000,"Romano, Sam",person,N,0.00
+BSC100574,342 Banksia Avenue,Barunga,2887,Residential,551000,"Patel, Grace",person,N,2487.93
+BSC100575,280 Park Lane,Cobbers Creek,2892,Residential,848000,"Nguyen, Sophie",person,Y,2108.42
+BSC100576,175 Bridge Avenue,Ardenvale,2891,Residential,433000,"Fletcher, Fatima",person,N,0.00
+BSC100577,387 Station Lane,Barunga,2887,Farmland,2624000,"Romano, Grace",person,N,0.00
+BSC100578,107 Forest Road,Cobbers Creek,2892,Residential,205000,"Okafor, Margaret",person,N,3528.89
+BSC100579,93 Mill Drive,Kellerton,2888,Farmland,988000,"Brown, Chloe",person,N,4685.01
+BSC100580,147 Park Street,Barunga,2887,Residential,758000,"Rossi, Sam",person,N,0.00
+BSC100581,47 Station Road,Mount Ivory,2889,Residential,431000,"Zhang, Hemi",person,Y,0.00
+BSC100582,308 Station Drive,Mount Ivory,2889,Residential,228000,"Romano, Ruby",person,N,2357.44
+BSC100583,297 Banksia Road,Barunga,2887,Residential,582000,"Fletcher, Sam",person,N,0.00
+BSC100584,430 Hill Road,Barunga,2887,Residential,683000,"Rossi, James",person,N,0.00
+BSC100585,265 Kurrajong Avenue,Ardenvale,2891,Residential,423000,"Romano, Tom",person,Y,0.00
+BSC100586,311 Park Place,Wattle Flat,2890,Residential,344000,"Zhang, Ruby",person,N,0.00
+BSC100587,166 Banksia Drive,Barunga,2887,Farmland,1803000,Zhang Rural Pty Ltd,organisation,N,728.39
+BSC100588,141 Mill Drive,Barunga,2887,Residential,732000,"Nguyen, Liam",person,N,0.00
+BSC100589,182 Market Place,Ardenvale,2891,Residential,726000,"Andersson, Priya",person,Y,0.00
+BSC100590,230 River Drive,Cobbers Creek,2892,Business,255000,"Patel, Sam",person,N,0.00
+BSC100591,377 Park Street,Barunga,2887,Residential,212000,"Romano, Sam",person,N,1651.40
+BSC100592,28 Mill Drive,Barunga,2887,Business,1195000,Singh Property Group,organisation,N,3359.85
+BSC100593,60 Banksia Street,Barunga,2887,Residential,757000,"Patel, David",person,N,2324.42
+BSC100594,470 Forest Avenue,Kellerton,2888,Residential,266000,"Kelly, Wei",person,N,0.00
+BSC100595,270 Kurrajong Lane,Wattle Flat,2890,Residential,803000,"Papadopoulos, Hemi",person,N,0.00
+BSC100596,258 River Drive,Cobbers Creek,2892,Business,1858000,"Andersson, Liam",person,N,0.00
+BSC100597,138 Federation Drive,Mount Ivory,2889,Residential,266000,"Fletcher, Hemi",person,N,0.00
+BSC100598,107 Church Place,Ardenvale,2891,Business,2220000,Okafor Holdings,organisation,N,0.00
+BSC100599,447 Forest Street,Wattle Flat,2890,Residential,682000,"Yilmaz, Margaret",person,N,0.00
+BSC100600,31 Hill Street,Mount Ivory,2889,Business,343000,"Brown, Tom",person,N,200.99
+BSC100601,80 Bridge Drive,Kellerton,2888,Residential,815000,"Haddad, Priya",person,Y,0.00
+BSC100602,179 Market Drive,Cobbers Creek,2892,Residential,855000,"Haddad, Priya",person,Y,4634.72
+BSC100603,180 Church Street,Mount Ivory,2889,Mixed,1440000,"Yilmaz, Margaret",person,N,107.36
+BSC100604,77 Hill Street,Wattle Flat,2890,Residential,363000,"Romano, Ruby",person,Y,0.00
+BSC100605,80 Forest Place,Kellerton,2888,Mining,3688000,Okafor Nominees,organisation,N,0.00
+BSC100606,118 Church Drive,Kellerton,2888,Farmland,1315000,Andersson Nominees,organisation,N,0.00
+BSC100607,174 Federation Avenue,Wattle Flat,2890,Residential,820000,"Rossi, Aroha",person,N,0.00
+BSC100608,318 Forest Avenue,Ardenvale,2891,Residential,805000,"Nguyen, Tom",person,Y,0.00
+BSC100609,453 Park Avenue,Kellerton,2888,Residential,268000,"Haddad, Sam",person,Y,0.00
+BSC100610,35 Banksia Road,Cobbers Creek,2892,Residential,622000,"Nguyen, Hemi",person,N,0.00
+BSC100611,52 River Avenue,Mount Ivory,2889,Farmland,1128000,Zhang Investments,organisation,N,2589.05
+BSC100612,429 Park Lane,Cobbers Creek,2892,Residential,931000,"Patel, Hemi",person,N,0.00
+BSC100613,261 Kurrajong Drive,Ardenvale,2891,Residential,394000,"Okafor, Wei",person,N,0.00
+BSC100614,131 Forest Lane,Mount Ivory,2889,Residential,798000,"Nguyen, James",person,N,0.00
+BSC100615,295 River Place,Ardenvale,2891,Residential,260000,"Papadopoulos, Grace",person,N,0.00
+BSC100616,279 Church Lane,Cobbers Creek,2892,Residential,473000,"Haddad, Grace",person,N,658.49
+BSC100617,64 Church Place,Mount Ivory,2889,Mixed,1092000,"Fletcher, Fatima",person,N,0.00
+BSC100618,328 Church Place,Ardenvale,2891,Business,780000,"Kelly, Liam",person,N,0.00
+BSC100619,67 Kurrajong Place,Ardenvale,2891,Mixed,955000,"Yilmaz, Tom",person,N,0.00
+BSC100620,46 Church Road,Cobbers Creek,2892,Residential,190000,"Andersson, Sam",person,N,3276.15
+BSC100621,43 Bridge Lane,Mount Ivory,2889,Residential,272000,"Patel, Fatima",person,N,0.00
+BSC100622,202 Station Avenue,Mount Ivory,2889,Residential,405000,"Kowalski, Priya",person,N,4057.41
+BSC100623,389 Market Avenue,Barunga,2887,Business,1411000,"Papadopoulos, Priya",person,N,0.00
+BSC100624,34 Market Lane,Mount Ivory,2889,Farmland,1504000,Papadopoulos Property Group,organisation,N,2691.84
+BSC100625,455 Market Drive,Cobbers Creek,2892,Business,1360000,"Okafor, Chloe",person,N,0.00
+BSC100626,426 River Street,Kellerton,2888,Residential,862000,"Patel, Tom",person,N,0.00
+BSC100627,448 Bridge Lane,Wattle Flat,2890,Business,696000,Kowalski Rural Pty Ltd,organisation,N,0.00
+BSC100628,120 Bridge Place,Mount Ivory,2889,Residential,503000,"Fletcher, Fatima",person,N,0.00
+BSC100629,168 Hill Drive,Ardenvale,2891,Residential,894000,"Singh, Fatima",person,N,1857.04
+BSC100630,206 Station Lane,Wattle Flat,2890,Residential,592000,"Okafor, Liam",person,N,0.00
+BSC100631,71 Kurrajong Lane,Cobbers Creek,2892,Mixed,433000,"Singh, Hemi",person,N,0.00
+BSC100632,195 Bridge Avenue,Ardenvale,2891,Residential,478000,"Fletcher, Wei",person,N,0.00
+BSC100633,153 Mill Drive,Kellerton,2888,Residential,770000,"Rossi, Chloe",person,N,0.00
+BSC100634,344 River Road,Wattle Flat,2890,Farmland,1910000,Papadopoulos Enterprises,organisation,N,0.00
+BSC100635,134 Banksia Street,Kellerton,2888,Residential,540000,"Kowalski, Priya",person,Y,665.74
+BSC100636,302 Park Street,Wattle Flat,2890,Residential,688000,"Kowalski, Tom",person,N,0.00
+BSC100637,442 Hill Drive,Cobbers Creek,2892,Farmland,2190000,Romano Enterprises,organisation,N,0.00
+BSC100638,269 River Lane,Kellerton,2888,Residential,577000,"Brown, Sophie",person,N,0.00
+BSC100639,213 Mill Street,Wattle Flat,2890,Business,1517000,Fletcher Investments,organisation,N,0.00
+BSC100640,13 Market Drive,Kellerton,2888,Farmland,1417000,Andersson Investments,organisation,N,3209.63
+BSC100641,348 Forest Place,Wattle Flat,2890,Mixed,400000,Rossi Investments,organisation,N,1366.32
+BSC100642,329 Bridge Avenue,Cobbers Creek,2892,Residential,241000,"Romano, Tom",person,N,0.00
+BSC100643,457 Mill Street,Wattle Flat,2890,Mining,2237000,Romano Property Group,organisation,N,484.24
+BSC100644,378 Station Drive,Ardenvale,2891,Residential,695000,"Zhang, Priya",person,N,0.00
+BSC100645,62 Church Lane,Ardenvale,2891,Residential,442000,"Kelly, Hemi",person,Y,1215.00
+BSC100646,232 Market Road,Mount Ivory,2889,Residential,632000,"Andersson, David",person,N,0.00
+BSC100647,341 River Street,Mount Ivory,2889,Residential,534000,"Rossi, Aroha",person,N,0.00
+BSC100648,411 Market Place,Ardenvale,2891,Business,1653000,Rossi Pastoral Co,organisation,N,3215.77
+BSC100649,212 Federation Drive,Kellerton,2888,Residential,540000,"Kowalski, Hemi",person,N,0.00
+BSC100650,450 Federation Lane,Wattle Flat,2890,Residential,420000,"Singh, Fatima",person,N,675.41
+BSC100651,303 Hill Drive,Mount Ivory,2889,Farmland,568000,"Papadopoulos, Wei",person,N,0.00
+BSC100652,145 Mill Road,Wattle Flat,2890,Residential,513000,"Fletcher, Hemi",person,N,0.00
+BSC100653,378 Station Avenue,Cobbers Creek,2892,Residential,367000,"Okafor, Sophie",person,Y,0.00
+BSC100654,67 Market Drive,Kellerton,2888,Farmland,2092000,"Yilmaz, Sophie",person,N,0.00
+BSC100655,432 Church Street,Wattle Flat,2890,Mining,2403000,"Rossi, Priya",person,N,0.00
+BSC100656,367 Church Avenue,Cobbers Creek,2892,Business,1563000,"Zhang, Fatima",person,N,0.00
+BSC100657,40 Station Drive,Ardenvale,2891,Farmland,2240000,"Brown, Sam",person,N,3550.67
+BSC100658,297 Hill Street,Wattle Flat,2890,Residential,856000,"Andersson, Grace",person,N,0.00
+BSC100659,134 Church Drive,Cobbers Creek,2892,Residential,394000,"Rossi, Sophie",person,N,3915.67
+BSC100660,32 River Street,Ardenvale,2891,Mixed,879000,"Kowalski, Wei",person,N,0.00
+BSC100661,479 Hill Place,Wattle Flat,2890,Mixed,767000,"Haddad, Sophie",person,N,0.00
+BSC100662,126 Federation Lane,Barunga,2887,Residential,197000,"Papadopoulos, Grace",person,N,0.00
+BSC100663,42 River Road,Ardenvale,2891,Business,1171000,Rossi Pastoral Co,organisation,N,711.50
+BSC100664,339 Forest Street,Barunga,2887,Farmland,2124000,"Kelly, Ruby",person,N,0.00
+BSC100665,387 Banksia Avenue,Mount Ivory,2889,Residential,909000,"Okafor, Priya",person,N,0.00
+BSC100666,434 Hill Avenue,Mount Ivory,2889,Business,2390000,"Nguyen, Sam",person,N,0.00
+BSC100667,189 Mill Avenue,Mount Ivory,2889,Business,438000,Rossi Holdings,organisation,N,4799.99
+BSC100668,465 Federation Avenue,Ardenvale,2891,Residential,563000,"Zhang, Ruby",person,N,0.00
+BSC100669,52 Church Road,Barunga,2887,Residential,555000,"Kowalski, David",person,N,0.00
+BSC100670,197 Federation Street,Wattle Flat,2890,Farmland,2039000,Papadopoulos Property Group,organisation,N,0.00
+BSC100671,467 Church Place,Kellerton,2888,Farmland,1909000,"Papadopoulos, Margaret",person,N,0.00
+BSC100672,79 Park Lane,Kellerton,2888,Residential,611000,"Brown, Fatima",person,N,0.00
+BSC100673,328 Church Place,Mount Ivory,2889,Business,2283000,"Okafor, Wei",person,N,0.00
+BSC100674,25 Banksia Street,Kellerton,2888,Business,529000,"Fletcher, Wei",person,N,0.00
+BSC100675,169 Church Drive,Wattle Flat,2890,Residential,708000,"Rossi, Priya",person,N,0.00
+BSC100676,230 Park Street,Barunga,2887,Farmland,717000,Fletcher Rural Pty Ltd,organisation,N,0.00
+BSC100677,361 Forest Lane,Cobbers Creek,2892,Residential,442000,"Okafor, Aroha",person,Y,0.00
+BSC100678,183 Hill Place,Cobbers Creek,2892,Mining,4238000,"Romano, Hemi",person,N,0.00
+BSC100679,238 Federation Drive,Cobbers Creek,2892,Mixed,1070000,Romano Nominees,organisation,N,0.00
+BSC100680,468 Station Avenue,Wattle Flat,2890,Residential,506000,"Fletcher, Liam",person,N,0.00
+BSC100681,109 Church Road,Ardenvale,2891,Residential,648000,"Kelly, Aroha",person,N,0.00
+BSC100682,80 Mill Drive,Mount Ivory,2889,Residential,509000,"Romano, Tom",person,N,0.00
+BSC100683,99 Church Road,Ardenvale,2891,Residential,548000,"Romano, Hemi",person,N,1304.00
+BSC100684,467 Banksia Place,Mount Ivory,2889,Farmland,1385000,Haddad Property Group,organisation,N,3728.23
+BSC100685,17 Park Street,Wattle Flat,2890,Residential,821000,"Brown, Aroha",person,N,4721.52
+BSC100686,266 Market Road,Mount Ivory,2889,Farmland,2833000,"Kelly, Fatima",person,N,0.00
+BSC100687,66 River Lane,Mount Ivory,2889,Business,1479000,Rossi Property Group,organisation,N,0.00
+BSC100688,11 Kurrajong Lane,Cobbers Creek,2892,Residential,909000,"Kelly, Tom",person,N,1544.85
+BSC100689,242 Station Lane,Cobbers Creek,2892,Residential,943000,"Brown, James",person,N,4072.83
+BSC100690,295 Park Place,Wattle Flat,2890,Residential,430000,"Zhang, Sam",person,N,2169.08
+BSC100691,208 Banksia Place,Wattle Flat,2890,Residential,648000,"Nguyen, Margaret",person,Y,384.77
+BSC100692,40 Church Lane,Kellerton,2888,Residential,714000,"Okafor, Priya",person,N,0.00
+BSC100693,263 Banksia Road,Barunga,2887,Residential,213000,"Papadopoulos, James",person,Y,0.00
+BSC100694,154 Federation Lane,Mount Ivory,2889,Business,562000,"Okafor, Tom",person,N,2856.68
+BSC100695,464 Forest Avenue,Mount Ivory,2889,Residential,519000,"Papadopoulos, Wei",person,Y,0.00
+BSC100696,78 Kurrajong Place,Barunga,2887,Residential,572000,"Brown, Chloe",person,N,0.00
+BSC100697,447 Park Lane,Wattle Flat,2890,Residential,690000,"Kowalski, Ruby",person,Y,0.00
+BSC100698,145 Hill Road,Kellerton,2888,Residential,536000,"Okafor, Tom",person,Y,0.00
+BSC100699,407 Banksia Drive,Ardenvale,2891,Business,278000,Rossi Holdings,organisation,N,0.00
+BSC100700,234 Station Place,Wattle Flat,2890,Business,1965000,Okafor Investments,organisation,N,0.00
+BSC100701,426 River Place,Cobbers Creek,2892,Residential,798000,"Singh, Grace",person,N,3240.36
+BSC100702,152 Forest Drive,Wattle Flat,2890,Business,2017000,Brown Rural Pty Ltd,organisation,N,0.00
+BSC100703,441 River Road,Mount Ivory,2889,Residential,397000,"Andersson, Sophie",person,Y,1801.47
+BSC100704,433 Federation Road,Wattle Flat,2890,Residential,872000,"Yilmaz, James",person,N,0.00
+BSC100705,366 Park Place,Cobbers Creek,2892,Residential,193000,"Romano, Grace",person,N,0.00
+BSC100706,290 Park Place,Cobbers Creek,2892,Residential,768000,"Rossi, Priya",person,N,0.00
+BSC100707,421 Kurrajong Drive,Mount Ivory,2889,Residential,917000,"Patel, Chloe",person,Y,0.00
+BSC100708,286 Church Lane,Kellerton,2888,Business,438000,"Romano, Grace",person,N,0.00
+BSC100709,438 Bridge Road,Cobbers Creek,2892,Residential,302000,"Kelly, Hemi",person,N,1525.43
+BSC100710,231 Hill Drive,Cobbers Creek,2892,Residential,494000,"Okafor, James",person,N,0.00
+BSC100711,14 Bridge Road,Kellerton,2888,Residential,713000,"Brown, Hemi",person,Y,2277.48
+BSC100712,40 Park Road,Barunga,2887,Residential,818000,"Haddad, Grace",person,N,0.00
+BSC100713,36 Hill Lane,Wattle Flat,2890,Residential,591000,"Patel, Margaret",person,N,0.00
+BSC100714,189 River Road,Barunga,2887,Residential,454000,"Singh, Liam",person,N,0.00
+BSC100715,134 Banksia Place,Barunga,2887,Farmland,926000,"Singh, Wei",person,N,0.00
+BSC100716,87 Bridge Drive,Wattle Flat,2890,Residential,198000,"Yilmaz, Fatima",person,N,0.00
+BSC100717,51 Kurrajong Drive,Kellerton,2888,Residential,924000,"Rossi, Fatima",person,N,0.00
+BSC100718,34 River Lane,Cobbers Creek,2892,Farmland,1522000,Fletcher Nominees,organisation,N,1492.52
+BSC100719,258 Banksia Avenue,Mount Ivory,2889,Farmland,1969000,"Nguyen, Ruby",person,N,0.00
+BSC100720,62 Park Place,Kellerton,2888,Residential,478000,"Okafor, Fatima",person,N,0.00
+BSC100721,197 Mill Street,Cobbers Creek,2892,Farmland,2967000,Fletcher Rural Pty Ltd,organisation,N,2148.11
+BSC100722,340 Banksia Street,Cobbers Creek,2892,Farmland,1627000,Singh Rural Pty Ltd,organisation,N,0.00
+BSC100723,478 Church Road,Mount Ivory,2889,Farmland,1024000,Nguyen Rural Pty Ltd,organisation,N,3496.26
+BSC100724,299 Church Lane,Kellerton,2888,Residential,238000,"Fletcher, Sam",person,N,0.00
+BSC100725,20 Station Place,Wattle Flat,2890,Farmland,2183000,Fletcher Enterprises,organisation,N,1270.36
+BSC100726,415 Bridge Lane,Barunga,2887,Residential,250000,"Yilmaz, Sam",person,Y,0.00
+BSC100727,365 Hill Place,Mount Ivory,2889,Mixed,1035000,Yilmaz Pastoral Co,organisation,N,0.00
+BSC100728,129 Mill Drive,Cobbers Creek,2892,Residential,492000,"Rossi, Margaret",person,Y,0.00
+BSC100729,83 Banksia Road,Cobbers Creek,2892,Farmland,1107000,Yilmaz Enterprises,organisation,N,0.00
+BSC100730,302 Banksia Lane,Ardenvale,2891,Business,2096000,"Brown, Fatima",person,N,0.00
+BSC100731,36 Hill Place,Mount Ivory,2889,Residential,310000,"Haddad, Grace",person,Y,700.46
+BSC100732,384 Church Avenue,Mount Ivory,2889,Mixed,1227000,"Yilmaz, Fatima",person,N,0.00
+BSC100733,449 Market Road,Mount Ivory,2889,Residential,774000,"Zhang, Hemi",person,Y,0.00
+BSC100734,245 Church Drive,Wattle Flat,2890,Business,709000,"Singh, Ruby",person,N,0.00
+BSC100735,207 Mill Lane,Mount Ivory,2889,Farmland,2154000,"Yilmaz, Margaret",person,N,3625.63
+BSC100736,466 Bridge Lane,Wattle Flat,2890,Residential,336000,"Okafor, Chloe",person,N,0.00
+BSC100737,252 Federation Road,Wattle Flat,2890,Farmland,3059000,Kowalski Rural Pty Ltd,organisation,N,0.00
+BSC100738,390 Banksia Street,Ardenvale,2891,Residential,502000,"Singh, James",person,Y,4023.82
+BSC100739,288 Park Avenue,Mount Ivory,2889,Mixed,1284000,"Singh, Margaret",person,N,0.00
+BSC100740,425 Forest Street,Barunga,2887,Residential,345000,"Kowalski, Ruby",person,N,0.00
+BSC100741,102 Market Street,Cobbers Creek,2892,Residential,620000,"Haddad, Fatima",person,N,0.00
+BSC100742,156 Federation Drive,Wattle Flat,2890,Residential,711000,"Fletcher, Aroha",person,Y,0.00
+BSC100743,224 Forest Road,Barunga,2887,Residential,742000,"Haddad, David",person,N,0.00
+BSC100744,209 Church Place,Barunga,2887,Residential,477000,"Andersson, Sophie",person,Y,0.00
+BSC100745,248 Mill Street,Barunga,2887,Residential,546000,"Brown, Fatima",person,N,0.00
+BSC100746,115 Forest Drive,Ardenvale,2891,Business,862000,Nguyen Property Group,organisation,N,0.00
+BSC100747,415 Federation Lane,Kellerton,2888,Residential,679000,"Singh, Priya",person,N,3877.32
+BSC100748,253 Kurrajong Road,Kellerton,2888,Business,2390000,Zhang Rural Pty Ltd,organisation,N,3860.31
+BSC100749,323 Forest Street,Barunga,2887,Farmland,2555000,"Kelly, Chloe",person,N,0.00
+BSC100750,285 Hill Place,Ardenvale,2891,Residential,468000,"Yilmaz, Liam",person,Y,188.35
+BSC100751,185 Bridge Street,Kellerton,2888,Mining,4758000,Brown Property Group,organisation,N,0.00
+BSC100752,130 Bridge Drive,Wattle Flat,2890,Business,1081000,Fletcher Enterprises,organisation,N,0.00
+BSC100753,292 River Avenue,Kellerton,2888,Residential,884000,"Zhang, Tom",person,N,0.00
+BSC100754,139 Park Drive,Cobbers Creek,2892,Residential,784000,"Haddad, James",person,N,0.00
+BSC100755,38 Mill Street,Ardenvale,2891,Farmland,3036000,"Zhang, Sam",person,N,3422.30
+BSC100756,391 Federation Place,Kellerton,2888,Residential,927000,"Kowalski, Grace",person,N,0.00
+BSC100757,343 Federation Road,Kellerton,2888,Residential,468000,"Nguyen, David",person,Y,0.00
+BSC100758,135 Hill Place,Kellerton,2888,Residential,203000,"Papadopoulos, Priya",person,N,2045.58
+BSC100759,32 Park Place,Barunga,2887,Farmland,2119000,"Kelly, Chloe",person,N,0.00
+BSC100760,2 River Drive,Cobbers Creek,2892,Business,2192000,"Okafor, Priya",person,N,0.00
+BSC100761,184 Park Lane,Kellerton,2888,Farmland,1482000,Haddad Property Group,organisation,N,0.00
+BSC100762,237 Market Street,Wattle Flat,2890,Residential,290000,"Brown, Hemi",person,N,0.00
+BSC100763,241 Forest Lane,Wattle Flat,2890,Residential,364000,"Nguyen, Grace",person,N,3108.97
+BSC100764,411 Station Drive,Kellerton,2888,Residential,440000,"Haddad, Chloe",person,N,0.00
+BSC100765,345 Banksia Lane,Ardenvale,2891,Residential,464000,"Okafor, Hemi",person,N,3072.89
+BSC100766,384 Mill Place,Barunga,2887,Residential,841000,"Andersson, Aroha",person,N,0.00
+BSC100767,315 River Avenue,Kellerton,2888,Residential,870000,"Kowalski, Chloe",person,Y,0.00
+BSC100768,40 Hill Street,Barunga,2887,Farmland,1626000,Nguyen Pastoral Co,organisation,N,0.00
+BSC100769,350 River Drive,Cobbers Creek,2892,Business,2152000,Haddad Property Group,organisation,N,0.00
+BSC100770,106 Kurrajong Road,Mount Ivory,2889,Residential,585000,"Fletcher, Liam",person,N,0.00
+BSC100771,429 River Avenue,Barunga,2887,Residential,502000,"Haddad, Wei",person,N,1957.94
+BSC100772,373 River Drive,Wattle Flat,2890,Residential,489000,"Yilmaz, Hemi",person,N,1198.83
+BSC100773,465 Mill Street,Barunga,2887,Farmland,2700000,"Rossi, Fatima",person,N,0.00
+BSC100774,273 Market Place,Barunga,2887,Business,1866000,"Kelly, Priya",person,N,0.00
+BSC100775,23 Market Place,Mount Ivory,2889,Farmland,2793000,"Zhang, James",person,N,0.00
+BSC100776,184 Park Lane,Barunga,2887,Residential,459000,"Papadopoulos, Aroha",person,N,0.00
+BSC100777,419 Church Lane,Kellerton,2888,Residential,396000,"Fletcher, James",person,Y,0.00
+BSC100778,113 Mill Road,Mount Ivory,2889,Mining,4109000,Brown Rural Pty Ltd,organisation,N,1012.59
+BSC100779,140 Mill Place,Barunga,2887,Mining,1206000,"Andersson, Sophie",person,N,3677.58
+BSC100780,294 Mill Place,Mount Ivory,2889,Residential,802000,"Fletcher, Liam",person,N,0.00
+BSC100781,222 Church Street,Kellerton,2888,Residential,789000,"Andersson, David",person,N,3297.22
+BSC100782,260 Kurrajong Road,Barunga,2887,Residential,501000,"Papadopoulos, Ruby",person,Y,4414.89
+BSC100783,110 Federation Drive,Cobbers Creek,2892,Residential,222000,"Brown, Grace",person,N,1255.02
+BSC100784,398 Kurrajong Avenue,Cobbers Creek,2892,Farmland,543000,"Papadopoulos, Wei",person,N,4490.30
+BSC100785,141 Park Drive,Mount Ivory,2889,Residential,708000,"Fletcher, Hemi",person,N,0.00
+BSC100786,316 Banksia Lane,Barunga,2887,Residential,575000,"Rossi, Sam",person,N,3970.72
+BSC100787,113 Forest Drive,Wattle Flat,2890,Farmland,1883000,Fletcher Nominees,organisation,N,0.00
+BSC100788,26 River Street,Kellerton,2888,Residential,212000,"Nguyen, Tom",person,N,0.00
+BSC100789,162 Market Road,Kellerton,2888,Mining,1763000,Haddad Rural Pty Ltd,organisation,N,0.00
+BSC100790,430 River Avenue,Mount Ivory,2889,Residential,840000,"Papadopoulos, James",person,Y,0.00
+BSC100791,43 Mill Street,Cobbers Creek,2892,Residential,284000,"Kowalski, Fatima",person,Y,0.00
+BSC100792,310 Kurrajong Avenue,Barunga,2887,Business,1791000,Kowalski Holdings,organisation,N,0.00
+BSC100793,308 Mill Drive,Cobbers Creek,2892,Residential,285000,"Andersson, David",person,N,93.58
+BSC100794,263 Mill Drive,Barunga,2887,Residential,253000,"Romano, Aroha",person,N,0.00
+BSC100795,153 Market Drive,Kellerton,2888,Residential,639000,"Papadopoulos, Aroha",person,N,0.00
+BSC100796,462 Federation Lane,Barunga,2887,Residential,688000,"Papadopoulos, David",person,N,0.00
+BSC100797,20 Church Avenue,Ardenvale,2891,Residential,434000,"Kowalski, Chloe",person,N,0.00
+BSC100798,382 Church Place,Mount Ivory,2889,Residential,573000,"Yilmaz, Aroha",person,N,0.00
+BSC100799,309 Station Avenue,Mount Ivory,2889,Farmland,2536000,"Yilmaz, Priya",person,N,0.00
+BSC100800,228 Kurrajong Place,Ardenvale,2891,Residential,526000,"Andersson, Liam",person,N,0.00
+BSC100801,51 Federation Drive,Mount Ivory,2889,Residential,619000,"Zhang, Tom",person,Y,2691.68
+BSC100802,328 Federation Road,Mount Ivory,2889,Residential,196000,"Yilmaz, Sam",person,N,0.00
+BSC100803,323 River Street,Kellerton,2888,Residential,182000,"Patel, Sam",person,N,0.00
+BSC100804,142 River Drive,Wattle Flat,2890,Farmland,1724000,"Brown, Margaret",person,N,0.00
+BSC100805,278 Market Drive,Cobbers Creek,2892,Residential,695000,"Papadopoulos, Sophie",person,N,0.00
+BSC100806,430 Federation Road,Ardenvale,2891,Residential,850000,"Andersson, Sophie",person,N,4120.26
+BSC100807,304 River Street,Barunga,2887,Residential,848000,"Rossi, Chloe",person,N,4759.49
+BSC100808,196 Kurrajong Lane,Cobbers Creek,2892,Farmland,1695000,"Okafor, Margaret",person,N,0.00
+BSC100809,114 River Avenue,Cobbers Creek,2892,Residential,630000,"Singh, Fatima",person,N,0.00
+BSC100810,183 Bridge Road,Ardenvale,2891,Farmland,1221000,"Haddad, Sophie",person,N,0.00
+BSC100811,235 Banksia Lane,Cobbers Creek,2892,Residential,308000,"Kelly, Grace",person,N,373.24
+BSC100812,212 River Avenue,Barunga,2887,Residential,569000,"Patel, David",person,N,0.00
+BSC100813,184 Hill Street,Mount Ivory,2889,Farmland,2251000,Kelly Holdings,organisation,N,0.00
+BSC100814,368 Mill Lane,Barunga,2887,Residential,506000,"Andersson, Wei",person,N,3880.84
+BSC100815,204 Park Drive,Mount Ivory,2889,Business,1903000,"Haddad, Fatima",person,N,1541.75
+BSC100816,130 Hill Avenue,Mount Ivory,2889,Residential,413000,"Andersson, Margaret",person,N,0.00
+BSC100817,179 Mill Road,Kellerton,2888,Residential,371000,"Papadopoulos, Grace",person,N,0.00
+BSC100818,277 Station Road,Barunga,2887,Residential,526000,"Fletcher, Hemi",person,Y,4019.67
+BSC100819,149 Forest Drive,Ardenvale,2891,Residential,456000,"Kowalski, Chloe",person,N,737.84
+BSC100820,19 Market Lane,Wattle Flat,2890,Residential,556000,"Kelly, Chloe",person,N,2301.12
+BSC100821,135 Federation Place,Wattle Flat,2890,Business,507000,"Kelly, Aroha",person,N,0.00
+BSC100822,157 Mill Lane,Wattle Flat,2890,Farmland,1871000,Brown Investments,organisation,N,0.00
+BSC100823,169 Station Lane,Wattle Flat,2890,Business,1707000,Fletcher Rural Pty Ltd,organisation,N,0.00
+BSC100824,305 Park Drive,Kellerton,2888,Residential,474000,"Fletcher, Wei",person,N,812.56
+BSC100825,175 Market Place,Mount Ivory,2889,Residential,642000,"Andersson, Fatima",person,N,0.00
+BSC100826,229 Station Lane,Cobbers Creek,2892,Farmland,1577000,Andersson Property Group,organisation,N,0.00
+BSC100827,119 Church Avenue,Kellerton,2888,Residential,325000,"Papadopoulos, Chloe",person,Y,0.00
+BSC100828,306 Station Road,Barunga,2887,Residential,808000,"Fletcher, Ruby",person,Y,0.00
+BSC100829,94 Banksia Place,Barunga,2887,Farmland,916000,"Kelly, Aroha",person,N,0.00
+BSC100830,64 Banksia Place,Kellerton,2888,Business,317000,Patel Nominees,organisation,N,0.00
+BSC100831,144 Forest Street,Wattle Flat,2890,Residential,773000,"Romano, Ruby",person,N,4140.56
+BSC100832,112 Banksia Drive,Cobbers Creek,2892,Mixed,1319000,"Nguyen, Chloe",person,N,0.00
+BSC100833,27 Bridge Lane,Ardenvale,2891,Mixed,617000,"Papadopoulos, Priya",person,N,0.00
+BSC100834,62 Banksia Drive,Ardenvale,2891,Residential,493000,"Okafor, Sam",person,N,4524.41
+BSC100835,174 Hill Street,Barunga,2887,Residential,935000,"Yilmaz, Tom",person,N,0.00
+BSC100836,190 Market Avenue,Wattle Flat,2890,Residential,291000,"Fletcher, Priya",person,Y,0.00
+BSC100837,276 Federation Street,Kellerton,2888,Residential,295000,"Fletcher, James",person,Y,0.00
+BSC100838,177 Bridge Lane,Wattle Flat,2890,Mining,3386000,Kowalski Property Group,organisation,N,0.00
+BSC100839,23 Kurrajong Road,Barunga,2887,Residential,200000,"Brown, Chloe",person,N,0.00
+BSC100840,66 River Place,Barunga,2887,Residential,462000,"Brown, Tom",person,N,0.00
+BSC100841,30 Mill Street,Mount Ivory,2889,Residential,436000,"Patel, Sophie",person,Y,4788.53
+BSC100842,20 Forest Avenue,Wattle Flat,2890,Residential,249000,"Zhang, Grace",person,N,4408.23
+BSC100843,366 Kurrajong Lane,Mount Ivory,2889,Residential,917000,"Nguyen, Liam",person,N,0.00
+BSC100844,321 River Lane,Cobbers Creek,2892,Mixed,766000,Kelly Investments,organisation,N,2370.44
+BSC100845,345 Market Street,Mount Ivory,2889,Residential,780000,"Andersson, Sam",person,N,0.00
+BSC100846,232 Banksia Avenue,Cobbers Creek,2892,Farmland,1383000,"Nguyen, James",person,N,0.00
+BSC100847,150 Station Lane,Ardenvale,2891,Residential,371000,"Singh, Aroha",person,N,0.00
+BSC100848,40 Banksia Drive,Mount Ivory,2889,Residential,390000,"Andersson, Aroha",person,Y,1836.96
+BSC100849,208 Station Road,Kellerton,2888,Residential,937000,"Yilmaz, James",person,N,0.00
+BSC100850,67 Bridge Road,Ardenvale,2891,Residential,879000,"Patel, Wei",person,N,0.00
+BSC100851,44 Station Place,Cobbers Creek,2892,Residential,428000,"Fletcher, David",person,N,0.00
+BSC100852,287 Bridge Street,Ardenvale,2891,Farmland,1746000,Singh Pastoral Co,organisation,N,2521.93
+BSC100853,257 Banksia Street,Ardenvale,2891,Residential,420000,"Nguyen, James",person,N,173.56
+BSC100854,394 Park Lane,Wattle Flat,2890,Business,978000,"Singh, Sophie",person,N,3481.47
+BSC100855,220 Forest Drive,Wattle Flat,2890,Residential,197000,"Kowalski, Fatima",person,N,2295.04
+BSC100856,370 Federation Street,Wattle Flat,2890,Residential,737000,"Haddad, David",person,N,1529.37
+BSC100857,298 Market Street,Wattle Flat,2890,Residential,302000,"Rossi, David",person,Y,3547.44
+BSC100858,279 Hill Avenue,Mount Ivory,2889,Residential,374000,"Zhang, Tom",person,N,0.00
+BSC100859,199 Forest Drive,Mount Ivory,2889,Residential,716000,"Andersson, Hemi",person,N,0.00
+BSC100860,477 Banksia Street,Barunga,2887,Residential,683000,"Patel, David",person,N,3208.31
+BSC100861,417 Park Road,Ardenvale,2891,Residential,258000,"Kelly, David",person,N,2644.46
+BSC100862,473 Hill Lane,Wattle Flat,2890,Farmland,1316000,Singh Investments,organisation,N,822.72
+BSC100863,431 Mill Drive,Mount Ivory,2889,Residential,909000,"Brown, Liam",person,N,0.00
+BSC100864,411 Kurrajong Street,Mount Ivory,2889,Mining,2192000,"Yilmaz, Chloe",person,N,0.00
+BSC100865,292 Church Street,Cobbers Creek,2892,Business,2144000,Romano Pastoral Co,organisation,N,1978.98
+BSC100866,283 Forest Road,Barunga,2887,Residential,363000,"Nguyen, Priya",person,N,0.00
+BSC100867,429 Federation Road,Mount Ivory,2889,Farmland,3174000,Okafor Property Group,organisation,N,3612.64
+BSC100868,321 Hill Drive,Ardenvale,2891,Farmland,799000,Nguyen Investments,organisation,N,0.00
+BSC100869,461 Mill Place,Cobbers Creek,2892,Residential,296000,"Andersson, Margaret",person,N,0.00
+BSC100870,94 Mill Street,Wattle Flat,2890,Business,1712000,"Haddad, Tom",person,N,0.00
+BSC100871,304 Kurrajong Drive,Barunga,2887,Mining,4513000,"Zhang, Margaret",person,N,0.00
+BSC100872,170 Bridge Place,Kellerton,2888,Residential,823000,"Brown, Fatima",person,N,0.00
+BSC100873,220 Church Road,Cobbers Creek,2892,Residential,617000,"Brown, Sam",person,N,0.00
+BSC100874,9 Forest Street,Mount Ivory,2889,Farmland,692000,Okafor Pastoral Co,organisation,N,2750.00
+BSC100875,361 Forest Street,Mount Ivory,2889,Residential,647000,"Rossi, Ruby",person,N,2448.64
+BSC100876,468 Forest Road,Kellerton,2888,Residential,211000,"Rossi, Aroha",person,N,0.00
+BSC100877,191 Forest Road,Wattle Flat,2890,Residential,589000,"Patel, Priya",person,N,0.00
+BSC100878,181 Station Lane,Cobbers Creek,2892,Farmland,2052000,Kelly Property Group,organisation,N,0.00
+BSC100879,188 Church Place,Barunga,2887,Residential,691000,"Okafor, Chloe",person,N,0.00
+BSC100880,132 Kurrajong Drive,Cobbers Creek,2892,Residential,379000,"Papadopoulos, Priya",person,N,1969.26
+BSC100881,14 River Drive,Mount Ivory,2889,Residential,854000,"Brown, Grace",person,N,0.00
+BSC100882,465 Park Street,Cobbers Creek,2892,Residential,378000,"Patel, Sam",person,N,0.00
+BSC100883,147 River Place,Kellerton,2888,Residential,629000,"Nguyen, Wei",person,N,0.00
+BSC100884,327 River Place,Ardenvale,2891,Farmland,2103000,Papadopoulos Nominees,organisation,N,0.00
+BSC100885,157 Market Lane,Wattle Flat,2890,Residential,210000,"Fletcher, Sophie",person,N,0.00
+BSC100886,345 Federation Place,Mount Ivory,2889,Residential,652000,"Singh, Priya",person,N,0.00
+BSC100887,220 Forest Place,Wattle Flat,2890,Farmland,1009000,"Papadopoulos, Liam",person,N,0.00
+BSC100888,297 Federation Street,Cobbers Creek,2892,Farmland,2634000,Andersson Rural Pty Ltd,organisation,N,0.00
+BSC100889,2 Kurrajong Drive,Wattle Flat,2890,Business,1780000,Okafor Pastoral Co,organisation,N,0.00
+BSC100890,429 Park Road,Wattle Flat,2890,Residential,355000,"Kowalski, Tom",person,N,4639.65
+BSC100891,122 Hill Lane,Kellerton,2888,Residential,533000,"Singh, Liam",person,Y,0.00
+BSC100892,437 Bridge Avenue,Mount Ivory,2889,Residential,819000,"Kowalski, Wei",person,N,0.00
+BSC100893,260 Bridge Place,Ardenvale,2891,Residential,588000,"Kowalski, Grace",person,N,0.00
+BSC100894,152 River Avenue,Cobbers Creek,2892,Business,1155000,"Romano, Tom",person,N,0.00
+BSC100895,47 Forest Avenue,Wattle Flat,2890,Residential,569000,"Kowalski, Chloe",person,N,0.00
+BSC100896,290 Park Place,Kellerton,2888,Residential,191000,"Yilmaz, Fatima",person,N,0.00
+BSC100897,444 Hill Avenue,Cobbers Creek,2892,Residential,886000,"Brown, Grace",person,N,2392.94
+BSC100898,391 Banksia Avenue,Cobbers Creek,2892,Business,2082000,"Fletcher, Wei",person,N,0.00
+BSC100899,379 Mill Place,Barunga,2887,Residential,756000,"Fletcher, Aroha",person,Y,0.00
+BSC100900,425 Station Lane,Kellerton,2888,Farmland,1565000,"Patel, David",person,N,3826.69
+BSC100901,200 Federation Road,Mount Ivory,2889,Residential,726000,"Romano, Priya",person,N,0.00
+BSC100902,265 Kurrajong Avenue,Cobbers Creek,2892,Residential,458000,"Rossi, Ruby",person,N,0.00
+BSC100903,86 Church Street,Wattle Flat,2890,Mixed,306000,Kelly Rural Pty Ltd,organisation,N,0.00
+BSC100904,256 Forest Avenue,Mount Ivory,2889,Residential,782000,"Okafor, Sam",person,N,2270.71
+BSC100905,352 Mill Lane,Cobbers Creek,2892,Residential,306000,"Andersson, Priya",person,Y,0.00
+BSC100906,345 Station Road,Ardenvale,2891,Mixed,875000,Kowalski Investments,organisation,N,0.00
+BSC100907,255 Market Place,Wattle Flat,2890,Mining,3297000,Romano Nominees,organisation,N,0.00
+BSC100908,301 Forest Drive,Barunga,2887,Residential,430000,"Haddad, Priya",person,N,3831.49
+BSC100909,441 Bridge Place,Ardenvale,2891,Residential,235000,"Zhang, Hemi",person,N,0.00
+BSC100910,388 Bridge Street,Kellerton,2888,Farmland,3184000,"Rossi, James",person,N,0.00
+BSC100911,391 Kurrajong Lane,Cobbers Creek,2892,Residential,673000,"Fletcher, Ruby",person,Y,0.00
+BSC100912,323 Banksia Place,Barunga,2887,Business,844000,"Brown, David",person,N,0.00
+BSC100913,376 Market Avenue,Barunga,2887,Residential,778000,"Zhang, Chloe",person,Y,3587.72
+BSC100914,311 Station Place,Cobbers Creek,2892,Residential,570000,"Kowalski, Aroha",person,N,0.00
+BSC100915,60 Station Lane,Kellerton,2888,Residential,557000,"Romano, Sophie",person,N,0.00
+BSC100916,423 Bridge Lane,Cobbers Creek,2892,Residential,943000,"Yilmaz, Wei",person,Y,0.00
+BSC100917,21 Banksia Road,Barunga,2887,Residential,577000,"Zhang, Priya",person,N,0.00
+BSC100918,191 Hill Avenue,Kellerton,2888,Residential,545000,"Singh, Liam",person,N,0.00
+BSC100919,301 Station Place,Ardenvale,2891,Residential,828000,"Rossi, Wei",person,N,0.00
+BSC100920,241 Mill Place,Kellerton,2888,Business,796000,Kelly Enterprises,organisation,N,598.33
+BSC100921,163 Station Lane,Ardenvale,2891,Residential,538000,"Okafor, Grace",person,N,4581.76
+BSC100922,292 Forest Drive,Kellerton,2888,Residential,192000,"Okafor, Ruby",person,N,1501.73
+BSC100923,298 Banksia Drive,Kellerton,2888,Farmland,2354000,"Brown, Tom",person,N,0.00
+BSC100924,93 Mill Street,Barunga,2887,Farmland,2663000,"Fletcher, Priya",person,N,0.00
+BSC100925,89 Bridge Street,Wattle Flat,2890,Residential,649000,"Zhang, Sophie",person,N,0.00
+BSC100926,437 Mill Drive,Barunga,2887,Residential,453000,"Kowalski, Liam",person,Y,0.00
+BSC100927,140 Church Lane,Barunga,2887,Residential,438000,"Zhang, Margaret",person,N,0.00
+BSC100928,226 River Place,Barunga,2887,Residential,795000,"Andersson, David",person,Y,0.00
+BSC100929,405 Station Street,Kellerton,2888,Residential,309000,"Papadopoulos, David",person,N,0.00
+BSC100930,303 Park Place,Mount Ivory,2889,Residential,790000,"Yilmaz, Priya",person,N,0.00
+BSC100931,350 Forest Place,Kellerton,2888,Residential,419000,"Kelly, Liam",person,N,0.00
+BSC100932,45 Kurrajong Place,Wattle Flat,2890,Residential,359000,"Nguyen, Sam",person,N,2971.65
+BSC100933,322 Bridge Avenue,Ardenvale,2891,Business,301000,Romano Holdings,organisation,N,0.00
+BSC100934,114 Church Road,Ardenvale,2891,Residential,870000,"Kowalski, Chloe",person,N,0.00
+BSC100935,397 Kurrajong Avenue,Kellerton,2888,Residential,546000,"Patel, Ruby",person,N,0.00
+BSC100936,139 Park Road,Mount Ivory,2889,Farmland,707000,Nguyen Property Group,organisation,N,0.00
+BSC100937,77 Market Avenue,Kellerton,2888,Business,2286000,Yilmaz Property Group,organisation,N,2238.33
+BSC100938,302 Federation Place,Wattle Flat,2890,Mining,4175000,"Kowalski, Chloe",person,N,0.00
+BSC100939,99 Park Road,Barunga,2887,Residential,280000,"Singh, Sam",person,Y,1181.85
+BSC100940,273 Park Place,Kellerton,2888,Business,642000,Andersson Rural Pty Ltd,organisation,N,3022.07
+BSC100941,214 Kurrajong Lane,Ardenvale,2891,Residential,279000,"Romano, Priya",person,N,0.00
+BSC100942,155 Mill Road,Wattle Flat,2890,Residential,513000,"Andersson, Liam",person,N,1195.89
+BSC100943,319 Mill Drive,Wattle Flat,2890,Mixed,572000,"Patel, James",person,N,1594.15
+BSC100944,352 Forest Lane,Kellerton,2888,Residential,350000,"Papadopoulos, Wei",person,Y,0.00
+BSC100945,168 Kurrajong Drive,Kellerton,2888,Mixed,1329000,Haddad Pastoral Co,organisation,N,0.00
+BSC100946,277 Federation Place,Mount Ivory,2889,Residential,308000,"Zhang, Wei",person,Y,1554.55
+BSC100947,243 Kurrajong Avenue,Kellerton,2888,Farmland,3057000,"Singh, Sophie",person,N,0.00
+BSC100948,130 Park Road,Kellerton,2888,Residential,214000,"Okafor, Sophie",person,N,4014.33
+BSC100949,468 Hill Street,Ardenvale,2891,Farmland,2936000,Papadopoulos Enterprises,organisation,N,0.00
+BSC100950,319 Bridge Avenue,Wattle Flat,2890,Residential,869000,"Yilmaz, Margaret",person,N,2012.63
+BSC100951,366 Federation Avenue,Wattle Flat,2890,Residential,544000,"Nguyen, Sam",person,N,0.00
+BSC100952,206 Station Road,Cobbers Creek,2892,Residential,724000,"Singh, James",person,Y,2241.13
+BSC100953,131 River Place,Wattle Flat,2890,Mixed,1032000,"Kelly, David",person,N,0.00
+BSC100954,440 Kurrajong Lane,Kellerton,2888,Farmland,1517000,"Zhang, Wei",person,N,0.00
+BSC100955,316 Market Avenue,Kellerton,2888,Residential,532000,"Fletcher, Priya",person,Y,507.47
+BSC100956,404 Park Avenue,Ardenvale,2891,Residential,521000,"Okafor, Fatima",person,N,0.00
+BSC100957,426 Park Place,Kellerton,2888,Farmland,1237000,"Zhang, Aroha",person,N,0.00
+BSC100958,318 Station Drive,Cobbers Creek,2892,Residential,185000,"Papadopoulos, Margaret",person,N,0.00
+BSC100959,278 Federation Drive,Mount Ivory,2889,Business,1878000,Patel Property Group,organisation,N,0.00
+BSC100960,445 Bridge Place,Cobbers Creek,2892,Residential,834000,"Singh, Sam",person,N,498.63
+BSC100961,396 Kurrajong Street,Mount Ivory,2889,Business,1515000,Zhang Property Group,organisation,N,915.00
+BSC100962,289 Forest Street,Wattle Flat,2890,Residential,713000,"Fletcher, Ruby",person,N,2672.83
+BSC100963,430 Market Road,Barunga,2887,Residential,802000,"Fletcher, Priya",person,N,0.00
+BSC100964,53 Kurrajong Lane,Ardenvale,2891,Farmland,2480000,Rossi Pastoral Co,organisation,N,0.00
+BSC100965,299 Station Road,Cobbers Creek,2892,Mixed,958000,Kelly Rural Pty Ltd,organisation,N,3473.64
+BSC100966,146 Mill Road,Wattle Flat,2890,Farmland,1355000,"Fletcher, Sophie",person,N,0.00
+BSC100967,98 Banksia Avenue,Cobbers Creek,2892,Business,1373000,"Nguyen, Tom",person,N,0.00
+BSC100968,259 Mill Lane,Cobbers Creek,2892,Residential,334000,"Papadopoulos, James",person,N,1288.37
+BSC100969,266 Church Drive,Wattle Flat,2890,Business,1162000,"Kowalski, Liam",person,N,0.00
+BSC100970,418 River Avenue,Barunga,2887,Mining,4249000,Brown Property Group,organisation,N,0.00
+BSC100971,414 Banksia Road,Barunga,2887,Farmland,2564000,"Nguyen, Margaret",person,N,0.00
+BSC100972,185 Church Drive,Ardenvale,2891,Farmland,3089000,"Fletcher, Aroha",person,N,0.00
+BSC100973,472 Church Street,Kellerton,2888,Residential,381000,"Singh, Grace",person,Y,0.00
+BSC100974,145 Kurrajong Drive,Barunga,2887,Residential,654000,"Kelly, Ruby",person,N,0.00
+BSC100975,246 Station Place,Ardenvale,2891,Mixed,820000,Kowalski Investments,organisation,N,0.00
+BSC100976,347 Banksia Street,Kellerton,2888,Residential,500000,"Papadopoulos, Liam",person,N,0.00
+BSC100977,378 Forest Road,Wattle Flat,2890,Business,334000,"Romano, Liam",person,N,0.00
+BSC100978,304 Church Road,Cobbers Creek,2892,Residential,524000,"Rossi, Wei",person,N,4204.86
+BSC100979,136 Market Lane,Mount Ivory,2889,Residential,505000,"Fletcher, James",person,N,3055.72
+BSC100980,259 Banksia Place,Mount Ivory,2889,Residential,601000,"Rossi, Margaret",person,N,1231.28
+BSC100981,337 Bridge Road,Kellerton,2888,Mixed,661000,"Fletcher, Chloe",person,N,855.11
+BSC100982,456 Market Street,Kellerton,2888,Mixed,945000,Okafor Pastoral Co,organisation,N,4218.81
+BSC100983,468 Banksia Street,Barunga,2887,Residential,644000,"Romano, Sam",person,Y,538.72
+BSC100984,268 Church Drive,Mount Ivory,2889,Mixed,1241000,"Kelly, Fatima",person,N,0.00
+BSC100985,478 Park Place,Ardenvale,2891,Residential,691000,"Singh, Sophie",person,N,433.91
+BSC100986,464 Park Avenue,Kellerton,2888,Residential,310000,"Kelly, Sam",person,N,3182.24
+BSC100987,263 River Lane,Ardenvale,2891,Residential,234000,"Kelly, Sam",person,N,0.00
+BSC100988,224 Market Street,Kellerton,2888,Residential,741000,"Haddad, Fatima",person,N,4212.29
+BSC100989,319 Market Avenue,Ardenvale,2891,Residential,800000,"Kowalski, Grace",person,N,179.40
+BSC100990,200 Kurrajong Place,Barunga,2887,Residential,434000,"Okafor, Fatima",person,N,0.00
+BSC100991,350 Banksia Lane,Ardenvale,2891,Business,803000,Kelly Holdings,organisation,N,0.00
+BSC100992,208 Market Avenue,Wattle Flat,2890,Mixed,1242000,"Romano, Hemi",person,N,0.00
+BSC100993,286 Church Street,Wattle Flat,2890,Residential,288000,"Rossi, David",person,N,0.00
+BSC100994,139 Bridge Lane,Kellerton,2888,Business,448000,"Nguyen, Wei",person,N,0.00
+BSC100995,338 Kurrajong Avenue,Barunga,2887,Residential,716000,"Zhang, Sophie",person,N,0.00
+BSC100996,434 Park Lane,Cobbers Creek,2892,Residential,948000,"Singh, David",person,N,0.00
+BSC100997,461 Mill Road,Ardenvale,2891,Residential,243000,"Rossi, Ruby",person,N,727.33
+BSC100998,429 Federation Place,Ardenvale,2891,Business,2095000,"Rossi, Sam",person,N,0.00
+BSC100999,293 Kurrajong Lane,Cobbers Creek,2892,Residential,236000,"Brown, Margaret",person,Y,0.00
+BSC101000,46 Banksia Drive,Ardenvale,2891,Residential,231000,"Singh, Chloe",person,N,2049.58
+BSC101001,163 Park Lane,Kellerton,2888,Farmland,2870000,Kelly Pastoral Co,organisation,N,0.00
+BSC101002,463 Park Avenue,Barunga,2887,Residential,698000,"Okafor, Margaret",person,N,0.00
+BSC101003,397 Banksia Place,Mount Ivory,2889,Residential,379000,"Rossi, James",person,N,0.00
+BSC101004,366 Kurrajong Street,Cobbers Creek,2892,Farmland,2120000,"Fletcher, Sam",person,N,0.00
+BSC101005,140 Mill Street,Ardenvale,2891,Residential,315000,"Yilmaz, Margaret",person,N,0.00
+BSC101006,425 Banksia Avenue,Barunga,2887,Farmland,1228000,"Andersson, Grace",person,N,2153.05
+BSC101007,241 Forest Place,Wattle Flat,2890,Residential,659000,"Kowalski, Margaret",person,Y,0.00
+BSC101008,436 Mill Avenue,Barunga,2887,Residential,482000,"Kowalski, Liam",person,N,0.00
+BSC101009,195 Bridge Road,Cobbers Creek,2892,Residential,278000,"Rossi, Aroha",person,Y,576.68
+BSC101010,332 Church Street,Ardenvale,2891,Residential,519000,"Kelly, Fatima",person,Y,0.00
+BSC101011,185 Kurrajong Street,Cobbers Creek,2892,Residential,528000,"Patel, Sophie",person,N,0.00
+BSC101012,378 Forest Avenue,Wattle Flat,2890,Farmland,1621000,"Rossi, Sam",person,N,0.00
+BSC101013,325 Bridge Place,Wattle Flat,2890,Farmland,2127000,"Yilmaz, Liam",person,N,0.00
+BSC101014,429 Park Place,Barunga,2887,Farmland,1756000,Rossi Enterprises,organisation,N,0.00
+BSC101015,237 Forest Street,Barunga,2887,Residential,447000,"Patel, Margaret",person,N,0.00
+BSC101016,384 Market Place,Ardenvale,2891,Residential,710000,"Haddad, Grace",person,N,0.00
+BSC101017,224 Kurrajong Avenue,Ardenvale,2891,Business,1514000,"Papadopoulos, Grace",person,N,0.00
+BSC101018,427 Federation Place,Kellerton,2888,Farmland,1887000,Haddad Property Group,organisation,N,790.28
+BSC101019,295 Mill Drive,Wattle Flat,2890,Residential,618000,"Singh, Hemi",person,N,0.00
+BSC101020,84 Market Place,Wattle Flat,2890,Farmland,2725000,Papadopoulos Property Group,organisation,N,2261.21
+BSC101021,34 River Drive,Barunga,2887,Residential,904000,"Fletcher, Chloe",person,N,0.00
+BSC101022,449 Banksia Avenue,Mount Ivory,2889,Farmland,1617000,"Yilmaz, Hemi",person,N,3698.51
+BSC101023,352 Kurrajong Avenue,Mount Ivory,2889,Residential,285000,"Okafor, Sam",person,Y,0.00
+BSC101024,398 Mill Road,Mount Ivory,2889,Business,944000,"Yilmaz, Liam",person,N,0.00
+BSC101025,172 Park Drive,Cobbers Creek,2892,Residential,908000,"Romano, Margaret",person,N,3773.58
+BSC101026,174 River Lane,Barunga,2887,Business,1284000,"Patel, Hemi",person,N,0.00
+BSC101027,385 Mill Avenue,Kellerton,2888,Residential,355000,"Fletcher, Sam",person,Y,4360.63
+BSC101028,155 Station Avenue,Wattle Flat,2890,Residential,362000,"Yilmaz, Priya",person,N,0.00
+BSC101029,126 Banksia Avenue,Wattle Flat,2890,Residential,736000,"Nguyen, Fatima",person,N,4029.57
+BSC101030,235 Church Drive,Mount Ivory,2889,Business,383000,Nguyen Investments,organisation,N,4292.21
+BSC101031,140 Forest Place,Wattle Flat,2890,Residential,555000,"Nguyen, Ruby",person,N,0.00
+BSC101032,181 Banksia Drive,Barunga,2887,Residential,210000,"Fletcher, Margaret",person,N,0.00
+BSC101033,235 Market Avenue,Barunga,2887,Residential,292000,"Fletcher, David",person,N,0.00
+BSC101034,394 Market Lane,Cobbers Creek,2892,Business,384000,"Zhang, Grace",person,N,256.39
+BSC101035,267 Federation Street,Cobbers Creek,2892,Residential,680000,"Brown, Wei",person,N,1976.60
+BSC101036,39 Station Road,Cobbers Creek,2892,Residential,839000,"Fletcher, Margaret",person,N,0.00
+BSC101037,353 Banksia Road,Barunga,2887,Residential,678000,"Fletcher, Chloe",person,Y,2395.00
+BSC101038,172 Federation Drive,Kellerton,2888,Farmland,458000,Zhang Rural Pty Ltd,organisation,N,0.00
+BSC101039,194 Federation Road,Mount Ivory,2889,Residential,237000,"Okafor, Hemi",person,N,3602.96
+BSC101040,113 Market Avenue,Wattle Flat,2890,Business,686000,"Okafor, David",person,N,0.00
+BSC101041,312 Mill Place,Cobbers Creek,2892,Residential,479000,"Patel, Chloe",person,N,0.00
+BSC101042,193 Mill Place,Ardenvale,2891,Residential,550000,"Haddad, Chloe",person,N,0.00
+BSC101043,455 Station Avenue,Mount Ivory,2889,Residential,674000,"Papadopoulos, Grace",person,Y,0.00
+BSC101044,150 Forest Lane,Mount Ivory,2889,Residential,794000,"Brown, Priya",person,Y,1314.96
+BSC101045,324 Market Drive,Kellerton,2888,Residential,629000,"Andersson, Aroha",person,N,0.00
+BSC101046,392 Church Place,Wattle Flat,2890,Residential,714000,"Okafor, Fatima",person,Y,865.65
+BSC101047,322 Federation Drive,Cobbers Creek,2892,Residential,235000,"Okafor, David",person,N,1363.49
+BSC101048,86 Station Place,Barunga,2887,Residential,681000,"Haddad, Aroha",person,N,2577.41
+BSC101049,472 Station Road,Cobbers Creek,2892,Farmland,1560000,"Yilmaz, Chloe",person,N,1972.94
+BSC101050,205 Federation Road,Mount Ivory,2889,Residential,946000,"Haddad, David",person,N,3166.29
+BSC101051,1 Bridge Street,Kellerton,2888,Farmland,446000,Nguyen Investments,organisation,N,0.00
+BSC101052,28 Hill Street,Wattle Flat,2890,Mining,3022000,Andersson Rural Pty Ltd,organisation,N,2382.47
+BSC101053,446 Market Place,Ardenvale,2891,Residential,230000,"Rossi, Sam",person,N,0.00
+BSC101054,1 Station Drive,Mount Ivory,2889,Residential,267000,"Andersson, David",person,N,0.00
+BSC101055,86 Federation Road,Barunga,2887,Business,1878000,"Nguyen, Margaret",person,N,579.70
+BSC101056,451 Federation Street,Ardenvale,2891,Residential,266000,"Rossi, Sophie",person,N,0.00
+BSC101057,434 Forest Road,Wattle Flat,2890,Residential,664000,"Kowalski, Ruby",person,N,2088.72
+BSC101058,161 Kurrajong Street,Cobbers Creek,2892,Mixed,788000,"Nguyen, Margaret",person,N,0.00
+BSC101059,121 River Lane,Cobbers Creek,2892,Residential,264000,"Singh, Margaret",person,N,0.00
+BSC101060,265 Market Place,Kellerton,2888,Residential,767000,"Haddad, Tom",person,N,3482.89
+BSC101061,292 Mill Avenue,Wattle Flat,2890,Business,2364000,"Romano, Tom",person,N,4106.58
+BSC101062,176 Kurrajong Place,Ardenvale,2891,Residential,278000,"Singh, Fatima",person,N,0.00
+BSC101063,376 Banksia Lane,Cobbers Creek,2892,Mining,4671000,Papadopoulos Rural Pty Ltd,organisation,N,0.00
+BSC101064,264 Hill Road,Kellerton,2888,Residential,605000,"Brown, Hemi",person,N,250.61
+BSC101065,399 Church Drive,Barunga,2887,Farmland,947000,"Rossi, Wei",person,N,0.00
+BSC101066,320 Federation Street,Barunga,2887,Residential,594000,"Singh, David",person,N,4425.39
+BSC101067,408 Federation Lane,Mount Ivory,2889,Residential,305000,"Fletcher, Sophie",person,N,1498.12
+BSC101068,74 Federation Drive,Mount Ivory,2889,Business,1572000,"Nguyen, Ruby",person,N,495.66
+BSC101069,128 Federation Lane,Wattle Flat,2890,Farmland,2858000,"Kelly, Chloe",person,N,1216.03
+BSC101070,456 Station Place,Wattle Flat,2890,Residential,462000,"Okafor, Chloe",person,Y,0.00
+BSC101071,364 Banksia Road,Barunga,2887,Farmland,2859000,Singh Rural Pty Ltd,organisation,N,0.00
+BSC101072,255 Park Avenue,Wattle Flat,2890,Business,1079000,Zhang Holdings,organisation,N,4028.79
+BSC101073,38 Kurrajong Road,Kellerton,2888,Residential,509000,"Kelly, Hemi",person,N,0.00
+BSC101074,266 Banksia Road,Mount Ivory,2889,Residential,860000,"Yilmaz, Margaret",person,N,0.00
+BSC101075,23 Forest Lane,Ardenvale,2891,Residential,318000,"Kowalski, Sam",person,N,0.00
+BSC101076,136 Banksia Lane,Barunga,2887,Farmland,650000,Andersson Enterprises,organisation,N,2756.60
+BSC101077,52 Church Road,Wattle Flat,2890,Residential,906000,"Yilmaz, Sophie",person,Y,0.00
+BSC101078,239 Hill Place,Ardenvale,2891,Residential,821000,"Patel, Sophie",person,N,0.00
+BSC101079,119 Kurrajong Avenue,Kellerton,2888,Residential,592000,"Fletcher, Priya",person,N,0.00
+BSC101080,20 Hill Avenue,Cobbers Creek,2892,Farmland,1719000,Kelly Rural Pty Ltd,organisation,N,2098.91
+BSC101081,204 Banksia Road,Cobbers Creek,2892,Residential,480000,"Zhang, Ruby",person,Y,0.00
+BSC101082,282 River Lane,Mount Ivory,2889,Farmland,2772000,Kelly Property Group,organisation,N,0.00
+BSC101083,155 Station Road,Mount Ivory,2889,Business,967000,Andersson Pastoral Co,organisation,N,0.00
+BSC101084,322 Hill Road,Kellerton,2888,Mining,2627000,"Yilmaz, Priya",person,N,4825.94
+BSC101085,259 Hill Place,Ardenvale,2891,Residential,475000,"Rossi, Fatima",person,N,0.00
+BSC101086,53 Station Place,Kellerton,2888,Residential,430000,"Kowalski, Hemi",person,N,0.00
+BSC101087,480 Kurrajong Lane,Kellerton,2888,Mixed,595000,"Brown, Tom",person,N,0.00
+BSC101088,171 Hill Street,Cobbers Creek,2892,Residential,420000,"Andersson, Hemi",person,N,0.00
+BSC101089,309 Hill Lane,Ardenvale,2891,Farmland,2543000,"Andersson, Sophie",person,N,0.00
+BSC101090,345 Bridge Road,Wattle Flat,2890,Business,454000,"Patel, Fatima",person,N,1665.61
+BSC101091,295 River Drive,Kellerton,2888,Farmland,466000,"Brown, David",person,N,0.00
+BSC101092,140 Kurrajong Lane,Mount Ivory,2889,Residential,444000,"Yilmaz, Sophie",person,N,0.00
+BSC101093,305 Park Avenue,Kellerton,2888,Residential,816000,"Papadopoulos, Tom",person,N,0.00
+BSC101094,6 Kurrajong Street,Mount Ivory,2889,Business,1187000,"Okafor, James",person,N,0.00
+BSC101095,164 Market Street,Kellerton,2888,Business,1672000,Romano Enterprises,organisation,N,0.00
+BSC101096,313 River Drive,Wattle Flat,2890,Residential,908000,"Kowalski, Fatima",person,Y,4277.17
+BSC101097,453 Federation Street,Cobbers Creek,2892,Residential,948000,"Yilmaz, David",person,N,3815.92
+BSC101098,480 Federation Place,Mount Ivory,2889,Residential,454000,"Zhang, Priya",person,N,4307.15
+BSC101099,469 Market Road,Mount Ivory,2889,Business,668000,"Kelly, Sam",person,N,0.00
+BSC101100,90 Hill Avenue,Mount Ivory,2889,Business,1285000,Zhang Enterprises,organisation,N,0.00
+BSC101101,30 Church Road,Kellerton,2888,Farmland,2275000,Haddad Enterprises,organisation,N,0.00
+BSC101102,185 Park Drive,Wattle Flat,2890,Farmland,2922000,Papadopoulos Investments,organisation,N,3073.33
+BSC101103,299 Hill Road,Barunga,2887,Farmland,2105000,Kelly Enterprises,organisation,N,0.00
+BSC101104,367 Mill Place,Wattle Flat,2890,Residential,872000,"Andersson, David",person,N,0.00
+BSC101105,174 Bridge Road,Cobbers Creek,2892,Residential,265000,"Patel, Priya",person,N,2034.39
+BSC101106,168 Federation Avenue,Barunga,2887,Farmland,799000,"Patel, Margaret",person,N,2553.69
+BSC101107,462 Church Avenue,Ardenvale,2891,Residential,407000,"Patel, Sophie",person,Y,1837.63
+BSC101108,450 Station Avenue,Wattle Flat,2890,Business,1863000,"Nguyen, Margaret",person,N,0.00
+BSC101109,347 Hill Drive,Ardenvale,2891,Farmland,1342000,Kelly Investments,organisation,N,0.00
+BSC101110,42 Church Street,Cobbers Creek,2892,Business,1599000,"Patel, James",person,N,0.00
+BSC101111,249 Federation Avenue,Ardenvale,2891,Residential,823000,"Singh, James",person,N,0.00
+BSC101112,70 Federation Avenue,Cobbers Creek,2892,Farmland,1861000,"Andersson, Liam",person,N,0.00
+BSC101113,253 Market Street,Kellerton,2888,Residential,311000,"Okafor, Margaret",person,N,0.00
+BSC101114,368 Forest Drive,Kellerton,2888,Residential,446000,"Okafor, Chloe",person,Y,0.00
+BSC101115,55 Hill Place,Ardenvale,2891,Residential,694000,"Zhang, Wei",person,N,0.00
+BSC101116,196 Bridge Lane,Cobbers Creek,2892,Business,820000,Singh Nominees,organisation,N,0.00
+BSC101117,309 Kurrajong Lane,Ardenvale,2891,Business,1813000,"Andersson, Margaret",person,N,1183.09
+BSC101118,222 Mill Place,Ardenvale,2891,Residential,329000,"Rossi, Grace",person,N,0.00
+BSC101119,1 Federation Drive,Mount Ivory,2889,Residential,799000,"Haddad, Grace",person,N,3164.23
+BSC101120,384 Bridge Street,Wattle Flat,2890,Residential,237000,"Okafor, Sophie",person,N,0.00
+BSC101121,253 Mill Drive,Mount Ivory,2889,Residential,261000,"Kelly, Sophie",person,N,0.00
+BSC101122,438 Bridge Street,Cobbers Creek,2892,Residential,358000,"Andersson, Sam",person,N,0.00
+BSC101123,299 Bridge Avenue,Cobbers Creek,2892,Residential,899000,"Okafor, Chloe",person,N,0.00
+BSC101124,83 River Avenue,Barunga,2887,Business,1467000,Yilmaz Holdings,organisation,N,0.00
+BSC101125,80 Bridge Lane,Cobbers Creek,2892,Business,1097000,Fletcher Pastoral Co,organisation,N,0.00
+BSC101126,58 Mill Lane,Barunga,2887,Farmland,3131000,"Zhang, Hemi",person,N,0.00
+BSC101127,151 Federation Place,Wattle Flat,2890,Residential,216000,"Patel, Liam",person,N,1216.24
+BSC101128,113 Market Drive,Barunga,2887,Farmland,952000,Nguyen Rural Pty Ltd,organisation,N,0.00
+BSC101129,382 Church Place,Mount Ivory,2889,Farmland,2807000,"Yilmaz, Sam",person,N,0.00
+BSC101130,159 Bridge Road,Kellerton,2888,Residential,239000,"Kowalski, Fatima",person,N,0.00
+BSC101131,199 Hill Lane,Mount Ivory,2889,Mixed,531000,Patel Rural Pty Ltd,organisation,N,3182.73
+BSC101132,328 Kurrajong Drive,Barunga,2887,Residential,332000,"Okafor, Liam",person,Y,0.00
+BSC101133,133 Bridge Drive,Barunga,2887,Mixed,524000,Singh Rural Pty Ltd,organisation,N,0.00
+BSC101134,366 Mill Drive,Mount Ivory,2889,Residential,265000,"Okafor, James",person,N,3893.98
+BSC101135,284 Banksia Road,Barunga,2887,Farmland,1901000,"Haddad, Priya",person,N,886.08
+BSC101136,93 Station Drive,Mount Ivory,2889,Business,278000,"Brown, Wei",person,N,0.00
+BSC101137,416 Mill Avenue,Mount Ivory,2889,Residential,655000,"Nguyen, Chloe",person,N,0.00
+BSC101138,112 Hill Road,Ardenvale,2891,Business,1082000,"Kelly, Priya",person,N,4866.08
+BSC101139,109 Hill Drive,Kellerton,2888,Residential,743000,"Kelly, Liam",person,Y,3528.47
+BSC101140,327 Hill Road,Ardenvale,2891,Business,1462000,Patel Rural Pty Ltd,organisation,N,1983.68
+BSC101141,106 Station Road,Ardenvale,2891,Farmland,2846000,"Romano, Ruby",person,N,0.00
+BSC101142,334 Banksia Place,Cobbers Creek,2892,Residential,186000,"Romano, Aroha",person,N,0.00
+BSC101143,103 River Road,Ardenvale,2891,Farmland,2143000,"Romano, Chloe",person,N,3741.71
+BSC101144,285 Market Lane,Kellerton,2888,Residential,779000,"Andersson, Tom",person,N,0.00
+BSC101145,461 Forest Drive,Barunga,2887,Residential,281000,"Fletcher, Sam",person,N,0.00
+BSC101146,328 Bridge Lane,Ardenvale,2891,Residential,784000,"Yilmaz, Priya",person,N,4756.61
+BSC101147,161 Mill Street,Cobbers Creek,2892,Residential,921000,"Okafor, Hemi",person,N,3658.84
+BSC101148,296 Kurrajong Avenue,Kellerton,2888,Residential,945000,"Romano, David",person,N,225.79
+BSC101149,133 Hill Drive,Kellerton,2888,Residential,353000,"Zhang, Priya",person,Y,0.00
+BSC101150,302 Hill Lane,Ardenvale,2891,Residential,878000,"Papadopoulos, Fatima",person,N,2958.10
+BSC101151,412 Market Avenue,Kellerton,2888,Residential,285000,"Romano, Sophie",person,N,0.00
+BSC101152,333 Kurrajong Road,Wattle Flat,2890,Residential,316000,"Romano, Ruby",person,N,0.00
+BSC101153,157 Hill Road,Cobbers Creek,2892,Residential,240000,"Patel, Margaret",person,N,0.00
+BSC101154,76 Banksia Road,Cobbers Creek,2892,Residential,553000,"Brown, Priya",person,N,3246.63
+BSC101155,385 Mill Lane,Ardenvale,2891,Residential,948000,"Rossi, Sam",person,N,0.00
+BSC101156,465 Federation Place,Ardenvale,2891,Residential,624000,"Kowalski, David",person,N,0.00
+BSC101157,441 Federation Drive,Ardenvale,2891,Residential,778000,"Romano, Sam",person,N,0.00
+BSC101158,15 Bridge Lane,Barunga,2887,Business,384000,"Rossi, Chloe",person,N,0.00
+BSC101159,68 Park Lane,Kellerton,2888,Residential,202000,"Romano, Sophie",person,N,4143.99
+BSC101160,259 Station Road,Mount Ivory,2889,Business,830000,"Kowalski, Sam",person,N,0.00
+BSC101161,60 Hill Place,Ardenvale,2891,Residential,837000,"Rossi, Tom",person,N,2784.98
+BSC101162,82 Forest Lane,Cobbers Creek,2892,Business,798000,"Patel, Ruby",person,N,0.00
+BSC101163,108 Banksia Avenue,Barunga,2887,Residential,916000,"Patel, Margaret",person,Y,0.00
+BSC101164,231 Kurrajong Street,Wattle Flat,2890,Residential,866000,"Nguyen, Sam",person,N,0.00
+BSC101165,306 River Place,Barunga,2887,Residential,505000,"Singh, Aroha",person,N,0.00
+BSC101166,469 Hill Place,Cobbers Creek,2892,Residential,395000,"Nguyen, Ruby",person,N,2905.43
+BSC101167,4 Federation Place,Wattle Flat,2890,Residential,868000,"Yilmaz, David",person,N,0.00
+BSC101168,140 Bridge Avenue,Kellerton,2888,Residential,664000,"Okafor, Aroha",person,N,3286.41
+BSC101169,173 Banksia Lane,Ardenvale,2891,Residential,738000,"Kelly, Fatima",person,N,3791.64
+BSC101170,443 Church Avenue,Cobbers Creek,2892,Business,2391000,Patel Investments,organisation,N,0.00
+BSC101171,406 Banksia Avenue,Mount Ivory,2889,Residential,749000,"Papadopoulos, Hemi",person,Y,0.00
+BSC101172,104 Forest Place,Cobbers Creek,2892,Residential,747000,"Romano, Aroha",person,N,0.00
+BSC101173,121 Bridge Road,Barunga,2887,Farmland,1624000,Papadopoulos Nominees,organisation,N,2737.89
+BSC101174,111 Bridge Avenue,Wattle Flat,2890,Residential,411000,"Fletcher, Sophie",person,Y,0.00
+BSC101175,337 Church Street,Wattle Flat,2890,Residential,255000,"Fletcher, Wei",person,Y,3542.05
+BSC101176,233 Station Avenue,Ardenvale,2891,Farmland,646000,Andersson Holdings,organisation,N,0.00
+BSC101177,364 Station Lane,Wattle Flat,2890,Residential,361000,"Brown, Aroha",person,N,0.00
+BSC101178,427 Market Road,Wattle Flat,2890,Farmland,1065000,Kelly Rural Pty Ltd,organisation,N,1732.34
+BSC101179,90 Kurrajong Road,Kellerton,2888,Residential,397000,"Yilmaz, David",person,N,942.86
+BSC101180,400 Hill Drive,Wattle Flat,2890,Residential,319000,"Okafor, Sam",person,N,0.00
+BSC101181,149 Station Avenue,Barunga,2887,Residential,342000,"Brown, James",person,N,0.00
+BSC101182,344 Market Drive,Mount Ivory,2889,Farmland,3027000,"Yilmaz, Aroha",person,N,1195.54
+BSC101183,256 Mill Road,Ardenvale,2891,Farmland,1115000,Kowalski Holdings,organisation,N,0.00
+BSC101184,96 Federation Road,Wattle Flat,2890,Business,756000,"Singh, Hemi",person,N,0.00
+BSC101185,70 Market Avenue,Mount Ivory,2889,Residential,884000,"Papadopoulos, Wei",person,N,0.00
+BSC101186,439 Park Street,Mount Ivory,2889,Farmland,1755000,Romano Holdings,organisation,N,0.00
+BSC101187,64 Kurrajong Avenue,Kellerton,2888,Farmland,911000,Yilmaz Enterprises,organisation,N,0.00
+BSC101188,310 Banksia Street,Barunga,2887,Mining,3124000,Yilmaz Enterprises,organisation,N,2514.86
+BSC101189,353 Market Drive,Ardenvale,2891,Residential,756000,"Kelly, Tom",person,N,0.00
+BSC101190,274 Station Drive,Kellerton,2888,Residential,485000,"Haddad, Fatima",person,N,0.00
+BSC101191,31 Hill Lane,Kellerton,2888,Business,2071000,Zhang Investments,organisation,N,0.00
+BSC101192,84 Mill Lane,Cobbers Creek,2892,Residential,678000,"Okafor, Ruby",person,N,0.00
+BSC101193,231 River Avenue,Mount Ivory,2889,Business,1684000,"Kowalski, Margaret",person,N,0.00
+BSC101194,307 Church Avenue,Ardenvale,2891,Mixed,1185000,"Zhang, Tom",person,N,2247.65
+BSC101195,344 Station Street,Cobbers Creek,2892,Residential,950000,"Kowalski, Aroha",person,N,0.00
+BSC101196,176 Federation Street,Barunga,2887,Residential,713000,"Kelly, James",person,N,0.00
+BSC101197,360 Hill Place,Mount Ivory,2889,Farmland,2754000,Kowalski Pastoral Co,organisation,N,0.00
+BSC101198,285 Banksia Drive,Kellerton,2888,Business,2306000,"Kelly, Liam",person,N,4057.09
+BSC101199,11 Park Avenue,Wattle Flat,2890,Residential,325000,"Kowalski, Sophie",person,N,0.00
+BSC101200,351 Station Street,Kellerton,2888,Business,1644000,Yilmaz Enterprises,organisation,N,288.34
+BSC101201,313 Station Avenue,Wattle Flat,2890,Residential,625000,"Brown, Wei",person,N,0.00
+BSC101202,96 Market Drive,Barunga,2887,Residential,670000,"Papadopoulos, David",person,N,0.00
+BSC101203,342 Hill Drive,Kellerton,2888,Residential,396000,"Haddad, Sam",person,N,2147.94
+BSC101204,229 Mill Lane,Cobbers Creek,2892,Residential,184000,"Zhang, Tom",person,N,0.00
+BSC101205,216 Park Place,Ardenvale,2891,Residential,869000,"Singh, Tom",person,N,500.72
+BSC101206,105 Kurrajong Street,Ardenvale,2891,Residential,479000,"Yilmaz, Tom",person,N,0.00
+BSC101207,437 Mill Street,Ardenvale,2891,Residential,462000,"Romano, James",person,N,0.00
+BSC101208,92 Market Place,Cobbers Creek,2892,Residential,237000,"Yilmaz, Ruby",person,N,0.00
+BSC101209,231 Church Street,Kellerton,2888,Mining,3380000,"Singh, Priya",person,N,0.00
+BSC101210,262 Forest Lane,Barunga,2887,Farmland,2288000,"Haddad, Wei",person,N,0.00
+BSC101211,79 Kurrajong Road,Mount Ivory,2889,Farmland,1686000,"Papadopoulos, Hemi",person,N,0.00
+BSC101212,375 Market Avenue,Barunga,2887,Residential,586000,"Brown, Margaret",person,N,0.00
+BSC101213,44 Kurrajong Place,Ardenvale,2891,Residential,836000,"Papadopoulos, Priya",person,Y,2666.23
+BSC101214,111 Forest Drive,Kellerton,2888,Business,1802000,"Singh, Chloe",person,N,0.00
+BSC101215,181 Market Place,Wattle Flat,2890,Farmland,3134000,"Andersson, Hemi",person,N,412.43
+BSC101216,222 Park Place,Kellerton,2888,Residential,660000,"Okafor, Tom",person,N,0.00
+BSC101217,108 Bridge Place,Wattle Flat,2890,Residential,504000,"Patel, Grace",person,N,0.00
+BSC101218,201 Market Street,Wattle Flat,2890,Residential,489000,"Nguyen, Liam",person,N,588.18
+BSC101219,199 Banksia Avenue,Barunga,2887,Farmland,2177000,Kelly Nominees,organisation,N,0.00
+BSC101220,235 Forest Avenue,Kellerton,2888,Residential,485000,"Kelly, Tom",person,N,0.00
+BSC101221,247 Bridge Road,Mount Ivory,2889,Residential,358000,"Nguyen, Liam",person,N,0.00
+BSC101222,24 Banksia Place,Cobbers Creek,2892,Residential,710000,"Papadopoulos, Ruby",person,N,3082.36
+BSC101223,76 Federation Road,Mount Ivory,2889,Residential,203000,"Okafor, Grace",person,N,4131.90
+BSC101224,1 Forest Street,Cobbers Creek,2892,Residential,542000,"Nguyen, Sophie",person,N,0.00
+BSC101225,180 Bridge Drive,Kellerton,2888,Residential,267000,"Okafor, James",person,N,0.00
+BSC101226,323 Church Street,Ardenvale,2891,Farmland,2368000,"Brown, Hemi",person,N,0.00
+BSC101227,198 Hill Lane,Wattle Flat,2890,Business,1523000,"Haddad, Chloe",person,N,0.00
+BSC101228,112 Mill Street,Kellerton,2888,Residential,218000,"Papadopoulos, Sam",person,N,2408.00
+BSC101229,225 Kurrajong Road,Barunga,2887,Residential,604000,"Papadopoulos, Ruby",person,N,0.00
+BSC101230,339 Forest Avenue,Mount Ivory,2889,Residential,309000,"Zhang, Sam",person,N,0.00
+BSC101231,249 Hill Drive,Cobbers Creek,2892,Residential,912000,"Nguyen, Grace",person,N,0.00
+BSC101232,338 Park Place,Ardenvale,2891,Residential,744000,"Okafor, Grace",person,Y,167.11
+BSC101233,65 Banksia Avenue,Barunga,2887,Residential,610000,"Zhang, Fatima",person,N,0.00
+BSC101234,386 Kurrajong Road,Barunga,2887,Residential,682000,"Yilmaz, Hemi",person,N,0.00
+BSC101235,312 Mill Drive,Wattle Flat,2890,Mixed,1031000,Fletcher Rural Pty Ltd,organisation,N,0.00
+BSC101236,54 Kurrajong Place,Ardenvale,2891,Residential,481000,"Brown, Ruby",person,Y,0.00
+BSC101237,267 Kurrajong Drive,Barunga,2887,Business,2212000,"Kowalski, Aroha",person,N,0.00
+BSC101238,368 Church Place,Cobbers Creek,2892,Residential,701000,"Yilmaz, Tom",person,N,0.00
+BSC101239,312 Mill Avenue,Mount Ivory,2889,Residential,219000,"Zhang, Priya",person,N,0.00
+BSC101240,388 Mill Drive,Mount Ivory,2889,Residential,340000,"Romano, Margaret",person,N,0.00
+BSC101241,463 Market Street,Mount Ivory,2889,Residential,550000,"Zhang, Wei",person,N,0.00
+BSC101242,358 Station Street,Ardenvale,2891,Residential,772000,"Zhang, James",person,N,4464.80
+BSC101243,325 Park Place,Kellerton,2888,Farmland,1595000,Kelly Holdings,organisation,N,4402.59
+BSC101244,289 Forest Street,Wattle Flat,2890,Residential,540000,"Zhang, Hemi",person,N,963.60
+BSC101245,411 Federation Place,Wattle Flat,2890,Residential,575000,"Patel, Sam",person,N,0.00
+BSC101246,132 Hill Street,Kellerton,2888,Residential,782000,"Patel, Grace",person,N,0.00
+BSC101247,92 River Lane,Mount Ivory,2889,Residential,645000,"Rossi, Priya",person,N,0.00
+BSC101248,116 Bridge Place,Wattle Flat,2890,Farmland,1633000,"Kelly, David",person,N,1131.70
+BSC101249,307 Kurrajong Road,Mount Ivory,2889,Residential,300000,"Zhang, Fatima",person,N,0.00
+BSC101250,451 Banksia Avenue,Kellerton,2888,Residential,246000,"Andersson, Margaret",person,N,2019.26
+BSC101251,312 River Drive,Ardenvale,2891,Residential,912000,"Kowalski, Hemi",person,N,0.00
+BSC101252,197 Church Road,Barunga,2887,Residential,753000,"Zhang, Fatima",person,N,0.00
+BSC101253,302 Forest Avenue,Mount Ivory,2889,Residential,215000,"Papadopoulos, Sam",person,N,0.00
+BSC101254,406 Mill Place,Cobbers Creek,2892,Residential,467000,"Rossi, Wei",person,N,794.48
+BSC101255,459 River Avenue,Kellerton,2888,Residential,807000,"Haddad, Fatima",person,N,0.00
+BSC101256,419 Park Avenue,Cobbers Creek,2892,Business,1931000,"Andersson, Liam",person,N,0.00
+BSC101257,428 Mill Road,Barunga,2887,Farmland,631000,"Nguyen, Tom",person,N,0.00
+BSC101258,61 Federation Road,Wattle Flat,2890,Mixed,616000,Singh Rural Pty Ltd,organisation,N,3213.19
+BSC101259,434 Market Place,Cobbers Creek,2892,Residential,283000,"Okafor, Ruby",person,N,0.00
+BSC101260,211 Kurrajong Road,Cobbers Creek,2892,Residential,779000,"Rossi, Priya",person,N,0.00
+BSC101261,230 Kurrajong Avenue,Mount Ivory,2889,Business,2033000,"Yilmaz, Margaret",person,N,0.00
+BSC101262,287 Church Street,Ardenvale,2891,Farmland,401000,"Kowalski, Wei",person,N,0.00
+BSC101263,76 Forest Drive,Barunga,2887,Residential,314000,"Nguyen, Wei",person,N,0.00
+BSC101264,405 River Drive,Barunga,2887,Residential,737000,"Haddad, Hemi",person,N,0.00
+BSC101265,351 Mill Avenue,Kellerton,2888,Residential,382000,"Singh, Margaret",person,N,0.00
+BSC101266,324 Kurrajong Place,Cobbers Creek,2892,Residential,770000,"Rossi, Wei",person,N,0.00
+BSC101267,181 Station Road,Ardenvale,2891,Business,2140000,"Kowalski, Grace",person,N,2642.75
+BSC101268,465 Station Avenue,Barunga,2887,Farmland,2786000,Okafor Rural Pty Ltd,organisation,N,0.00
+BSC101269,264 Church Street,Barunga,2887,Farmland,1372000,"Fletcher, Hemi",person,N,0.00
+BSC101270,453 Bridge Lane,Cobbers Creek,2892,Residential,238000,"Fletcher, Ruby",person,Y,0.00
+BSC101271,436 Bridge Avenue,Barunga,2887,Residential,288000,"Kowalski, Ruby",person,Y,829.32
+BSC101272,99 Federation Place,Wattle Flat,2890,Farmland,3197000,Yilmaz Pastoral Co,organisation,N,0.00
+BSC101273,139 Banksia Avenue,Cobbers Creek,2892,Farmland,2954000,Fletcher Property Group,organisation,N,552.13
+BSC101274,283 Church Road,Barunga,2887,Mixed,1312000,Zhang Rural Pty Ltd,organisation,N,0.00
+BSC101275,278 Station Place,Wattle Flat,2890,Residential,760000,"Kelly, Sam",person,N,3377.08
+BSC101276,352 Church Place,Cobbers Creek,2892,Residential,732000,"Andersson, Fatima",person,N,3477.54
+BSC101277,383 Kurrajong Drive,Ardenvale,2891,Residential,735000,"Fletcher, Wei",person,N,0.00
+BSC101278,453 Mill Avenue,Kellerton,2888,Residential,937000,"Okafor, Grace",person,N,0.00
+BSC101279,359 Market Lane,Wattle Flat,2890,Business,1347000,"Rossi, Tom",person,N,1459.64
+BSC101280,127 Forest Avenue,Cobbers Creek,2892,Residential,455000,"Brown, Liam",person,N,0.00
+BSC101281,27 Bridge Lane,Wattle Flat,2890,Residential,245000,"Haddad, Sam",person,Y,0.00
+BSC101282,417 Church Lane,Ardenvale,2891,Mixed,419000,Okafor Enterprises,organisation,N,0.00
+BSC101283,11 Church Avenue,Mount Ivory,2889,Residential,514000,"Brown, James",person,N,3739.62
+BSC101284,423 Forest Drive,Barunga,2887,Residential,921000,"Yilmaz, Grace",person,N,0.00
+BSC101285,243 Station Place,Kellerton,2888,Residential,934000,"Rossi, David",person,N,0.00
+BSC101286,389 Mill Avenue,Barunga,2887,Mixed,1494000,Okafor Property Group,organisation,N,0.00
+BSC101287,288 Mill Street,Wattle Flat,2890,Business,950000,Andersson Holdings,organisation,N,0.00
+BSC101288,206 River Lane,Ardenvale,2891,Residential,914000,"Andersson, Wei",person,N,1754.65
+BSC101289,134 Market Drive,Kellerton,2888,Residential,776000,"Kelly, Sam",person,N,0.00
+BSC101290,306 Banksia Place,Cobbers Creek,2892,Residential,737000,"Zhang, Wei",person,N,0.00
+BSC101291,165 Park Street,Barunga,2887,Residential,550000,"Patel, Grace",person,N,0.00
+BSC101292,265 Kurrajong Drive,Cobbers Creek,2892,Residential,708000,"Okafor, Priya",person,Y,0.00
+BSC101293,243 River Drive,Cobbers Creek,2892,Residential,518000,"Kowalski, Margaret",person,Y,0.00
+BSC101294,62 Church Road,Wattle Flat,2890,Residential,885000,"Rossi, Liam",person,N,1886.36
+BSC101295,202 Park Avenue,Mount Ivory,2889,Business,1687000,"Zhang, Ruby",person,N,0.00
+BSC101296,105 Church Place,Ardenvale,2891,Residential,395000,"Fletcher, Tom",person,Y,797.97
+BSC101297,83 River Street,Mount Ivory,2889,Farmland,1693000,"Yilmaz, David",person,N,0.00
+BSC101298,377 River Avenue,Kellerton,2888,Residential,299000,"Fletcher, Margaret",person,N,3409.18
+BSC101299,119 Church Lane,Cobbers Creek,2892,Residential,321000,"Papadopoulos, Fatima",person,Y,0.00
+BSC101300,375 Church Street,Ardenvale,2891,Mixed,1185000,"Yilmaz, Ruby",person,N,0.00
+BSC101301,55 Market Road,Barunga,2887,Residential,830000,"Kowalski, Tom",person,Y,0.00
+BSC101302,132 Market Road,Mount Ivory,2889,Residential,730000,"Yilmaz, James",person,N,451.89
+BSC101303,14 Church Drive,Ardenvale,2891,Residential,659000,"Kowalski, Sophie",person,N,0.00
+BSC101304,446 Hill Place,Mount Ivory,2889,Residential,813000,"Okafor, Margaret",person,N,0.00
+BSC101305,50 Market Avenue,Cobbers Creek,2892,Residential,563000,"Fletcher, Priya",person,N,0.00
+BSC101306,273 Market Drive,Cobbers Creek,2892,Residential,727000,"Romano, Grace",person,N,1119.59
+BSC101307,459 Hill Lane,Mount Ivory,2889,Residential,568000,"Andersson, Tom",person,N,2826.55
+BSC101308,458 Park Drive,Wattle Flat,2890,Residential,212000,"Nguyen, Tom",person,N,0.00
+BSC101309,302 River Street,Mount Ivory,2889,Residential,297000,"Okafor, Margaret",person,Y,1992.39
+BSC101310,409 Bridge Place,Cobbers Creek,2892,Residential,353000,"Singh, Aroha",person,N,0.00
+BSC101311,306 Banksia Place,Barunga,2887,Mining,2448000,Brown Pastoral Co,organisation,N,0.00
+BSC101312,109 Church Road,Kellerton,2888,Residential,770000,"Fletcher, Ruby",person,N,0.00
+BSC101313,174 Banksia Drive,Ardenvale,2891,Residential,468000,"Papadopoulos, Margaret",person,N,0.00
+BSC101314,17 River Lane,Ardenvale,2891,Residential,197000,"Romano, Grace",person,N,970.37
+BSC101315,80 Federation Avenue,Ardenvale,2891,Residential,908000,"Andersson, Tom",person,Y,0.00
+BSC101316,479 Forest Drive,Ardenvale,2891,Residential,420000,"Patel, Grace",person,Y,0.00
+BSC101317,161 Federation Road,Kellerton,2888,Residential,404000,"Haddad, Aroha",person,N,0.00
+BSC101318,64 Market Place,Ardenvale,2891,Mixed,378000,Brown Property Group,organisation,N,0.00
+BSC101319,406 Market Place,Barunga,2887,Mixed,1295000,"Okafor, James",person,N,0.00
+BSC101320,2 Mill Street,Kellerton,2888,Farmland,852000,Brown Investments,organisation,N,0.00
+BSC101321,178 Station Lane,Kellerton,2888,Farmland,1777000,Rossi Pastoral Co,organisation,N,0.00
+BSC101322,236 River Drive,Wattle Flat,2890,Business,786000,"Fletcher, Tom",person,N,1046.74
+BSC101323,380 Park Lane,Cobbers Creek,2892,Business,1840000,Andersson Property Group,organisation,N,0.00
+BSC101324,5 Church Place,Kellerton,2888,Residential,517000,"Fletcher, Margaret",person,Y,2300.74
+BSC101325,54 Hill Place,Mount Ivory,2889,Business,1247000,"Papadopoulos, Sam",person,N,0.00
+BSC101326,182 River Lane,Kellerton,2888,Residential,356000,"Andersson, Hemi",person,N,0.00
+BSC101327,70 Park Street,Cobbers Creek,2892,Residential,588000,"Haddad, Wei",person,N,0.00
+BSC101328,446 Mill Road,Cobbers Creek,2892,Residential,184000,"Okafor, David",person,N,0.00
+BSC101329,242 Mill Avenue,Ardenvale,2891,Residential,864000,"Singh, Sam",person,N,1607.98
+BSC101330,70 Bridge Place,Cobbers Creek,2892,Residential,694000,"Kelly, Aroha",person,N,0.00
+BSC101331,451 Kurrajong Drive,Mount Ivory,2889,Mining,2362000,"Fletcher, Hemi",person,N,0.00
+BSC101332,199 Station Lane,Barunga,2887,Residential,860000,"Romano, James",person,N,0.00
+BSC101333,296 Station Lane,Mount Ivory,2889,Residential,241000,"Haddad, Grace",person,Y,3096.42
+BSC101334,39 Kurrajong Place,Kellerton,2888,Mixed,1245000,"Papadopoulos, Liam",person,N,0.00
+BSC101335,49 Mill Drive,Barunga,2887,Residential,789000,"Patel, Aroha",person,Y,0.00
+BSC101336,296 Park Avenue,Cobbers Creek,2892,Residential,581000,"Okafor, Tom",person,N,662.65
+BSC101337,215 Station Place,Kellerton,2888,Mining,1470000,"Kowalski, Liam",person,N,555.30
+BSC101338,278 Forest Avenue,Wattle Flat,2890,Residential,216000,"Yilmaz, Fatima",person,N,0.00
+BSC101339,437 Hill Avenue,Kellerton,2888,Residential,473000,"Okafor, Margaret",person,N,0.00
+BSC101340,152 Federation Avenue,Barunga,2887,Residential,278000,"Romano, Ruby",person,N,0.00
+BSC101341,182 Kurrajong Road,Ardenvale,2891,Residential,709000,"Yilmaz, James",person,N,0.00
+BSC101342,73 Forest Street,Barunga,2887,Residential,361000,"Brown, Ruby",person,N,0.00
+BSC101343,59 Forest Street,Kellerton,2888,Residential,384000,"Nguyen, Grace",person,N,0.00
+BSC101344,64 Forest Drive,Ardenvale,2891,Residential,608000,"Singh, Margaret",person,Y,0.00
+BSC101345,377 Church Road,Cobbers Creek,2892,Residential,588000,"Kowalski, James",person,N,0.00
+BSC101346,389 Station Lane,Kellerton,2888,Business,1630000,"Patel, Chloe",person,N,0.00
+BSC101347,160 Hill Street,Mount Ivory,2889,Residential,373000,"Rossi, Ruby",person,N,0.00
+BSC101348,276 River Lane,Wattle Flat,2890,Business,1986000,"Patel, Aroha",person,N,1849.98
+BSC101349,156 River Street,Wattle Flat,2890,Residential,474000,"Zhang, Sam",person,N,0.00
+BSC101350,51 Kurrajong Place,Barunga,2887,Business,1626000,"Fletcher, Tom",person,N,1623.36
+BSC101351,338 Mill Street,Ardenvale,2891,Residential,184000,"Rossi, Sam",person,N,1936.18
+BSC101352,105 Federation Street,Cobbers Creek,2892,Residential,331000,"Patel, Sophie",person,N,0.00
+BSC101353,219 Market Drive,Cobbers Creek,2892,Residential,670000,"Haddad, Fatima",person,Y,1830.84
+BSC101354,255 Forest Place,Cobbers Creek,2892,Residential,557000,"Andersson, Ruby",person,N,0.00
+BSC101355,479 Banksia Road,Mount Ivory,2889,Residential,505000,"Papadopoulos, Grace",person,N,4021.58
+BSC101356,407 Hill Place,Mount Ivory,2889,Residential,293000,"Romano, Liam",person,N,0.00
+BSC101357,123 Forest Road,Wattle Flat,2890,Residential,589000,"Fletcher, Tom",person,Y,0.00
+BSC101358,474 Hill Avenue,Kellerton,2888,Residential,750000,"Rossi, David",person,N,2919.66
+BSC101359,125 Park Road,Mount Ivory,2889,Farmland,2339000,Romano Property Group,organisation,N,0.00
+BSC101360,310 Station Lane,Cobbers Creek,2892,Business,1636000,Andersson Nominees,organisation,N,0.00
+BSC101361,234 Kurrajong Lane,Wattle Flat,2890,Residential,945000,"Okafor, Tom",person,N,0.00
+BSC101362,348 Kurrajong Place,Barunga,2887,Residential,764000,"Kowalski, Priya",person,N,0.00
+BSC101363,76 Banksia Avenue,Barunga,2887,Residential,799000,"Zhang, Chloe",person,N,0.00
+BSC101364,74 Banksia Lane,Cobbers Creek,2892,Business,1099000,"Fletcher, Liam",person,N,0.00
+BSC101365,26 Federation Drive,Cobbers Creek,2892,Residential,365000,"Kelly, James",person,Y,0.00
+BSC101366,259 Mill Place,Barunga,2887,Residential,245000,"Andersson, Grace",person,N,0.00
+BSC101367,163 Market Road,Cobbers Creek,2892,Residential,222000,"Brown, Liam",person,N,4373.15
+BSC101368,74 Park Drive,Wattle Flat,2890,Business,605000,"Yilmaz, Ruby",person,N,0.00
+BSC101369,475 Market Avenue,Kellerton,2888,Mixed,698000,"Romano, Hemi",person,N,0.00
+BSC101370,210 Banksia Lane,Mount Ivory,2889,Residential,180000,"Yilmaz, Chloe",person,N,0.00
+BSC101371,407 Kurrajong Place,Wattle Flat,2890,Residential,220000,"Yilmaz, Chloe",person,N,0.00
+BSC101372,226 Park Avenue,Barunga,2887,Residential,231000,"Patel, Grace",person,N,0.00
+BSC101373,81 Kurrajong Lane,Cobbers Creek,2892,Farmland,2657000,"Brown, Aroha",person,N,0.00
+BSC101374,170 Church Avenue,Kellerton,2888,Farmland,1358000,"Kelly, Fatima",person,N,0.00
+BSC101375,208 Federation Street,Wattle Flat,2890,Farmland,1203000,"Singh, Hemi",person,N,3553.26
+BSC101376,472 Forest Place,Mount Ivory,2889,Residential,353000,"Brown, Chloe",person,N,0.00
+BSC101377,122 River Avenue,Barunga,2887,Residential,451000,"Papadopoulos, Wei",person,Y,1286.25
+BSC101378,420 Federation Lane,Cobbers Creek,2892,Residential,348000,"Patel, Liam",person,N,0.00
+BSC101379,226 Mill Street,Mount Ivory,2889,Farmland,998000,"Kowalski, Tom",person,N,391.19
+BSC101380,25 Federation Drive,Cobbers Creek,2892,Residential,715000,"Brown, David",person,N,0.00
+BSC101381,429 Market Street,Barunga,2887,Residential,706000,"Haddad, David",person,N,0.00
+BSC101382,78 Kurrajong Street,Mount Ivory,2889,Residential,771000,"Patel, Ruby",person,N,0.00
+BSC101383,97 Church Place,Ardenvale,2891,Residential,926000,"Rossi, Sam",person,N,0.00
+BSC101384,86 Kurrajong Lane,Wattle Flat,2890,Residential,730000,"Kowalski, Wei",person,N,0.00
+BSC101385,346 Mill Lane,Ardenvale,2891,Residential,770000,"Romano, James",person,N,0.00
+BSC101386,70 Bridge Avenue,Mount Ivory,2889,Mixed,540000,Zhang Rural Pty Ltd,organisation,N,2127.71
+BSC101387,423 Kurrajong Street,Ardenvale,2891,Residential,305000,"Yilmaz, Aroha",person,N,0.00
+BSC101388,107 River Avenue,Barunga,2887,Mixed,1465000,"Kowalski, Ruby",person,N,0.00
+BSC101389,472 Federation Lane,Cobbers Creek,2892,Residential,848000,"Okafor, James",person,Y,1757.34
+BSC101390,353 Banksia Place,Cobbers Creek,2892,Residential,756000,"Papadopoulos, Liam",person,N,0.00
+BSC101391,4 Market Road,Kellerton,2888,Farmland,1572000,"Papadopoulos, Sophie",person,N,1144.06
+BSC101392,414 Church Drive,Wattle Flat,2890,Business,901000,"Romano, Aroha",person,N,0.00
+BSC101393,47 Federation Street,Cobbers Creek,2892,Mining,1866000,"Romano, Wei",person,N,4668.03
+BSC101394,260 Mill Drive,Barunga,2887,Residential,903000,"Romano, Aroha",person,N,0.00
+BSC101395,219 Market Place,Mount Ivory,2889,Residential,513000,"Brown, Hemi",person,N,0.00
+BSC101396,71 Kurrajong Lane,Barunga,2887,Mixed,1115000,"Kelly, Fatima",person,N,4502.74
+BSC101397,124 Federation Drive,Wattle Flat,2890,Farmland,2379000,Haddad Investments,organisation,N,1341.79
+BSC101398,88 Forest Place,Ardenvale,2891,Farmland,2834000,"Andersson, David",person,N,0.00
+BSC101399,378 Bridge Place,Cobbers Creek,2892,Residential,716000,"Kelly, Sophie",person,N,0.00
+BSC101400,109 Bridge Road,Barunga,2887,Residential,691000,"Okafor, Ruby",person,N,4119.87
+BSC101401,364 Church Road,Ardenvale,2891,Residential,917000,"Okafor, Chloe",person,N,0.00
+BSC101402,427 Banksia Avenue,Kellerton,2888,Mixed,1427000,"Nguyen, Sophie",person,N,0.00
+BSC101403,432 Mill Lane,Mount Ivory,2889,Residential,248000,"Papadopoulos, Priya",person,N,0.00
+BSC101404,398 Kurrajong Road,Wattle Flat,2890,Farmland,1382000,"Patel, Ruby",person,N,0.00
+BSC101405,331 Bridge Drive,Cobbers Creek,2892,Business,1362000,Zhang Rural Pty Ltd,organisation,N,1728.64
+BSC101406,185 Banksia Place,Kellerton,2888,Residential,811000,"Yilmaz, Chloe",person,N,0.00
+BSC101407,317 Banksia Street,Mount Ivory,2889,Residential,275000,"Romano, Aroha",person,Y,3940.40
+BSC101408,327 Hill Drive,Wattle Flat,2890,Residential,232000,"Kelly, Sam",person,N,0.00
+BSC101409,68 Park Lane,Mount Ivory,2889,Business,1666000,"Andersson, Hemi",person,N,0.00
+BSC101410,129 Market Lane,Wattle Flat,2890,Residential,270000,"Haddad, Priya",person,N,0.00
+BSC101411,268 Kurrajong Road,Kellerton,2888,Residential,895000,"Rossi, Hemi",person,N,0.00
+BSC101412,80 Bridge Drive,Kellerton,2888,Farmland,1402000,Rossi Enterprises,organisation,N,0.00
+BSC101413,424 Federation Lane,Kellerton,2888,Residential,648000,"Brown, Hemi",person,N,0.00
+BSC101414,215 Federation Drive,Cobbers Creek,2892,Business,695000,Andersson Investments,organisation,N,0.00
+BSC101415,414 Park Road,Cobbers Creek,2892,Farmland,1086000,"Haddad, David",person,N,0.00
+BSC101416,145 Bridge Road,Wattle Flat,2890,Residential,703000,"Romano, Tom",person,N,0.00
+BSC101417,328 Park Road,Ardenvale,2891,Residential,580000,"Brown, Aroha",person,Y,4268.95
+BSC101418,89 Mill Lane,Barunga,2887,Residential,380000,"Haddad, Aroha",person,N,0.00
+BSC101419,240 Kurrajong Street,Ardenvale,2891,Residential,327000,"Zhang, Margaret",person,Y,0.00
+BSC101420,25 Federation Street,Kellerton,2888,Residential,368000,"Kowalski, Margaret",person,N,0.00
+BSC101421,455 Hill Lane,Kellerton,2888,Farmland,633000,"Yilmaz, Sam",person,N,0.00
+BSC101422,437 Mill Street,Wattle Flat,2890,Farmland,1667000,"Romano, Sam",person,N,0.00
+BSC101423,107 Market Avenue,Wattle Flat,2890,Residential,456000,"Patel, Hemi",person,N,0.00
+BSC101424,452 Mill Avenue,Barunga,2887,Business,1912000,"Yilmaz, James",person,N,4535.19
+BSC101425,405 Church Lane,Mount Ivory,2889,Mining,3280000,Fletcher Holdings,organisation,N,634.24
+BSC101426,147 Station Drive,Cobbers Creek,2892,Farmland,2362000,Rossi Pastoral Co,organisation,N,0.00
+BSC101427,399 Mill Street,Wattle Flat,2890,Residential,854000,"Okafor, Grace",person,N,0.00
+BSC101428,332 River Place,Mount Ivory,2889,Residential,886000,"Yilmaz, Liam",person,Y,0.00
+BSC101429,119 Forest Street,Cobbers Creek,2892,Residential,645000,"Rossi, Chloe",person,N,0.00
+BSC101430,338 Park Avenue,Cobbers Creek,2892,Business,822000,"Zhang, Aroha",person,N,0.00
+BSC101431,68 Banksia Street,Ardenvale,2891,Residential,869000,"Nguyen, Wei",person,Y,0.00
+BSC101432,193 Park Lane,Wattle Flat,2890,Mixed,640000,Singh Pastoral Co,organisation,N,0.00
+BSC101433,237 Federation Street,Barunga,2887,Residential,925000,"Kelly, Tom",person,N,0.00
+BSC101434,68 Forest Road,Ardenvale,2891,Mixed,1218000,"Romano, Wei",person,N,0.00
+BSC101435,71 Church Street,Wattle Flat,2890,Mixed,1141000,"Kelly, David",person,N,1383.74
+BSC101436,257 Station Road,Mount Ivory,2889,Residential,496000,"Singh, Sam",person,N,0.00
+BSC101437,124 Park Road,Wattle Flat,2890,Farmland,2249000,"Kowalski, Aroha",person,N,3848.51
+BSC101438,226 Kurrajong Lane,Kellerton,2888,Residential,237000,"Nguyen, Sam",person,Y,0.00
+BSC101439,3 Kurrajong Road,Ardenvale,2891,Residential,515000,"Zhang, Hemi",person,N,0.00
+BSC101440,213 Federation Drive,Ardenvale,2891,Mixed,657000,"Fletcher, Tom",person,N,119.99
+BSC101441,230 River Lane,Barunga,2887,Business,1202000,"Singh, Grace",person,N,0.00
+BSC101442,185 Mill Lane,Barunga,2887,Residential,408000,"Fletcher, Hemi",person,N,174.65
+BSC101443,174 Bridge Avenue,Barunga,2887,Farmland,1816000,"Papadopoulos, David",person,N,0.00
+BSC101444,254 Banksia Lane,Kellerton,2888,Business,1313000,"Okafor, Grace",person,N,2171.19
+BSC101445,229 Bridge Avenue,Kellerton,2888,Mining,2413000,"Fletcher, Tom",person,N,0.00
+BSC101446,138 Market Lane,Wattle Flat,2890,Residential,374000,"Okafor, David",person,N,0.00
+BSC101447,251 Station Road,Kellerton,2888,Residential,355000,"Kowalski, Margaret",person,Y,0.00
+BSC101448,185 Mill Road,Ardenvale,2891,Residential,766000,"Okafor, Wei",person,N,2324.67
+BSC101449,199 Bridge Lane,Mount Ivory,2889,Mining,3446000,Nguyen Nominees,organisation,N,3614.30
+BSC101450,61 Forest Lane,Ardenvale,2891,Business,877000,"Singh, James",person,N,0.00
+BSC101451,432 Kurrajong Road,Ardenvale,2891,Farmland,2466000,Okafor Holdings,organisation,N,0.00
+BSC101452,381 Forest Road,Barunga,2887,Farmland,3177000,Zhang Pastoral Co,organisation,N,0.00
+BSC101453,17 Station Place,Ardenvale,2891,Business,321000,"Kelly, Aroha",person,N,0.00
+BSC101454,399 River Lane,Mount Ivory,2889,Residential,301000,"Papadopoulos, Tom",person,N,0.00
+BSC101455,445 River Avenue,Ardenvale,2891,Residential,456000,"Patel, Ruby",person,N,0.00
+BSC101456,309 Park Road,Mount Ivory,2889,Residential,731000,"Papadopoulos, Sophie",person,N,0.00
+BSC101457,322 Federation Drive,Kellerton,2888,Residential,400000,"Andersson, Grace",person,N,1777.61
+BSC101458,105 Banksia Drive,Kellerton,2888,Residential,496000,"Haddad, Margaret",person,N,3962.93
+BSC101459,389 Park Place,Kellerton,2888,Residential,830000,"Papadopoulos, Grace",person,N,0.00
+BSC101460,214 Banksia Road,Barunga,2887,Residential,260000,"Kelly, Liam",person,N,0.00
+BSC101461,244 Mill Avenue,Ardenvale,2891,Residential,400000,"Okafor, James",person,N,0.00
+BSC101462,177 Mill Road,Ardenvale,2891,Residential,300000,"Patel, Sophie",person,N,0.00
+BSC101463,9 Forest Place,Ardenvale,2891,Farmland,1063000,"Fletcher, Sophie",person,N,0.00
+BSC101464,287 Market Street,Wattle Flat,2890,Residential,477000,"Zhang, Wei",person,Y,4503.69
+BSC101465,421 Market Drive,Cobbers Creek,2892,Residential,682000,"Patel, Grace",person,Y,0.00
+BSC101466,38 Mill Street,Ardenvale,2891,Mining,2412000,"Kelly, Ruby",person,N,0.00
+BSC101467,170 Mill Street,Ardenvale,2891,Residential,195000,"Yilmaz, Wei",person,N,0.00
+BSC101468,275 Banksia Lane,Mount Ivory,2889,Farmland,2308000,"Kowalski, Sophie",person,N,0.00
+BSC101469,175 River Drive,Mount Ivory,2889,Farmland,2629000,Papadopoulos Nominees,organisation,N,0.00
+BSC101470,148 Park Street,Kellerton,2888,Farmland,2338000,"Okafor, Grace",person,N,0.00
+BSC101471,285 River Drive,Barunga,2887,Residential,355000,"Okafor, Hemi",person,N,0.00
+BSC101472,113 Park Road,Ardenvale,2891,Residential,824000,"Kowalski, Fatima",person,N,0.00
+BSC101473,182 Park Drive,Barunga,2887,Residential,385000,"Singh, Chloe",person,N,1024.09
+BSC101474,320 River Drive,Barunga,2887,Residential,397000,"Andersson, David",person,N,0.00
+BSC101475,354 Forest Drive,Cobbers Creek,2892,Residential,662000,"Kelly, Tom",person,Y,0.00
+BSC101476,308 River Road,Ardenvale,2891,Business,294000,Yilmaz Investments,organisation,N,0.00
+BSC101477,218 Park Street,Mount Ivory,2889,Farmland,2587000,Rossi Investments,organisation,N,0.00
+BSC101478,380 Station Road,Cobbers Creek,2892,Residential,620000,"Singh, Sam",person,N,0.00
+BSC101479,254 Park Avenue,Wattle Flat,2890,Farmland,423000,Kelly Property Group,organisation,N,0.00
+BSC101480,134 Kurrajong Avenue,Barunga,2887,Residential,568000,"Papadopoulos, Priya",person,N,0.00
+BSC101481,364 Market Place,Cobbers Creek,2892,Business,1323000,"Fletcher, Sam",person,N,0.00
+BSC101482,3 Church Road,Cobbers Creek,2892,Business,2036000,Yilmaz Nominees,organisation,N,4349.70
+BSC101483,63 Hill Lane,Mount Ivory,2889,Residential,776000,"Brown, Sophie",person,N,0.00
+BSC101484,249 Hill Place,Barunga,2887,Mixed,1178000,"Brown, Wei",person,N,0.00
+BSC101485,169 Forest Place,Mount Ivory,2889,Residential,834000,"Haddad, Ruby",person,N,0.00
+BSC101486,414 Park Drive,Barunga,2887,Farmland,2852000,"Okafor, Chloe",person,N,0.00
+BSC101487,414 Market Street,Ardenvale,2891,Farmland,2013000,"Okafor, David",person,N,0.00
+BSC101488,103 Church Place,Wattle Flat,2890,Residential,593000,"Rossi, Liam",person,N,0.00
+BSC101489,141 Market Lane,Barunga,2887,Farmland,934000,Singh Pastoral Co,organisation,N,0.00
+BSC101490,121 Bridge Lane,Kellerton,2888,Residential,737000,"Kowalski, Sam",person,N,3026.83
+BSC101491,203 Station Drive,Cobbers Creek,2892,Residential,263000,"Kelly, Fatima",person,N,1241.81
+BSC101492,12 Station Road,Ardenvale,2891,Residential,854000,"Fletcher, Wei",person,N,0.00
+BSC101493,367 Bridge Lane,Ardenvale,2891,Business,1070000,"Yilmaz, Tom",person,N,0.00
+BSC101494,246 Market Road,Kellerton,2888,Mining,4067000,Okafor Enterprises,organisation,N,0.00
+BSC101495,434 Federation Lane,Mount Ivory,2889,Residential,348000,"Okafor, Hemi",person,N,2165.69
+BSC101496,343 Kurrajong Road,Barunga,2887,Residential,519000,"Okafor, Priya",person,N,0.00
+BSC101497,369 Forest Street,Mount Ivory,2889,Residential,322000,"Okafor, Wei",person,N,0.00
+BSC101498,464 Kurrajong Place,Cobbers Creek,2892,Residential,762000,"Fletcher, Fatima",person,N,0.00
+BSC101499,434 Church Avenue,Barunga,2887,Residential,302000,"Haddad, David",person,Y,0.00
+BSC101500,35 Federation Drive,Kellerton,2888,Farmland,988000,"Haddad, Wei",person,N,0.00
+BSC101501,410 Market Drive,Ardenvale,2891,Residential,847000,"Nguyen, Chloe",person,N,2511.00
+BSC101502,309 Forest Street,Barunga,2887,Residential,468000,"Fletcher, Sam",person,N,3529.93
+BSC101503,5 Mill Avenue,Wattle Flat,2890,Residential,563000,"Nguyen, Fatima",person,N,0.00
+BSC101504,401 Station Drive,Wattle Flat,2890,Residential,243000,"Brown, Priya",person,N,0.00
+BSC101505,144 Station Street,Cobbers Creek,2892,Residential,830000,"Okafor, Sam",person,N,0.00
+BSC101506,73 Banksia Drive,Kellerton,2888,Residential,461000,"Kelly, Chloe",person,N,0.00
+BSC101507,406 Kurrajong Avenue,Cobbers Creek,2892,Residential,817000,"Andersson, Wei",person,N,2938.31
+BSC101508,33 Station Place,Ardenvale,2891,Residential,464000,"Patel, Sam",person,N,0.00
+BSC101509,275 Bridge Place,Kellerton,2888,Business,287000,Andersson Holdings,organisation,N,0.00
+BSC101510,268 Park Avenue,Wattle Flat,2890,Residential,724000,"Zhang, Sam",person,N,4200.28
+BSC101511,183 Church Road,Cobbers Creek,2892,Residential,594000,"Kowalski, Wei",person,N,1769.73
+BSC101512,140 Station Road,Cobbers Creek,2892,Residential,632000,"Rossi, Ruby",person,Y,1257.15
+BSC101513,73 Station Avenue,Cobbers Creek,2892,Residential,797000,"Nguyen, Margaret",person,N,0.00
+BSC101514,453 Mill Place,Ardenvale,2891,Business,680000,Nguyen Holdings,organisation,N,0.00
+BSC101515,183 Forest Drive,Barunga,2887,Residential,365000,"Yilmaz, Sam",person,N,2922.08
+BSC101516,142 Forest Street,Kellerton,2888,Mixed,1239000,"Nguyen, Aroha",person,N,0.00
+BSC101517,374 Federation Road,Mount Ivory,2889,Residential,698000,"Kowalski, Sophie",person,N,0.00
+BSC101518,194 Station Road,Ardenvale,2891,Business,2392000,Nguyen Enterprises,organisation,N,0.00
+BSC101519,242 Federation Place,Ardenvale,2891,Residential,267000,"Rossi, Priya",person,N,0.00
+BSC101520,375 Mill Drive,Barunga,2887,Residential,774000,"Yilmaz, Sam",person,Y,0.00
+BSC101521,404 Station Lane,Barunga,2887,Residential,669000,"Andersson, Priya",person,N,0.00
+BSC101522,11 Kurrajong Drive,Wattle Flat,2890,Residential,751000,"Kelly, Margaret",person,N,4812.83
+BSC101523,304 Hill Place,Kellerton,2888,Mining,2270000,"Patel, Ruby",person,N,0.00
+BSC101524,333 Forest Lane,Mount Ivory,2889,Residential,652000,"Singh, David",person,N,1081.88
+BSC101525,242 Bridge Street,Barunga,2887,Residential,748000,"Andersson, James",person,N,0.00
+BSC101526,224 Bridge Lane,Mount Ivory,2889,Residential,737000,"Okafor, Priya",person,N,4647.29
+BSC101527,387 Bridge Lane,Mount Ivory,2889,Residential,417000,"Brown, Margaret",person,N,4364.07
+BSC101528,360 Mill Street,Kellerton,2888,Residential,435000,"Yilmaz, James",person,N,0.00
+BSC101529,406 Market Lane,Mount Ivory,2889,Farmland,2798000,Andersson Pastoral Co,organisation,N,0.00
+BSC101530,23 Station Place,Kellerton,2888,Business,2121000,Yilmaz Investments,organisation,N,0.00
+BSC101531,290 Market Street,Barunga,2887,Business,691000,Kelly Property Group,organisation,N,0.00
+BSC101532,123 River Avenue,Kellerton,2888,Residential,616000,"Fletcher, Aroha",person,N,0.00
+BSC101533,36 Park Road,Wattle Flat,2890,Business,1900000,"Romano, Liam",person,N,0.00
+BSC101534,43 Station Street,Kellerton,2888,Mining,4877000,"Romano, Priya",person,N,0.00
+BSC101535,38 Hill Lane,Cobbers Creek,2892,Mixed,1356000,Yilmaz Nominees,organisation,N,0.00
+BSC101536,155 Station Street,Wattle Flat,2890,Mixed,520000,"Nguyen, Fatima",person,N,0.00
+BSC101537,338 Church Drive,Cobbers Creek,2892,Residential,295000,"Okafor, Tom",person,N,0.00
+BSC101538,473 Church Street,Barunga,2887,Mining,4095000,Kelly Rural Pty Ltd,organisation,N,0.00
+BSC101539,98 Market Lane,Wattle Flat,2890,Business,2350000,Kowalski Enterprises,organisation,N,0.00
+BSC101540,207 Forest Road,Ardenvale,2891,Residential,654000,"Rossi, Sam",person,Y,251.86
+BSC101541,429 Mill Place,Barunga,2887,Mixed,1365000,Singh Rural Pty Ltd,organisation,N,0.00
+BSC101542,377 Station Street,Wattle Flat,2890,Residential,799000,"Patel, James",person,Y,0.00
+BSC101543,333 Mill Street,Mount Ivory,2889,Residential,515000,"Patel, Liam",person,N,0.00
+BSC101544,291 River Street,Barunga,2887,Farmland,1083000,Brown Property Group,organisation,N,0.00
+BSC101545,245 Station Avenue,Mount Ivory,2889,Farmland,2374000,Papadopoulos Holdings,organisation,N,0.00
+BSC101546,466 Hill Street,Wattle Flat,2890,Residential,819000,"Brown, Wei",person,N,0.00
+BSC101547,395 Park Drive,Wattle Flat,2890,Mining,4022000,"Patel, Sophie",person,N,0.00
+BSC101548,273 Federation Lane,Cobbers Creek,2892,Residential,437000,"Kelly, Sophie",person,N,4163.30
+BSC101549,42 Banksia Drive,Kellerton,2888,Business,2203000,Papadopoulos Rural Pty Ltd,organisation,N,0.00
+BSC101550,253 Federation Drive,Ardenvale,2891,Business,702000,Okafor Rural Pty Ltd,organisation,N,0.00
+BSC101551,18 Bridge Street,Cobbers Creek,2892,Residential,607000,"Rossi, Margaret",person,N,0.00
+BSC101552,249 Mill Avenue,Kellerton,2888,Farmland,2453000,Haddad Pastoral Co,organisation,N,0.00
+BSC101553,220 River Avenue,Ardenvale,2891,Farmland,2367000,Singh Investments,organisation,N,3087.69
+BSC101554,239 Bridge Drive,Cobbers Creek,2892,Residential,647000,"Okafor, Hemi",person,N,0.00
+BSC101555,220 Banksia Place,Ardenvale,2891,Residential,572000,"Andersson, Wei",person,N,0.00
+BSC101556,312 Forest Avenue,Barunga,2887,Residential,522000,"Kowalski, Margaret",person,N,4476.92
+BSC101557,222 River Avenue,Mount Ivory,2889,Residential,383000,"Rossi, Sam",person,N,2057.80
+BSC101558,175 Park Drive,Mount Ivory,2889,Residential,691000,"Haddad, Priya",person,N,1743.64
+BSC101559,215 Hill Avenue,Barunga,2887,Business,1379000,"Kowalski, Ruby",person,N,0.00
+BSC101560,300 Hill Drive,Ardenvale,2891,Business,2147000,Haddad Enterprises,organisation,N,0.00
+BSC101561,202 Church Drive,Cobbers Creek,2892,Farmland,2981000,Romano Rural Pty Ltd,organisation,N,1444.80
+BSC101562,61 River Drive,Kellerton,2888,Residential,645000,"Kelly, Liam",person,N,0.00
+BSC101563,339 Church Drive,Barunga,2887,Mixed,1216000,"Romano, Chloe",person,N,0.00
+BSC101564,253 Federation Lane,Kellerton,2888,Mixed,446000,"Brown, Hemi",person,N,0.00
+BSC101565,355 Hill Drive,Cobbers Creek,2892,Residential,864000,"Andersson, Fatima",person,N,0.00
+BSC101566,118 Mill Lane,Cobbers Creek,2892,Mining,1301000,"Haddad, Tom",person,N,0.00
+BSC101567,441 River Street,Mount Ivory,2889,Residential,756000,"Kowalski, Hemi",person,N,0.00
+BSC101568,426 Station Place,Barunga,2887,Farmland,2609000,"Haddad, Liam",person,N,0.00
+BSC101569,24 Park Street,Wattle Flat,2890,Residential,651000,"Andersson, Grace",person,N,0.00
+BSC101570,167 Banksia Street,Ardenvale,2891,Residential,354000,"Kelly, David",person,N,4425.03
+BSC101571,356 Bridge Street,Barunga,2887,Residential,250000,"Rossi, Aroha",person,N,0.00
+BSC101572,208 Station Drive,Wattle Flat,2890,Business,908000,Singh Investments,organisation,N,0.00
+BSC101573,50 River Avenue,Wattle Flat,2890,Business,1998000,"Okafor, Ruby",person,N,0.00
+BSC101574,436 Church Place,Mount Ivory,2889,Residential,904000,"Kelly, Aroha",person,N,0.00
+BSC101575,102 Forest Road,Barunga,2887,Business,1640000,"Yilmaz, Liam",person,N,0.00
+BSC101576,25 Park Avenue,Wattle Flat,2890,Residential,860000,"Okafor, Hemi",person,N,2798.06
+BSC101577,166 Banksia Road,Mount Ivory,2889,Mining,2185000,Okafor Pastoral Co,organisation,N,0.00
+BSC101578,124 Federation Street,Mount Ivory,2889,Business,716000,"Andersson, David",person,N,0.00
+BSC101579,44 Forest Street,Cobbers Creek,2892,Farmland,2220000,"Brown, Sophie",person,N,0.00
+BSC101580,92 Station Lane,Cobbers Creek,2892,Business,1253000,"Okafor, Grace",person,N,3211.95
+BSC101581,460 Station Place,Ardenvale,2891,Residential,650000,"Andersson, Sophie",person,N,0.00
+BSC101582,223 Church Road,Wattle Flat,2890,Mixed,1475000,"Zhang, James",person,N,0.00
+BSC101583,11 Hill Avenue,Cobbers Creek,2892,Mixed,1298000,"Romano, Ruby",person,N,0.00
+BSC101584,204 Federation Road,Ardenvale,2891,Business,279000,Yilmaz Property Group,organisation,N,0.00
+BSC101585,458 Forest Street,Mount Ivory,2889,Residential,655000,"Rossi, David",person,N,0.00
+BSC101586,88 Station Avenue,Barunga,2887,Mixed,468000,Andersson Nominees,organisation,N,0.00
+BSC101587,284 Kurrajong Avenue,Wattle Flat,2890,Residential,624000,"Brown, Sam",person,N,1660.14
+BSC101588,356 Federation Street,Wattle Flat,2890,Business,2159000,"Kelly, Sophie",person,N,0.00
+BSC101589,197 River Avenue,Cobbers Creek,2892,Mixed,371000,"Rossi, Sophie",person,N,1512.46
+BSC101590,52 River Lane,Kellerton,2888,Residential,864000,"Haddad, Grace",person,N,253.64
+BSC101591,160 Bridge Place,Wattle Flat,2890,Residential,737000,"Brown, David",person,Y,0.00
+BSC101592,168 Federation Place,Kellerton,2888,Mixed,979000,"Singh, Sam",person,N,0.00
+BSC101593,19 Forest Drive,Barunga,2887,Residential,216000,"Okafor, Sam",person,N,499.97
+BSC101594,354 Kurrajong Drive,Mount Ivory,2889,Residential,404000,"Fletcher, Tom",person,N,0.00
+BSC101595,135 Station Road,Mount Ivory,2889,Residential,206000,"Nguyen, Grace",person,Y,0.00
+BSC101596,347 Banksia Street,Ardenvale,2891,Residential,629000,"Rossi, Margaret",person,N,0.00
+BSC101597,375 Park Street,Barunga,2887,Residential,861000,"Patel, Sophie",person,N,0.00
+BSC101598,473 Park Road,Cobbers Creek,2892,Farmland,2644000,Fletcher Enterprises,organisation,N,0.00
+BSC101599,67 Park Drive,Cobbers Creek,2892,Residential,433000,"Papadopoulos, Sophie",person,Y,0.00
+BSC101600,414 Market Street,Mount Ivory,2889,Residential,570000,"Brown, Chloe",person,N,452.11
+BSC101601,395 Federation Place,Kellerton,2888,Business,1170000,"Andersson, Tom",person,N,3878.58
+BSC101602,392 Park Lane,Mount Ivory,2889,Residential,397000,"Papadopoulos, Aroha",person,N,0.00
+BSC101603,245 Mill Place,Barunga,2887,Residential,234000,"Haddad, Margaret",person,N,0.00
+BSC101604,237 Forest Avenue,Wattle Flat,2890,Residential,584000,"Nguyen, Wei",person,N,0.00
+BSC101605,22 Forest Place,Ardenvale,2891,Farmland,1047000,"Singh, David",person,N,0.00
+BSC101606,374 Kurrajong Street,Kellerton,2888,Farmland,2290000,"Kowalski, Wei",person,N,412.51
+BSC101607,371 Federation Avenue,Cobbers Creek,2892,Farmland,1608000,Zhang Enterprises,organisation,N,0.00
+BSC101608,258 Mill Lane,Barunga,2887,Business,437000,"Yilmaz, Aroha",person,N,0.00
+BSC101609,78 Market Drive,Wattle Flat,2890,Residential,928000,"Fletcher, Hemi",person,Y,2280.23
+BSC101610,223 Federation Street,Kellerton,2888,Residential,632000,"Rossi, David",person,N,0.00
+BSC101611,230 Hill Avenue,Kellerton,2888,Farmland,1388000,Rossi Pastoral Co,organisation,N,0.00
+BSC101612,90 Park Road,Wattle Flat,2890,Residential,619000,"Romano, Wei",person,N,0.00
+BSC101613,462 Bridge Street,Mount Ivory,2889,Residential,738000,"Fletcher, Margaret",person,N,1755.06
+BSC101614,28 Church Avenue,Mount Ivory,2889,Farmland,1042000,Fletcher Investments,organisation,N,1284.53
+BSC101615,456 Station Street,Kellerton,2888,Business,800000,Kelly Pastoral Co,organisation,N,0.00
+BSC101616,89 Park Drive,Wattle Flat,2890,Residential,901000,"Papadopoulos, Ruby",person,Y,2497.77
+BSC101617,262 Hill Street,Barunga,2887,Business,1923000,"Patel, Chloe",person,N,1294.41
+BSC101618,474 Market Avenue,Wattle Flat,2890,Residential,751000,"Patel, Priya",person,Y,4108.01
+BSC101619,368 Church Avenue,Mount Ivory,2889,Farmland,1673000,"Zhang, Sophie",person,N,0.00
+BSC101620,418 River Drive,Kellerton,2888,Residential,667000,"Yilmaz, David",person,N,0.00
+BSC101621,439 Park Place,Barunga,2887,Residential,858000,"Fletcher, Ruby",person,Y,0.00
+BSC101622,147 Church Street,Ardenvale,2891,Business,608000,"Brown, Margaret",person,N,0.00
+BSC101623,140 Forest Drive,Ardenvale,2891,Farmland,1468000,"Andersson, Sophie",person,N,0.00
+BSC101624,74 Station Road,Barunga,2887,Residential,198000,"Kowalski, Liam",person,N,0.00
+BSC101625,8 Church Place,Barunga,2887,Residential,460000,"Okafor, Aroha",person,N,0.00
+BSC101626,394 Church Avenue,Barunga,2887,Residential,937000,"Romano, Grace",person,N,0.00
+BSC101627,77 Hill Street,Barunga,2887,Farmland,2972000,Okafor Investments,organisation,N,0.00
+BSC101628,353 Forest Avenue,Kellerton,2888,Residential,596000,"Rossi, Fatima",person,N,0.00
+BSC101629,12 Market Avenue,Wattle Flat,2890,Business,2076000,"Romano, Hemi",person,N,0.00
+BSC101630,339 River Road,Barunga,2887,Mixed,1231000,"Nguyen, Tom",person,N,1090.60
+BSC101631,368 River Avenue,Mount Ivory,2889,Residential,510000,"Zhang, Grace",person,N,2221.95
+BSC101632,137 River Road,Cobbers Creek,2892,Residential,705000,"Rossi, James",person,N,0.00
+BSC101633,199 Bridge Avenue,Kellerton,2888,Residential,676000,"Yilmaz, Sophie",person,N,0.00
+BSC101634,374 Bridge Place,Kellerton,2888,Residential,815000,"Okafor, Liam",person,Y,1741.06
+BSC101635,108 Church Place,Ardenvale,2891,Residential,233000,"Kelly, Tom",person,Y,0.00
+BSC101636,70 Forest Lane,Cobbers Creek,2892,Residential,525000,"Haddad, Margaret",person,N,4089.16
+BSC101637,197 Mill Road,Wattle Flat,2890,Residential,337000,"Andersson, Sam",person,N,1319.78
+BSC101638,309 Park Drive,Barunga,2887,Business,1239000,"Yilmaz, Margaret",person,N,2277.05
+BSC101639,184 Hill Street,Ardenvale,2891,Business,487000,Okafor Investments,organisation,N,1810.28
+BSC101640,406 Banksia Place,Mount Ivory,2889,Farmland,1889000,"Singh, Wei",person,N,0.00
+BSC101641,331 Federation Street,Wattle Flat,2890,Farmland,2744000,Rossi Investments,organisation,N,364.00
+BSC101642,474 Bridge Place,Barunga,2887,Residential,244000,"Romano, Margaret",person,N,0.00
+BSC101643,403 Park Avenue,Wattle Flat,2890,Residential,683000,"Singh, Aroha",person,Y,0.00
+BSC101644,437 Park Street,Kellerton,2888,Mixed,1144000,"Brown, Aroha",person,N,0.00
+BSC101645,55 Hill Road,Cobbers Creek,2892,Residential,791000,"Zhang, Chloe",person,N,812.86
+BSC101646,401 Market Drive,Ardenvale,2891,Farmland,2932000,"Romano, Grace",person,N,0.00
+BSC101647,222 Bridge Place,Wattle Flat,2890,Farmland,2729000,"Haddad, Grace",person,N,0.00
+BSC101648,325 Federation Drive,Kellerton,2888,Residential,452000,"Yilmaz, Margaret",person,N,0.00
+BSC101649,128 Station Lane,Ardenvale,2891,Residential,430000,"Yilmaz, Priya",person,N,318.16
+BSC101650,174 Church Street,Mount Ivory,2889,Residential,663000,"Kowalski, Grace",person,N,0.00
+BSC101651,286 Forest Street,Ardenvale,2891,Residential,255000,"Haddad, Margaret",person,N,0.00
+BSC101652,450 Station Avenue,Cobbers Creek,2892,Farmland,2134000,Kowalski Pastoral Co,organisation,N,0.00
+BSC101653,383 Forest Avenue,Wattle Flat,2890,Mixed,1116000,Andersson Property Group,organisation,N,0.00
+BSC101654,7 Church Drive,Kellerton,2888,Business,624000,"Nguyen, Margaret",person,N,1216.77
+BSC101655,62 Hill Road,Cobbers Creek,2892,Residential,552000,"Rossi, James",person,N,0.00
+BSC101656,48 Station Lane,Ardenvale,2891,Residential,432000,"Papadopoulos, James",person,N,0.00
+BSC101657,341 Banksia Avenue,Ardenvale,2891,Residential,823000,"Brown, Margaret",person,N,359.18
+BSC101658,402 Bridge Road,Ardenvale,2891,Residential,511000,"Zhang, Sam",person,N,2744.54
+BSC101659,194 Hill Road,Barunga,2887,Residential,775000,"Andersson, Hemi",person,N,0.00
+BSC101660,168 Forest Avenue,Kellerton,2888,Residential,499000,"Singh, Wei",person,Y,4100.21
+BSC101661,161 Mill Street,Kellerton,2888,Residential,359000,"Rossi, Tom",person,N,3089.36
+BSC101662,289 Mill Street,Mount Ivory,2889,Business,2229000,Fletcher Pastoral Co,organisation,N,3167.71
+BSC101663,386 River Street,Cobbers Creek,2892,Residential,840000,"Patel, Sophie",person,N,0.00
+BSC101664,250 Bridge Place,Ardenvale,2891,Farmland,2944000,Nguyen Rural Pty Ltd,organisation,N,0.00
+BSC101665,465 Forest Lane,Cobbers Creek,2892,Mixed,1468000,"Kelly, Liam",person,N,0.00
+BSC101666,199 Park Drive,Cobbers Creek,2892,Business,601000,"Kowalski, Sophie",person,N,3030.64
+BSC101667,317 Federation Place,Wattle Flat,2890,Residential,409000,"Yilmaz, Margaret",person,N,4706.98
+BSC101668,85 Hill Avenue,Barunga,2887,Farmland,821000,"Yilmaz, Grace",person,N,0.00
+BSC101669,24 Banksia Street,Cobbers Creek,2892,Residential,335000,"Zhang, Wei",person,N,0.00
+BSC101670,439 Church Road,Ardenvale,2891,Residential,312000,"Brown, James",person,N,2123.72
+BSC101671,304 Forest Place,Mount Ivory,2889,Residential,284000,"Haddad, Chloe",person,N,1820.78
+BSC101672,2 Federation Avenue,Barunga,2887,Farmland,1411000,Zhang Pastoral Co,organisation,N,0.00
+BSC101673,362 Station Avenue,Kellerton,2888,Farmland,2102000,"Andersson, Aroha",person,N,2928.99
+BSC101674,197 Church Street,Barunga,2887,Residential,300000,"Romano, Aroha",person,N,148.30
+BSC101675,84 Hill Place,Mount Ivory,2889,Residential,401000,"Fletcher, Ruby",person,Y,0.00
+BSC101676,362 Forest Place,Barunga,2887,Mixed,1336000,"Yilmaz, Sam",person,N,0.00
+BSC101677,318 Market Street,Ardenvale,2891,Residential,551000,"Patel, Chloe",person,N,0.00
+BSC101678,257 Bridge Place,Barunga,2887,Residential,916000,"Zhang, Sam",person,N,0.00
+BSC101679,233 Church Avenue,Barunga,2887,Residential,308000,"Rossi, Sam",person,Y,0.00
+BSC101680,5 Kurrajong Place,Barunga,2887,Residential,519000,"Fletcher, Wei",person,N,0.00
+BSC101681,305 Mill Street,Kellerton,2888,Residential,775000,"Papadopoulos, Grace",person,N,0.00
+BSC101682,363 Station Street,Cobbers Creek,2892,Mixed,778000,Haddad Property Group,organisation,N,0.00
+BSC101683,327 Kurrajong Place,Ardenvale,2891,Farmland,667000,Haddad Rural Pty Ltd,organisation,N,309.59
+BSC101684,434 Market Road,Kellerton,2888,Residential,546000,"Romano, Aroha",person,N,3017.95
+BSC101685,328 Hill Street,Mount Ivory,2889,Residential,709000,"Brown, Tom",person,N,0.00
+BSC101686,478 Church Street,Barunga,2887,Residential,436000,"Papadopoulos, Margaret",person,N,0.00
+BSC101687,23 Church Drive,Wattle Flat,2890,Business,1060000,"Kelly, Aroha",person,N,0.00
+BSC101688,278 Federation Avenue,Barunga,2887,Residential,392000,"Papadopoulos, Chloe",person,N,4456.00
+BSC101689,2 Station Road,Kellerton,2888,Mixed,1179000,"Nguyen, Chloe",person,N,1516.33
+BSC101690,477 Mill Place,Wattle Flat,2890,Residential,342000,"Okafor, Wei",person,N,0.00
+BSC101691,212 Church Street,Kellerton,2888,Mixed,1401000,"Nguyen, Sam",person,N,3054.75
+BSC101692,144 Station Place,Mount Ivory,2889,Residential,504000,"Yilmaz, Hemi",person,N,0.00
+BSC101693,60 Forest Lane,Ardenvale,2891,Residential,228000,"Zhang, James",person,N,0.00
+BSC101694,313 Bridge Lane,Kellerton,2888,Farmland,1468000,Kowalski Pastoral Co,organisation,N,0.00
+BSC101695,128 Park Avenue,Kellerton,2888,Business,2327000,Yilmaz Property Group,organisation,N,0.00
+BSC101696,13 Forest Avenue,Ardenvale,2891,Residential,527000,"Okafor, Margaret",person,N,0.00
+BSC101697,381 Bridge Road,Kellerton,2888,Residential,509000,"Haddad, Tom",person,N,0.00
+BSC101698,206 Hill Street,Cobbers Creek,2892,Business,894000,"Kowalski, Sam",person,N,1337.09
+BSC101699,427 Banksia Place,Ardenvale,2891,Residential,714000,"Yilmaz, Liam",person,Y,0.00
+BSC101700,480 Forest Street,Ardenvale,2891,Farmland,1342000,"Okafor, Aroha",person,N,0.00
+BSC101701,135 Market Place,Mount Ivory,2889,Residential,390000,"Papadopoulos, Sophie",person,N,0.00
+BSC101702,212 Hill Road,Barunga,2887,Residential,903000,"Brown, Wei",person,N,4063.36
+BSC101703,223 Market Road,Barunga,2887,Mining,2221000,"Patel, Grace",person,N,0.00
+BSC101704,421 Federation Road,Barunga,2887,Residential,458000,"Singh, James",person,N,4416.35
+BSC101705,275 Church Lane,Mount Ivory,2889,Residential,379000,"Singh, Ruby",person,N,0.00
+BSC101706,198 Church Drive,Wattle Flat,2890,Residential,386000,"Haddad, Aroha",person,N,0.00
+BSC101707,160 River Drive,Cobbers Creek,2892,Mixed,1351000,"Nguyen, Margaret",person,N,0.00
+BSC101708,295 Mill Road,Wattle Flat,2890,Mixed,1372000,Brown Enterprises,organisation,N,0.00
+BSC101709,242 Church Place,Kellerton,2888,Residential,807000,"Nguyen, Margaret",person,N,0.00
+BSC101710,131 River Avenue,Wattle Flat,2890,Residential,460000,"Papadopoulos, Sophie",person,N,2271.20
+BSC101711,327 River Place,Mount Ivory,2889,Business,1125000,Haddad Property Group,organisation,N,4585.21
+BSC101712,419 Park Lane,Mount Ivory,2889,Residential,740000,"Patel, David",person,Y,0.00
+BSC101713,361 Station Street,Mount Ivory,2889,Residential,425000,"Andersson, Sam",person,N,3238.26
+BSC101714,149 Station Road,Cobbers Creek,2892,Residential,605000,"Zhang, Hemi",person,N,0.00
+BSC101715,286 Banksia Lane,Barunga,2887,Residential,697000,"Rossi, David",person,Y,3525.21
+BSC101716,440 Forest Place,Cobbers Creek,2892,Residential,220000,"Kowalski, Sophie",person,N,0.00
+BSC101717,191 Church Street,Wattle Flat,2890,Residential,689000,"Nguyen, Sam",person,N,1551.19
+BSC101718,412 River Road,Cobbers Creek,2892,Farmland,1458000,"Haddad, Wei",person,N,2970.92
+BSC101719,417 Market Road,Cobbers Creek,2892,Residential,269000,"Papadopoulos, Sophie",person,N,0.00
+BSC101720,165 Station Drive,Mount Ivory,2889,Residential,665000,"Nguyen, Margaret",person,N,3060.67
+BSC101721,443 Kurrajong Place,Kellerton,2888,Residential,934000,"Yilmaz, Chloe",person,N,0.00
+BSC101722,276 Forest Street,Barunga,2887,Residential,761000,"Haddad, Tom",person,N,1970.05
+BSC101723,365 River Place,Barunga,2887,Residential,509000,"Okafor, Sam",person,N,0.00
+BSC101724,385 Bridge Street,Mount Ivory,2889,Residential,540000,"Romano, Margaret",person,N,461.28
+BSC101725,285 Hill Road,Cobbers Creek,2892,Business,2154000,Brown Rural Pty Ltd,organisation,N,0.00
+BSC101726,209 River Drive,Ardenvale,2891,Business,1757000,"Rossi, Priya",person,N,719.24
+BSC101727,457 Bridge Avenue,Ardenvale,2891,Residential,768000,"Papadopoulos, Sam",person,Y,0.00
+BSC101728,354 Station Avenue,Barunga,2887,Residential,738000,"Singh, Tom",person,Y,0.00
+BSC101729,286 Station Road,Barunga,2887,Business,870000,"Patel, Priya",person,N,209.80
+BSC101730,446 Mill Place,Wattle Flat,2890,Farmland,2009000,"Fletcher, Chloe",person,N,3576.13
+BSC101731,230 Market Lane,Mount Ivory,2889,Business,2097000,"Yilmaz, Hemi",person,N,0.00
+BSC101732,5 Bridge Lane,Cobbers Creek,2892,Residential,488000,"Nguyen, Chloe",person,Y,0.00
+BSC101733,372 Federation Street,Barunga,2887,Business,624000,Okafor Enterprises,organisation,N,0.00
+BSC101734,33 Federation Lane,Cobbers Creek,2892,Business,865000,Fletcher Enterprises,organisation,N,0.00
+BSC101735,347 Forest Drive,Wattle Flat,2890,Residential,662000,"Zhang, Margaret",person,N,0.00
+BSC101736,152 Banksia Street,Kellerton,2888,Residential,775000,"Kowalski, Aroha",person,N,0.00
+BSC101737,399 Station Drive,Barunga,2887,Farmland,685000,"Brown, Wei",person,N,0.00
+BSC101738,323 Park Place,Cobbers Creek,2892,Residential,183000,"Kowalski, Sam",person,N,0.00
+BSC101739,144 Kurrajong Road,Wattle Flat,2890,Residential,402000,"Romano, Tom",person,N,3872.80
+BSC101740,318 Park Place,Mount Ivory,2889,Business,1401000,"Romano, Grace",person,N,4854.86
+BSC101741,361 Hill Road,Mount Ivory,2889,Residential,543000,"Kowalski, Tom",person,Y,0.00
+BSC101742,208 Bridge Place,Cobbers Creek,2892,Residential,806000,"Kowalski, Hemi",person,N,0.00
+BSC101743,215 Federation Street,Ardenvale,2891,Residential,317000,"Romano, Grace",person,N,2934.48
+BSC101744,320 River Drive,Cobbers Creek,2892,Residential,274000,"Yilmaz, Chloe",person,N,0.00
+BSC101745,91 Forest Road,Kellerton,2888,Residential,768000,"Papadopoulos, James",person,N,688.46
+BSC101746,464 Banksia Street,Barunga,2887,Farmland,2110000,Andersson Property Group,organisation,N,0.00
+BSC101747,291 Mill Drive,Kellerton,2888,Residential,835000,"Andersson, Priya",person,N,4393.76
+BSC101748,162 Church Place,Barunga,2887,Business,337000,"Kelly, Margaret",person,N,0.00
+BSC101749,154 Banksia Road,Cobbers Creek,2892,Residential,647000,"Andersson, Sophie",person,Y,0.00
+BSC101750,124 Station Avenue,Kellerton,2888,Residential,848000,"Kelly, Sam",person,N,4087.82
+BSC101751,200 Park Place,Mount Ivory,2889,Residential,758000,"Singh, Margaret",person,N,3538.69
+BSC101752,392 Hill Place,Wattle Flat,2890,Residential,479000,"Romano, Wei",person,N,1701.91
+BSC101753,379 Station Street,Barunga,2887,Residential,804000,"Romano, Tom",person,Y,0.00
+BSC101754,195 Bridge Place,Cobbers Creek,2892,Residential,200000,"Andersson, Wei",person,Y,3721.26
+BSC101755,309 Station Street,Barunga,2887,Farmland,690000,Singh Pastoral Co,organisation,N,0.00
+BSC101756,125 Park Place,Kellerton,2888,Residential,330000,"Andersson, Hemi",person,N,295.90
+BSC101757,80 Hill Lane,Mount Ivory,2889,Residential,514000,"Nguyen, Sophie",person,N,2107.68
+BSC101758,252 Church Place,Mount Ivory,2889,Residential,348000,"Kelly, Wei",person,Y,0.00
+BSC101759,128 Kurrajong Street,Kellerton,2888,Residential,251000,"Rossi, Margaret",person,Y,0.00
+BSC101760,75 Mill Avenue,Wattle Flat,2890,Residential,886000,"Haddad, Liam",person,Y,0.00
+BSC101761,138 Station Road,Kellerton,2888,Residential,516000,"Zhang, Wei",person,N,2194.38
+BSC101762,70 Market Avenue,Ardenvale,2891,Residential,278000,"Patel, Fatima",person,N,0.00
+BSC101763,210 Market Place,Kellerton,2888,Business,1678000,Fletcher Pastoral Co,organisation,N,0.00
+BSC101764,40 Park Drive,Wattle Flat,2890,Residential,419000,"Kelly, Hemi",person,N,0.00
+BSC101765,454 Church Drive,Kellerton,2888,Farmland,1567000,"Patel, Liam",person,N,2665.63
+BSC101766,471 Banksia Place,Wattle Flat,2890,Residential,800000,"Okafor, Priya",person,N,0.00
+BSC101767,192 Mill Drive,Ardenvale,2891,Residential,765000,"Singh, Aroha",person,N,0.00
+BSC101768,294 Hill Avenue,Wattle Flat,2890,Residential,293000,"Papadopoulos, Aroha",person,N,0.00
+BSC101769,237 Church Avenue,Barunga,2887,Residential,386000,"Zhang, Wei",person,N,0.00
+BSC101770,456 Kurrajong Lane,Kellerton,2888,Farmland,570000,Brown Enterprises,organisation,N,0.00
+BSC101771,474 Station Lane,Barunga,2887,Residential,905000,"Kelly, Aroha",person,N,0.00
+BSC101772,258 Mill Street,Cobbers Creek,2892,Residential,623000,"Romano, Chloe",person,Y,0.00
+BSC101773,192 Church Lane,Ardenvale,2891,Residential,258000,"Rossi, Fatima",person,N,0.00
+BSC101774,20 Forest Avenue,Ardenvale,2891,Residential,456000,"Andersson, Liam",person,N,2860.53
+BSC101775,240 Market Avenue,Barunga,2887,Mixed,1324000,"Rossi, David",person,N,2307.12
+BSC101776,43 Bridge Place,Wattle Flat,2890,Residential,386000,"Rossi, Fatima",person,Y,1111.57
+BSC101777,197 Church Street,Cobbers Creek,2892,Residential,263000,"Patel, Priya",person,N,0.00
+BSC101778,267 Kurrajong Place,Kellerton,2888,Residential,605000,"Papadopoulos, Sophie",person,N,3445.79
+BSC101779,231 Kurrajong Road,Wattle Flat,2890,Residential,708000,"Nguyen, Wei",person,N,0.00
+BSC101780,385 Banksia Road,Wattle Flat,2890,Residential,907000,"Kelly, James",person,N,1799.16
+BSC101781,399 Bridge Street,Kellerton,2888,Residential,889000,"Papadopoulos, Hemi",person,N,0.00
+BSC101782,480 Federation Road,Barunga,2887,Residential,655000,"Papadopoulos, Sam",person,N,4664.05
+BSC101783,290 Federation Avenue,Wattle Flat,2890,Residential,926000,"Singh, Hemi",person,Y,0.00
+BSC101784,307 Bridge Avenue,Cobbers Creek,2892,Business,1104000,Fletcher Pastoral Co,organisation,N,0.00
+BSC101785,115 Bridge Avenue,Ardenvale,2891,Residential,306000,"Andersson, Hemi",person,N,0.00
+BSC101786,184 Park Drive,Mount Ivory,2889,Residential,754000,"Rossi, Tom",person,N,0.00
+BSC101787,121 Mill Avenue,Ardenvale,2891,Farmland,2605000,"Haddad, Priya",person,N,0.00
+BSC101788,250 Bridge Place,Barunga,2887,Residential,584000,"Rossi, Chloe",person,N,0.00
+BSC101789,29 Church Road,Kellerton,2888,Residential,683000,"Okafor, James",person,N,1487.21
+BSC101790,474 Park Lane,Wattle Flat,2890,Residential,379000,"Romano, Grace",person,N,0.00
+BSC101791,100 Federation Drive,Kellerton,2888,Residential,762000,"Patel, Priya",person,N,0.00
+BSC101792,134 Hill Lane,Cobbers Creek,2892,Farmland,2826000,Andersson Nominees,organisation,N,0.00
+BSC101793,262 Hill Street,Kellerton,2888,Business,1364000,Brown Enterprises,organisation,N,0.00
+BSC101794,194 Federation Street,Cobbers Creek,2892,Residential,711000,"Zhang, James",person,Y,0.00
+BSC101795,122 Market Place,Cobbers Creek,2892,Residential,833000,"Nguyen, Chloe",person,N,1657.46
+BSC101796,144 Park Lane,Kellerton,2888,Farmland,2986000,Rossi Rural Pty Ltd,organisation,N,2711.94
+BSC101797,259 Station Street,Wattle Flat,2890,Mining,3957000,"Papadopoulos, Aroha",person,N,0.00
+BSC101798,108 Bridge Avenue,Kellerton,2888,Residential,343000,"Singh, Hemi",person,N,0.00
+BSC101799,399 Banksia Road,Mount Ivory,2889,Residential,472000,"Haddad, Ruby",person,Y,0.00
+BSC101800,171 Forest Road,Mount Ivory,2889,Residential,688000,"Fletcher, Wei",person,N,0.00
+BSC101801,80 Bridge Drive,Cobbers Creek,2892,Residential,213000,"Fletcher, Sam",person,N,0.00
+BSC101802,426 Market Avenue,Kellerton,2888,Residential,285000,"Rossi, Liam",person,N,0.00
+BSC101803,205 Forest Drive,Barunga,2887,Farmland,1113000,"Papadopoulos, Liam",person,N,0.00
+BSC101804,62 Mill Avenue,Cobbers Creek,2892,Residential,230000,"Papadopoulos, Chloe",person,N,0.00
+BSC101805,359 River Drive,Barunga,2887,Business,1480000,"Kelly, Aroha",person,N,0.00
+BSC101806,386 Banksia Street,Kellerton,2888,Residential,563000,"Kelly, Priya",person,N,0.00
+BSC101807,145 Mill Drive,Barunga,2887,Residential,789000,"Kowalski, Liam",person,N,0.00
+BSC101808,132 Park Avenue,Wattle Flat,2890,Residential,660000,"Kowalski, Fatima",person,N,0.00
+BSC101809,138 Church Street,Mount Ivory,2889,Residential,209000,"Kelly, Grace",person,N,0.00
+BSC101810,87 Park Road,Mount Ivory,2889,Residential,420000,"Romano, Fatima",person,N,0.00
+BSC101811,139 Station Avenue,Ardenvale,2891,Residential,705000,"Rossi, David",person,N,2123.72
+BSC101812,229 Banksia Lane,Wattle Flat,2890,Residential,324000,"Brown, David",person,Y,0.00
+BSC101813,338 Mill Place,Barunga,2887,Residential,760000,"Romano, Sophie",person,Y,0.00
+BSC101814,60 Church Road,Barunga,2887,Residential,210000,"Rossi, Wei",person,N,4517.85
+BSC101815,398 Banksia Place,Ardenvale,2891,Residential,456000,"Papadopoulos, Sam",person,N,0.00
+BSC101816,184 Kurrajong Road,Mount Ivory,2889,Residential,192000,"Okafor, Chloe",person,N,0.00
+BSC101817,346 Market Drive,Mount Ivory,2889,Business,447000,"Rossi, Grace",person,N,0.00
+BSC101818,337 River Place,Cobbers Creek,2892,Residential,796000,"Zhang, Tom",person,N,0.00
+BSC101819,160 Federation Street,Mount Ivory,2889,Residential,592000,"Rossi, Liam",person,N,0.00
+BSC101820,6 Mill Street,Barunga,2887,Residential,499000,"Nguyen, Priya",person,N,3902.49
+BSC101821,335 Park Drive,Cobbers Creek,2892,Residential,313000,"Patel, Chloe",person,N,3157.20
+BSC101822,88 Forest Lane,Mount Ivory,2889,Residential,488000,"Haddad, Fatima",person,N,4828.94
+BSC101823,406 Federation Road,Barunga,2887,Business,1516000,"Zhang, Grace",person,N,0.00
+BSC101824,373 Mill Drive,Mount Ivory,2889,Mixed,1066000,Kelly Pastoral Co,organisation,N,3581.81
+BSC101825,410 Forest Avenue,Wattle Flat,2890,Farmland,1764000,Papadopoulos Rural Pty Ltd,organisation,N,4878.70
+BSC101826,139 Park Lane,Wattle Flat,2890,Residential,473000,"Yilmaz, Tom",person,Y,0.00
+BSC101827,359 Hill Road,Barunga,2887,Farmland,826000,Kelly Investments,organisation,N,0.00
+BSC101828,236 Bridge Avenue,Wattle Flat,2890,Residential,837000,"Okafor, Wei",person,Y,0.00
+BSC101829,217 Bridge Avenue,Mount Ivory,2889,Residential,246000,"Fletcher, Liam",person,N,167.62
+BSC101830,236 Market Drive,Ardenvale,2891,Residential,932000,"Rossi, Sophie",person,Y,0.00
+BSC101831,168 Mill Place,Kellerton,2888,Residential,647000,"Fletcher, Fatima",person,Y,0.00
+BSC101832,312 River Drive,Kellerton,2888,Residential,824000,"Papadopoulos, Hemi",person,Y,0.00
+BSC101833,273 Bridge Place,Barunga,2887,Residential,838000,"Kelly, Wei",person,N,3435.26
+BSC101834,129 River Lane,Mount Ivory,2889,Farmland,1618000,"Brown, Margaret",person,N,0.00
+BSC101835,474 Park Drive,Wattle Flat,2890,Residential,187000,"Singh, Liam",person,N,3022.70
+BSC101836,430 Hill Drive,Ardenvale,2891,Residential,380000,"Brown, Ruby",person,Y,2529.03
+BSC101837,8 Federation Road,Cobbers Creek,2892,Business,1873000,"Kelly, Hemi",person,N,3586.65
+BSC101838,185 Federation Place,Cobbers Creek,2892,Residential,364000,"Zhang, James",person,N,4670.66
+BSC101839,363 Bridge Avenue,Kellerton,2888,Residential,528000,"Brown, Ruby",person,Y,2244.95
+BSC101840,380 Market Road,Cobbers Creek,2892,Residential,724000,"Yilmaz, Tom",person,N,0.00
+BSC101841,272 Market Avenue,Wattle Flat,2890,Farmland,2067000,"Zhang, David",person,N,0.00
+BSC101842,240 Church Road,Mount Ivory,2889,Mixed,559000,"Yilmaz, Tom",person,N,0.00
+BSC101843,207 Kurrajong Place,Cobbers Creek,2892,Residential,582000,"Zhang, David",person,N,0.00
+BSC101844,367 Forest Drive,Mount Ivory,2889,Residential,217000,"Nguyen, Liam",person,N,1095.13
+BSC101845,77 Station Road,Cobbers Creek,2892,Residential,188000,"Rossi, Chloe",person,N,4525.92
+BSC101846,58 Hill Avenue,Kellerton,2888,Residential,944000,"Singh, Hemi",person,N,0.00
+BSC101847,412 Federation Lane,Mount Ivory,2889,Residential,377000,"Nguyen, Fatima",person,N,0.00
+BSC101848,321 Mill Road,Barunga,2887,Farmland,1260000,"Yilmaz, Hemi",person,N,0.00
+BSC101849,134 Kurrajong Place,Kellerton,2888,Farmland,2841000,Zhang Pastoral Co,organisation,N,0.00
+BSC101850,241 Bridge Avenue,Wattle Flat,2890,Business,1922000,"Singh, Ruby",person,N,0.00
+BSC101851,266 Federation Avenue,Barunga,2887,Residential,349000,"Kowalski, Sophie",person,N,2681.54
+BSC101852,385 Banksia Avenue,Kellerton,2888,Residential,364000,"Romano, Aroha",person,N,0.00
+BSC101853,152 Church Lane,Kellerton,2888,Residential,571000,"Brown, Priya",person,N,0.00
+BSC101854,196 Hill Road,Cobbers Creek,2892,Mixed,449000,Andersson Property Group,organisation,N,0.00
+BSC101855,141 Station Road,Cobbers Creek,2892,Residential,190000,"Singh, Liam",person,N,0.00
+BSC101856,58 Bridge Drive,Wattle Flat,2890,Residential,723000,"Zhang, David",person,Y,0.00
+BSC101857,144 Forest Drive,Mount Ivory,2889,Residential,208000,"Nguyen, Grace",person,Y,0.00
+BSC101858,319 Federation Drive,Kellerton,2888,Residential,367000,"Okafor, Hemi",person,N,0.00
+BSC101859,201 River Drive,Kellerton,2888,Residential,872000,"Papadopoulos, James",person,N,0.00
+BSC101860,124 Forest Avenue,Barunga,2887,Business,484000,"Singh, Wei",person,N,0.00
+BSC101861,409 Bridge Avenue,Kellerton,2888,Farmland,540000,"Patel, James",person,N,0.00
+BSC101862,440 Bridge Road,Mount Ivory,2889,Farmland,782000,Singh Property Group,organisation,N,0.00
+BSC101863,137 River Street,Ardenvale,2891,Residential,887000,"Romano, Grace",person,N,0.00
+BSC101864,117 Forest Place,Wattle Flat,2890,Mixed,1032000,"Kelly, Chloe",person,N,0.00
+BSC101865,29 Kurrajong Place,Mount Ivory,2889,Farmland,629000,Yilmaz Investments,organisation,N,0.00
+BSC101866,186 River Street,Wattle Flat,2890,Residential,734000,"Nguyen, Hemi",person,Y,0.00
+BSC101867,54 Forest Street,Wattle Flat,2890,Residential,463000,"Singh, Margaret",person,N,0.00
+BSC101868,247 Market Road,Cobbers Creek,2892,Residential,183000,"Papadopoulos, Sam",person,N,0.00
+BSC101869,196 Banksia Street,Cobbers Creek,2892,Residential,836000,"Rossi, Sophie",person,N,2265.99
+BSC101870,305 Mill Road,Barunga,2887,Farmland,2283000,Andersson Property Group,organisation,N,0.00
+BSC101871,359 Station Street,Kellerton,2888,Residential,229000,"Andersson, Fatima",person,N,0.00
+BSC101872,158 Park Drive,Ardenvale,2891,Residential,214000,"Singh, Margaret",person,Y,0.00
+BSC101873,292 Banksia Street,Wattle Flat,2890,Residential,909000,"Patel, Sophie",person,N,0.00
+BSC101874,174 Bridge Lane,Ardenvale,2891,Farmland,1995000,Patel Pastoral Co,organisation,N,0.00
+BSC101875,68 Park Road,Kellerton,2888,Farmland,746000,"Rossi, Sam",person,N,2596.67
+BSC101876,330 Park Drive,Mount Ivory,2889,Residential,273000,"Patel, Sam",person,N,0.00
+BSC101877,427 Forest Lane,Kellerton,2888,Residential,601000,"Singh, Sophie",person,Y,0.00
+BSC101878,144 Church Place,Mount Ivory,2889,Business,1435000,Kowalski Holdings,organisation,N,0.00
+BSC101879,402 Mill Drive,Ardenvale,2891,Mixed,1078000,Okafor Enterprises,organisation,N,0.00
+BSC101880,429 Federation Place,Cobbers Creek,2892,Residential,331000,"Haddad, James",person,N,0.00
+BSC101881,123 Banksia Road,Barunga,2887,Residential,280000,"Haddad, Fatima",person,N,0.00
+BSC101882,260 Park Drive,Wattle Flat,2890,Residential,253000,"Haddad, Priya",person,Y,4317.69
+BSC101883,119 Mill Lane,Wattle Flat,2890,Residential,285000,"Kowalski, Liam",person,N,0.00
+BSC101884,4 Park Street,Wattle Flat,2890,Residential,286000,"Nguyen, Wei",person,N,0.00
+BSC101885,434 Station Road,Kellerton,2888,Residential,333000,"Romano, Sam",person,Y,0.00
+BSC101886,318 Park Street,Mount Ivory,2889,Residential,218000,"Kelly, Grace",person,N,0.00
+BSC101887,379 Church Drive,Kellerton,2888,Residential,642000,"Papadopoulos, James",person,N,0.00
+BSC101888,321 Banksia Drive,Barunga,2887,Farmland,914000,Papadopoulos Property Group,organisation,N,2304.42
+BSC101889,228 Banksia Drive,Mount Ivory,2889,Business,2118000,Zhang Investments,organisation,N,0.00
+BSC101890,64 Banksia Street,Mount Ivory,2889,Business,1500000,Okafor Pastoral Co,organisation,N,2973.79
+BSC101891,260 Kurrajong Place,Ardenvale,2891,Residential,482000,"Papadopoulos, Chloe",person,N,2617.90
+BSC101892,168 River Lane,Kellerton,2888,Residential,615000,"Yilmaz, Tom",person,N,2975.49
+BSC101893,209 Forest Avenue,Mount Ivory,2889,Residential,577000,"Zhang, Sophie",person,N,0.00
+BSC101894,420 Hill Avenue,Cobbers Creek,2892,Residential,871000,"Kowalski, Priya",person,N,0.00
+BSC101895,315 Market Avenue,Kellerton,2888,Residential,603000,"Kelly, Wei",person,N,0.00
+BSC101896,18 Banksia Drive,Kellerton,2888,Farmland,937000,Yilmaz Nominees,organisation,N,0.00
+BSC101897,446 Federation Drive,Wattle Flat,2890,Farmland,1126000,"Kelly, James",person,N,1147.76
+BSC101898,423 Federation Place,Kellerton,2888,Business,595000,"Nguyen, Aroha",person,N,0.00
+BSC101899,417 Banksia Lane,Wattle Flat,2890,Farmland,1188000,Fletcher Pastoral Co,organisation,N,0.00
+BSC101900,294 River Drive,Cobbers Creek,2892,Farmland,2269000,"Kowalski, James",person,N,4739.56
+BSC101901,231 Banksia Lane,Barunga,2887,Mixed,940000,Kelly Nominees,organisation,N,1162.88
+BSC101902,331 Federation Place,Barunga,2887,Residential,757000,"Brown, Wei",person,N,133.67
+BSC101903,92 Market Road,Wattle Flat,2890,Business,883000,Fletcher Property Group,organisation,N,0.00
+BSC101904,42 Market Road,Kellerton,2888,Residential,369000,"Singh, Fatima",person,N,0.00
+BSC101905,289 Hill Place,Kellerton,2888,Residential,209000,"Rossi, Aroha",person,N,0.00
+BSC101906,468 Bridge Avenue,Ardenvale,2891,Business,1283000,"Rossi, Sam",person,N,0.00
+BSC101907,414 Federation Lane,Wattle Flat,2890,Mixed,342000,Haddad Nominees,organisation,N,0.00
+BSC101908,475 Bridge Drive,Ardenvale,2891,Business,1934000,"Singh, Sophie",person,N,0.00
+BSC101909,170 Market Street,Ardenvale,2891,Residential,666000,"Patel, Tom",person,Y,0.00
+BSC101910,235 Banksia Street,Cobbers Creek,2892,Residential,280000,"Singh, Margaret",person,N,0.00
+BSC101911,56 Banksia Avenue,Cobbers Creek,2892,Residential,486000,"Patel, Aroha",person,N,0.00
+BSC101912,350 Forest Street,Cobbers Creek,2892,Residential,767000,"Rossi, Ruby",person,Y,0.00
+BSC101913,267 Mill Road,Cobbers Creek,2892,Farmland,778000,Andersson Investments,organisation,N,0.00
+BSC101914,459 Market Place,Cobbers Creek,2892,Residential,399000,"Andersson, Fatima",person,N,0.00
+BSC101915,197 Park Street,Barunga,2887,Residential,364000,"Nguyen, David",person,N,1277.15
+BSC101916,127 Park Road,Barunga,2887,Business,2255000,"Romano, Fatima",person,N,0.00
+BSC101917,240 Federation Street,Cobbers Creek,2892,Residential,368000,"Yilmaz, Wei",person,Y,0.00
+BSC101918,20 Hill Road,Cobbers Creek,2892,Mixed,329000,"Rossi, Sam",person,N,1026.62
+BSC101919,393 Hill Lane,Kellerton,2888,Residential,732000,"Andersson, Fatima",person,N,0.00
+BSC101920,7 Hill Street,Cobbers Creek,2892,Farmland,2543000,Singh Holdings,organisation,N,0.00
+BSC101921,37 Kurrajong Street,Mount Ivory,2889,Farmland,2181000,Romano Investments,organisation,N,0.00
+BSC101922,221 Station Place,Wattle Flat,2890,Residential,397000,"Rossi, Chloe",person,N,0.00
+BSC101923,322 Church Avenue,Ardenvale,2891,Residential,488000,"Haddad, Sam",person,N,1661.36
+BSC101924,334 Federation Drive,Kellerton,2888,Farmland,2935000,"Haddad, Tom",person,N,0.00
+BSC101925,423 Bridge Avenue,Ardenvale,2891,Residential,749000,"Zhang, Priya",person,N,0.00
+BSC101926,463 Banksia Street,Cobbers Creek,2892,Residential,601000,"Okafor, Ruby",person,Y,3038.92
+BSC101927,49 Park Drive,Mount Ivory,2889,Residential,917000,"Nguyen, Liam",person,Y,0.00
+BSC101928,260 Mill Place,Kellerton,2888,Residential,474000,"Nguyen, Margaret",person,N,0.00
+BSC101929,282 Bridge Drive,Mount Ivory,2889,Residential,573000,"Papadopoulos, Ruby",person,N,3682.91
+BSC101930,153 Mill Road,Wattle Flat,2890,Residential,915000,"Haddad, Aroha",person,N,0.00
+BSC101931,225 Church Street,Wattle Flat,2890,Residential,548000,"Papadopoulos, Priya",person,N,0.00
+BSC101932,478 Banksia Avenue,Cobbers Creek,2892,Residential,504000,"Singh, Ruby",person,N,4038.49
+BSC101933,367 River Drive,Barunga,2887,Mixed,1153000,Haddad Property Group,organisation,N,2743.60
+BSC101934,397 Hill Place,Ardenvale,2891,Residential,327000,"Haddad, Priya",person,N,4858.63
+BSC101935,48 River Street,Ardenvale,2891,Residential,542000,"Okafor, Sophie",person,N,2047.33
+BSC101936,389 Park Street,Ardenvale,2891,Farmland,1484000,"Okafor, Wei",person,N,4443.25
+BSC101937,425 Mill Road,Barunga,2887,Residential,372000,"Singh, James",person,N,0.00
+BSC101938,313 Federation Avenue,Cobbers Creek,2892,Residential,260000,"Zhang, Hemi",person,N,0.00
+BSC101939,436 Market Street,Kellerton,2888,Residential,551000,"Kelly, Fatima",person,N,2084.08
+BSC101940,457 Market Place,Kellerton,2888,Residential,630000,"Kowalski, David",person,N,0.00
+BSC101941,221 Hill Place,Cobbers Creek,2892,Residential,573000,"Papadopoulos, Sophie",person,N,0.00
+BSC101942,310 Federation Lane,Barunga,2887,Mining,4171000,"Haddad, Ruby",person,N,2774.00
+BSC101943,196 Park Road,Wattle Flat,2890,Residential,462000,"Okafor, Aroha",person,N,1438.27
+BSC101944,307 River Avenue,Ardenvale,2891,Residential,885000,"Singh, Priya",person,N,0.00
+BSC101945,53 Federation Street,Barunga,2887,Business,1528000,Yilmaz Enterprises,organisation,N,0.00
+BSC101946,1 Federation Street,Mount Ivory,2889,Residential,544000,"Yilmaz, Aroha",person,N,0.00
+BSC101947,380 Federation Place,Ardenvale,2891,Residential,882000,"Patel, Aroha",person,N,1218.52
+BSC101948,102 Kurrajong Street,Ardenvale,2891,Residential,610000,"Fletcher, Grace",person,N,0.00
+BSC101949,9 Hill Street,Kellerton,2888,Business,316000,"Haddad, Wei",person,N,0.00
+BSC101950,291 Kurrajong Lane,Kellerton,2888,Residential,458000,"Andersson, Ruby",person,Y,4003.41
+BSC101951,158 Church Avenue,Barunga,2887,Business,1592000,"Zhang, David",person,N,0.00
+BSC101952,372 Station Place,Kellerton,2888,Residential,472000,"Romano, Sam",person,N,0.00
+BSC101953,160 Federation Street,Cobbers Creek,2892,Residential,410000,"Okafor, Tom",person,N,0.00
+BSC101954,289 Market Street,Mount Ivory,2889,Residential,643000,"Rossi, Aroha",person,N,3159.73
+BSC101955,296 Banksia Drive,Ardenvale,2891,Residential,262000,"Haddad, Wei",person,N,3946.39
+BSC101956,27 Kurrajong Avenue,Ardenvale,2891,Residential,318000,"Romano, Priya",person,N,0.00
+BSC101957,135 Mill Place,Barunga,2887,Business,766000,Zhang Investments,organisation,N,0.00
+BSC101958,374 Forest Road,Wattle Flat,2890,Business,1767000,Fletcher Property Group,organisation,N,0.00
+BSC101959,369 River Road,Kellerton,2888,Residential,216000,"Okafor, David",person,N,0.00
+BSC101960,202 Station Street,Cobbers Creek,2892,Farmland,2232000,"Brown, Hemi",person,N,3783.27
+BSC101961,374 Station Lane,Barunga,2887,Mixed,739000,"Zhang, Hemi",person,N,341.94
+BSC101962,307 Forest Street,Ardenvale,2891,Residential,251000,"Romano, Liam",person,N,1634.57
+BSC101963,143 Federation Lane,Barunga,2887,Residential,188000,"Fletcher, Priya",person,N,0.00
+BSC101964,360 Church Drive,Cobbers Creek,2892,Farmland,3047000,Papadopoulos Rural Pty Ltd,organisation,N,0.00
+BSC101965,394 Market Lane,Kellerton,2888,Residential,768000,"Romano, Priya",person,N,1629.28
+BSC101966,238 Forest Street,Cobbers Creek,2892,Business,1329000,"Zhang, Grace",person,N,0.00
+BSC101967,72 Market Drive,Wattle Flat,2890,Farmland,698000,Patel Nominees,organisation,N,0.00
+BSC101968,69 Station Drive,Ardenvale,2891,Residential,689000,"Brown, Sophie",person,N,0.00
+BSC101969,13 Hill Street,Barunga,2887,Business,1955000,"Brown, Hemi",person,N,0.00
+BSC101970,234 Banksia Drive,Wattle Flat,2890,Residential,633000,"Rossi, David",person,N,0.00
+BSC101971,227 Church Lane,Barunga,2887,Residential,453000,"Nguyen, Chloe",person,N,2020.44
+BSC101972,470 Bridge Place,Mount Ivory,2889,Mining,2002000,Andersson Rural Pty Ltd,organisation,N,833.06
+BSC101973,123 Bridge Lane,Ardenvale,2891,Farmland,2317000,"Fletcher, James",person,N,0.00
+BSC101974,256 Kurrajong Avenue,Barunga,2887,Residential,202000,"Andersson, Ruby",person,Y,0.00
+BSC101975,467 Hill Street,Wattle Flat,2890,Residential,924000,"Patel, Aroha",person,N,929.23
+BSC101976,284 Kurrajong Street,Mount Ivory,2889,Farmland,1314000,"Yilmaz, James",person,N,0.00
+BSC101977,234 Bridge Avenue,Barunga,2887,Business,682000,Nguyen Nominees,organisation,N,0.00
+BSC101978,380 Station Road,Mount Ivory,2889,Residential,490000,"Papadopoulos, James",person,N,0.00
+BSC101979,319 Bridge Lane,Kellerton,2888,Residential,767000,"Kowalski, Ruby",person,Y,3614.75
+BSC101980,431 Federation Road,Ardenvale,2891,Residential,793000,"Brown, David",person,N,0.00
+BSC101981,245 Forest Drive,Cobbers Creek,2892,Residential,516000,"Fletcher, Tom",person,N,0.00
+BSC101982,346 Federation Road,Wattle Flat,2890,Residential,241000,"Papadopoulos, Aroha",person,N,586.10
+BSC101983,19 Station Street,Kellerton,2888,Residential,379000,"Okafor, Tom",person,N,0.00
+BSC101984,93 Banksia Lane,Cobbers Creek,2892,Farmland,1616000,Zhang Nominees,organisation,N,3812.57
+BSC101985,69 Station Avenue,Cobbers Creek,2892,Residential,902000,"Zhang, David",person,N,0.00
+BSC101986,221 Church Place,Barunga,2887,Farmland,1928000,"Andersson, Grace",person,N,0.00
+BSC101987,89 Mill Lane,Cobbers Creek,2892,Residential,622000,"Zhang, Fatima",person,N,0.00
+BSC101988,81 Church Street,Wattle Flat,2890,Residential,770000,"Kowalski, Priya",person,N,1755.51
+BSC101989,61 Hill Lane,Ardenvale,2891,Residential,657000,"Papadopoulos, Hemi",person,N,0.00
+BSC101990,146 Park Lane,Mount Ivory,2889,Business,1508000,"Rossi, Chloe",person,N,3094.87
+BSC101991,445 Station Place,Kellerton,2888,Residential,450000,"Fletcher, Sophie",person,Y,0.00
+BSC101992,98 Market Place,Barunga,2887,Residential,939000,"Kowalski, Priya",person,N,0.00
+BSC101993,236 Federation Road,Cobbers Creek,2892,Mixed,696000,"Kelly, Grace",person,N,0.00
+BSC101994,306 Mill Road,Kellerton,2888,Residential,733000,"Okafor, Aroha",person,N,4648.20
+BSC101995,331 Station Drive,Cobbers Creek,2892,Business,989000,Zhang Property Group,organisation,N,0.00
+BSC101996,29 Church Drive,Cobbers Creek,2892,Residential,863000,"Kowalski, Liam",person,N,0.00
+BSC101997,466 Banksia Road,Kellerton,2888,Residential,262000,"Zhang, Wei",person,Y,2795.36
+BSC101998,27 Market Road,Mount Ivory,2889,Residential,710000,"Fletcher, Sam",person,Y,4663.98
+BSC101999,283 River Drive,Mount Ivory,2889,Business,1884000,Singh Pastoral Co,organisation,N,0.00
+BSC102000,341 Hill Street,Barunga,2887,Farmland,2241000,"Romano, Aroha",person,N,0.00

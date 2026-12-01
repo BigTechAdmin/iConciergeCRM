@@ -1,0 +1,2222 @@
+{
+"lang": "pt",
+"note": "Translations that come with the release (build 58): the menus, tabs and common buttons. The council's own translations come first; Administration, Languages, Export translations makes a file in this shape.",
+"entries": [
+{
+"source": "+ Add a new customer",
+"translation": "+ Adicionar um novo cliente"
+},
+{
+"source": "+ Link an existing document",
+"translation": "+ Vincular um documento existente"
+},
+{
+"source": "API Clients & Webhooks",
+"translation": "Clientes de API e webhooks"
+},
+{
+"source": "Accounts",
+"translation": "Contas"
+},
+{
+"source": "Accounts Payable",
+"translation": "Contas a pagar"
+},
+{
+"source": "Accounts Receivable",
+"translation": "Contas a receber"
+},
+{
+"source": "Actions",
+"translation": "Ações"
+},
+{
+"source": "Actions Arising",
+"translation": "Ações decorrentes"
+},
+{
+"source": "Add",
+"translation": "Adicionar"
+},
+{
+"source": "Address",
+"translation": "Endereço"
+},
+{
+"source": "Address Types",
+"translation": "Tipos de endereço"
+},
+{
+"source": "Address Verification",
+"translation": "Verificação de endereço"
+},
+{
+"source": "Administration",
+"translation": "Administração"
+},
+{
+"source": "Aged Creditors",
+"translation": "Antiguidade de credores"
+},
+{
+"source": "Aged Debtors",
+"translation": "Antiguidade de devedores"
+},
+{
+"source": "Agency Claims",
+"translation": "Reclamações de agências"
+},
+{
+"source": "Agency Schedules",
+"translation": "Tabelas de agências"
+},
+{
+"source": "Airport Movements",
+"translation": "Movimentos do aeroporto"
+},
+{
+"source": "All Integrations",
+"translation": "Todas as integrações"
+},
+{
+"source": "All Records",
+"translation": "Todos os registos"
+},
+{
+"source": "Amount",
+"translation": "Valor"
+},
+{
+"source": "Animal Dashboard",
+"translation": "Painel de animais"
+},
+{
+"source": "Animal Register",
+"translation": "Registo de animais"
+},
+{
+"source": "Animal Settings",
+"translation": "Definições de animais"
+},
+{
+"source": "Annual Parameters",
+"translation": "Parâmetros anuais"
+},
+{
+"source": "Annual Report Figures",
+"translation": "Números do relatório anual"
+},
+{
+"source": "Annual Return",
+"translation": "Declaração anual"
+},
+{
+"source": "Annual Statement",
+"translation": "Extrato anual"
+},
+{
+"source": "Apply Receipts",
+"translation": "Aplicar recibos"
+},
+{
+"source": "Appointments",
+"translation": "Marcações"
+},
+{
+"source": "Approvals",
+"translation": "Aprovações"
+},
+{
+"source": "Approvals Inbox",
+"translation": "Aprovações pendentes"
+},
+{
+"source": "Archive & Cleanse",
+"translation": "Arquivar e limpar"
+},
+{
+"source": "Arrangements",
+"translation": "Acordos de pagamento"
+},
+{
+"source": "Arrears & Recovery",
+"translation": "Atrasos e cobrança"
+},
+{
+"source": "Articles",
+"translation": "Artigos"
+},
+{
+"source": "Asset",
+"translation": "Ativo"
+},
+{
+"source": "Asset Classes",
+"translation": "Classes de ativos"
+},
+{
+"source": "Asset Management Plans",
+"translation": "Planos de gestão de ativos"
+},
+{
+"source": "Asset Register",
+"translation": "Registo de ativos"
+},
+{
+"source": "Asset Reports",
+"translation": "Relatórios de ativos"
+},
+{
+"source": "Assets",
+"translation": "Ativos"
+},
+{
+"source": "Assisted Bin Services",
+"translation": "Recolha assistida de contentores"
+},
+{
+"source": "Attacks & Nuisance",
+"translation": "Ataques e incómodos"
+},
+{
+"source": "Attractive Items",
+"translation": "Artigos de valor"
+},
+{
+"source": "Audit Trail",
+"translation": "Registo de auditoria"
+},
+{
+"source": "Back",
+"translation": "Voltar"
+},
+{
+"source": "Backups",
+"translation": "Cópias de segurança"
+},
+{
+"source": "Ball Accounts",
+"translation": "Contas de bolas"
+},
+{
+"source": "Banking Reconciliation",
+"translation": "Reconciliação bancária"
+},
+{
+"source": "Bay Board",
+"translation": "Quadro de posições"
+},
+{
+"source": "Bays",
+"translation": "Posições"
+},
+{
+"source": "Billing Runs",
+"translation": "Ciclos de faturação"
+},
+{
+"source": "Bills",
+"translation": "Faturas"
+},
+{
+"source": "Bills Awaiting Approval",
+"translation": "Faturas a aguardar aprovação"
+},
+{
+"source": "Bin Service Requests",
+"translation": "Pedidos de serviço de contentores"
+},
+{
+"source": "Bond Refund Claims",
+"translation": "Pedidos de devolução de caução"
+},
+{
+"source": "Bonded Liquor Store",
+"translation": "Entreposto aduaneiro de bebidas"
+},
+{
+"source": "Book a Room",
+"translation": "Reservar uma sala"
+},
+{
+"source": "Booking Calendar",
+"translation": "Calendário de reservas"
+},
+{
+"source": "Booking Types",
+"translation": "Tipos de reserva"
+},
+{
+"source": "Bookings",
+"translation": "Reservas"
+},
+{
+"source": "Bookings Calendar",
+"translation": "Calendário de reservas"
+},
+{
+"source": "Breakdown by Field or Venue",
+"translation": "Discriminação por campo ou espaço"
+},
+{
+"source": "Browse Venues & Fields",
+"translation": "Procurar espaços e campos"
+},
+{
+"source": "Budget Availability",
+"translation": "Disponibilidade orçamental"
+},
+{
+"source": "Budget Position",
+"translation": "Situação orçamental"
+},
+{
+"source": "Building & Planning",
+"translation": "Construção e urbanismo"
+},
+{
+"source": "Business Continuity",
+"translation": "Continuidade do negócio"
+},
+{
+"source": "Business Names",
+"translation": "Nomes comerciais"
+},
+{
+"source": "Cancel",
+"translation": "Cancelar"
+},
+{
+"source": "Capital Job Costs to WIP",
+"translation": "Custos de obras de investimento em curso"
+},
+{
+"source": "Capture and Import",
+"translation": "Recolha e importação"
+},
+{
+"source": "Card Approvals",
+"translation": "Aprovações de cartão"
+},
+{
+"source": "Card Reports",
+"translation": "Relatórios de cartão"
+},
+{
+"source": "Card Statements and Cards",
+"translation": "Extratos e cartões"
+},
+{
+"source": "Cashier",
+"translation": "Caixa"
+},
+{
+"source": "Catalogue",
+"translation": "Catálogo"
+},
+{
+"source": "Categories",
+"translation": "Categorias"
+},
+{
+"source": "Cemeteries and Sections",
+"translation": "Cemitérios e secções"
+},
+{
+"source": "Cemetery",
+"translation": "Cemitério"
+},
+{
+"source": "Certificate Orders",
+"translation": "Pedidos de certidões"
+},
+{
+"source": "Certificate Register",
+"translation": "Registo de certidões"
+},
+{
+"source": "Certificates",
+"translation": "Certidões"
+},
+{
+"source": "Change the chosen",
+"translation": "Alterar os selecionados"
+},
+{
+"source": "Charges",
+"translation": "Encargos"
+},
+{
+"source": "Chart",
+"translation": "Organograma"
+},
+{
+"source": "Chase Register",
+"translation": "Registo de insistências"
+},
+{
+"source": "Check a Registration",
+"translation": "Verificar um registo"
+},
+{
+"source": "Check and save",
+"translation": "Verificar e guardar"
+},
+{
+"source": "Claims Against Council",
+"translation": "Reclamações contra o município"
+},
+{
+"source": "Close",
+"translation": "Fechar"
+},
+{
+"source": "Closures",
+"translation": "Encerramentos"
+},
+{
+"source": "Closures & Changes",
+"translation": "Encerramentos e alterações"
+},
+{
+"source": "Coaching",
+"translation": "Treino"
+},
+{
+"source": "Codes & Job Types",
+"translation": "Códigos e tipos de trabalho"
+},
+{
+"source": "Coding Rules",
+"translation": "Regras de codificação"
+},
+{
+"source": "Collection Slots",
+"translation": "Horários de recolha"
+},
+{
+"source": "Collection Zones",
+"translation": "Zonas de recolha"
+},
+{
+"source": "Collections Settings",
+"translation": "Definições de cobrança"
+},
+{
+"source": "Columns",
+"translation": "Colunas"
+},
+{
+"source": "Committees",
+"translation": "Comissões"
+},
+{
+"source": "Community Engagement",
+"translation": "Participação comunitária"
+},
+{
+"source": "Companion Animals",
+"translation": "Animais de companhia"
+},
+{
+"source": "Compliance Cases",
+"translation": "Processos de conformidade"
+},
+{
+"source": "Configuration",
+"translation": "Configuração"
+},
+{
+"source": "Configuration Promotion",
+"translation": "Promoção da configuração"
+},
+{
+"source": "Configure Fields",
+"translation": "Configurar campos"
+},
+{
+"source": "Consultations",
+"translation": "Consultas públicas"
+},
+{
+"source": "Consumption Alerts",
+"translation": "Alertas de consumo"
+},
+{
+"source": "Contacts",
+"translation": "Contactos"
+},
+{
+"source": "Continuity",
+"translation": "Continuidade"
+},
+{
+"source": "Contract KPIs",
+"translation": "Indicadores de contratos"
+},
+{
+"source": "Contract Management",
+"translation": "Gestão de contratos"
+},
+{
+"source": "Contract Management Settings",
+"translation": "Definições de gestão de contratos"
+},
+{
+"source": "Contract Types and Checklists",
+"translation": "Tipos de contrato e listas de verificação"
+},
+{
+"source": "Contractor Compliance",
+"translation": "Conformidade de empreiteiros"
+},
+{
+"source": "Contractor Performance",
+"translation": "Desempenho de empreiteiros"
+},
+{
+"source": "Contracts Register",
+"translation": "Registo de contratos"
+},
+{
+"source": "Contribution Plans",
+"translation": "Planos de contribuições"
+},
+{
+"source": "Contributions Dashboard",
+"translation": "Painel de contribuições"
+},
+{
+"source": "Contributions Register",
+"translation": "Registo de contribuições"
+},
+{
+"source": "Contributions Settings",
+"translation": "Definições de contribuições"
+},
+{
+"source": "Cost Allocation",
+"translation": "Imputação de custos"
+},
+{
+"source": "Cost by Request and Officer",
+"translation": "Custo por pedido e funcionário"
+},
+{
+"source": "Council Details",
+"translation": "Dados do município"
+},
+{
+"source": "Council Enterprises",
+"translation": "Empresas municipais"
+},
+{
+"source": "Council Identity",
+"translation": "Identidade do município"
+},
+{
+"source": "Council Meetings",
+"translation": "Reuniões da câmara"
+},
+{
+"source": "Councillor Requests",
+"translation": "Pedidos de vereadores"
+},
+{
+"source": "Create Customer",
+"translation": "Criar cliente"
+},
+{
+"source": "Credit Notes",
+"translation": "Notas de crédito"
+},
+{
+"source": "Creditor Reports",
+"translation": "Relatórios de credores"
+},
+{
+"source": "Creditors",
+"translation": "Credores"
+},
+{
+"source": "Customer",
+"translation": "Cliente"
+},
+{
+"source": "Customers",
+"translation": "Clientes"
+},
+{
+"source": "Dangerous Dog Declarations",
+"translation": "Declarações de cão perigoso"
+},
+{
+"source": "Dashboard",
+"translation": "Painel"
+},
+{
+"source": "Date",
+"translation": "Data"
+},
+{
+"source": "Debtor Reports",
+"translation": "Relatórios de devedores"
+},
+{
+"source": "Debtor Rules on Bookings",
+"translation": "Regras de devedores nas reservas"
+},
+{
+"source": "Debtors",
+"translation": "Devedores"
+},
+{
+"source": "Delegation Check",
+"translation": "Verificação de delegações"
+},
+{
+"source": "Delete",
+"translation": "Eliminar"
+},
+{
+"source": "Delete the chosen",
+"translation": "Excluir os selecionados"
+},
+{
+"source": "Depreciation Run",
+"translation": "Cálculo de amortizações"
+},
+{
+"source": "Description",
+"translation": "Descrição"
+},
+{
+"source": "Details",
+"translation": "Detalhes"
+},
+{
+"source": "Deterioration Modelling",
+"translation": "Modelação da degradação"
+},
+{
+"source": "Developer Contributions",
+"translation": "Contribuições de promotores"
+},
+{
+"source": "Devices",
+"translation": "Dispositivos"
+},
+{
+"source": "Direct Debit Plans",
+"translation": "Planos de débito direto"
+},
+{
+"source": "Disposal & Holds",
+"translation": "Eliminação e retenção"
+},
+{
+"source": "Disposal Authorities",
+"translation": "Autorizações de eliminação"
+},
+{
+"source": "Disposals",
+"translation": "Alienações"
+},
+{
+"source": "Document Templates",
+"translation": "Modelos de documentos"
+},
+{
+"source": "Documents to Sign",
+"translation": "Documentos para assinar"
+},
+{
+"source": "Download",
+"translation": "Transferir"
+},
+{
+"source": "Driver Licences",
+"translation": "Cartas de condução"
+},
+{
+"source": "Driving Range",
+"translation": "Campo de treino de golfe"
+},
+{
+"source": "Due for Renewal",
+"translation": "A renovar"
+},
+{
+"source": "Dunning",
+"translation": "Avisos de cobrança"
+},
+{
+"source": "Duplicate Detection",
+"translation": "Deteção de duplicados"
+},
+{
+"source": "EDRMS Drop Folder",
+"translation": "Pasta de entrada da gestão documental"
+},
+{
+"source": "Edit",
+"translation": "Editar"
+},
+{
+"source": "Edit details",
+"translation": "Editar detalhes"
+},
+{
+"source": "Edit units",
+"translation": "Editar unidades"
+},
+{
+"source": "Elected Members",
+"translation": "Eleitos"
+},
+{
+"source": "Elections",
+"translation": "Eleições"
+},
+{
+"source": "Email",
+"translation": "E-mail"
+},
+{
+"source": "Employees",
+"translation": "Funcionários"
+},
+{
+"source": "Encryption & Storage",
+"translation": "Encriptação e armazenamento"
+},
+{
+"source": "Enterprise Operations",
+"translation": "Operações das empresas"
+},
+{
+"source": "Enterprise Price Lists",
+"translation": "Tabelas de preços das empresas"
+},
+{
+"source": "Enterprise Rates",
+"translation": "Tarifas das empresas"
+},
+{
+"source": "Erasure Requests",
+"translation": "Pedidos de apagamento"
+},
+{
+"source": "Establishment",
+"translation": "Quadro de pessoal"
+},
+{
+"source": "Event Search",
+"translation": "Pesquisa de eventos"
+},
+{
+"source": "Event Types",
+"translation": "Tipos de evento"
+},
+{
+"source": "Events Calendar",
+"translation": "Calendário de eventos"
+},
+{
+"source": "Events, Proposals & Orders",
+"translation": "Eventos, propostas e encomendas"
+},
+{
+"source": "Every cashier",
+"translation": "Todos os caixas"
+},
+{
+"source": "Expense Claims",
+"translation": "Pedidos de reembolso de despesas"
+},
+{
+"source": "Export",
+"translation": "Exportar"
+},
+{
+"source": "Export Requests",
+"translation": "Pedidos de exportação"
+},
+{
+"source": "Export for EDRMS",
+"translation": "Exportar para a gestão documental"
+},
+{
+"source": "Facility Types",
+"translation": "Tipos de instalação"
+},
+{
+"source": "Fee Categories",
+"translation": "Categorias de taxas"
+},
+{
+"source": "Fee Modules",
+"translation": "Módulos de taxas"
+},
+{
+"source": "Fee Schedules",
+"translation": "Tabelas de taxas"
+},
+{
+"source": "Fee Structures",
+"translation": "Estruturas de taxas"
+},
+{
+"source": "Fees",
+"translation": "Taxas"
+},
+{
+"source": "Fees & Charges",
+"translation": "Taxas e encargos"
+},
+{
+"source": "Field Captures",
+"translation": "Recolhas no terreno"
+},
+{
+"source": "Field Inspections",
+"translation": "Inspeções no terreno"
+},
+{
+"source": "Field Records",
+"translation": "Registos de terreno"
+},
+{
+"source": "Field Work",
+"translation": "Trabalho de campo"
+},
+{
+"source": "Financials",
+"translation": "Finanças"
+},
+{
+"source": "Fire Safety Register",
+"translation": "Registo de segurança contra incêndios"
+},
+{
+"source": "Fleet Performance",
+"translation": "Desempenho da frota"
+},
+{
+"source": "Fleet Reports",
+"translation": "Relatórios da frota"
+},
+{
+"source": "Food & Health Inspections",
+"translation": "Inspeções alimentares e sanitárias"
+},
+{
+"source": "Form Builder",
+"translation": "Criador de formulários"
+},
+{
+"source": "Forms",
+"translation": "Formulários"
+},
+{
+"source": "Fuel",
+"translation": "Combustível"
+},
+{
+"source": "Fuel Imports",
+"translation": "Importações de combustível"
+},
+{
+"source": "Fuel Tax Credits",
+"translation": "Créditos de imposto sobre combustíveis"
+},
+{
+"source": "Future Collections",
+"translation": "Próximas recolhas"
+},
+{
+"source": "General Ledger",
+"translation": "Razão geral"
+},
+{
+"source": "Grant Applications",
+"translation": "Candidaturas a subsídios"
+},
+{
+"source": "Grant Assessment",
+"translation": "Avaliação de subsídio"
+},
+{
+"source": "Grant Assessments",
+"translation": "Avaliações de subsídios"
+},
+{
+"source": "Grant Funding",
+"translation": "Financiamento por subsídio"
+},
+{
+"source": "Grant Rounds",
+"translation": "Rondas de subsídios"
+},
+{
+"source": "Groups & Eligibility Codes",
+"translation": "Grupos e códigos de elegibilidade"
+},
+{
+"source": "Guided steps",
+"translation": "Passos guiados"
+},
+{
+"source": "HR Forms",
+"translation": "Formulários de RH"
+},
+{
+"source": "Health Dashboard",
+"translation": "Painel de saúde"
+},
+{
+"source": "Help",
+"translation": "Ajuda"
+},
+{
+"source": "High-density view (most on screen)",
+"translation": "Vista de alta densidade (mais no ecrã)"
+},
+{
+"source": "Hire Terms, Pricing & Resources",
+"translation": "Condições de aluguer, preços e recursos"
+},
+{
+"source": "Home",
+"translation": "Início"
+},
+{
+"source": "Households",
+"translation": "Agregados familiares"
+},
+{
+"source": "IT Help",
+"translation": "Apoio informático"
+},
+{
+"source": "IT Service Management",
+"translation": "Gestão de serviços de TI"
+},
+{
+"source": "Identity Checks",
+"translation": "Verificações de identidade"
+},
+{
+"source": "Import",
+"translation": "Importar"
+},
+{
+"source": "Import / Export",
+"translation": "Importar / exportar"
+},
+{
+"source": "Import Titles",
+"translation": "Importar títulos"
+},
+{
+"source": "In the Field",
+"translation": "No terreno"
+},
+{
+"source": "Incomplete Hours or Fees",
+"translation": "Horas ou taxas incompletas"
+},
+{
+"source": "Information Management",
+"translation": "Gestão da informação"
+},
+{
+"source": "Infringement Dashboard",
+"translation": "Painel de infrações"
+},
+{
+"source": "Infringement Settings",
+"translation": "Definições de infrações"
+},
+{
+"source": "Infringements",
+"translation": "Infrações"
+},
+{
+"source": "Integrated Planning & Reporting",
+"translation": "Planeamento e relatórios integrados"
+},
+{
+"source": "Integrations",
+"translation": "Integrações"
+},
+{
+"source": "Interest Register",
+"translation": "Registo de interesses"
+},
+{
+"source": "Interest Run",
+"translation": "Cálculo de juros"
+},
+{
+"source": "Interments",
+"translation": "Inumações"
+},
+{
+"source": "Internal Rooms",
+"translation": "Salas internas"
+},
+{
+"source": "Invoice Capture Queue",
+"translation": "Fila de registo de faturas"
+},
+{
+"source": "Invoice Groups and Templates",
+"translation": "Grupos e modelos de faturas"
+},
+{
+"source": "Invoice Queries",
+"translation": "Questões sobre faturas"
+},
+{
+"source": "Invoices",
+"translation": "Faturas"
+},
+{
+"source": "Issue a Certificate",
+"translation": "Emitir uma certidão"
+},
+{
+"source": "Issues and Returns",
+"translation": "Saídas e devoluções"
+},
+{
+"source": "Job Costing",
+"translation": "Custeio de trabalhos"
+},
+{
+"source": "Job Costing Settings",
+"translation": "Definições de custeio de trabalhos"
+},
+{
+"source": "Jobs & Work Orders",
+"translation": "Trabalhos e ordens de serviço"
+},
+{
+"source": "Kerbside Collections",
+"translation": "Recolhas à porta"
+},
+{
+"source": "Knowledge Base",
+"translation": "Base de conhecimento"
+},
+{
+"source": "Labour and Plant Costs",
+"translation": "Custos de mão de obra e equipamento"
+},
+{
+"source": "Land Dealings",
+"translation": "Transações de terrenos"
+},
+{
+"source": "Land Parcels",
+"translation": "Parcelas"
+},
+{
+"source": "Land Title Fees",
+"translation": "Taxas de registo predial"
+},
+{
+"source": "Land Titles Register",
+"translation": "Registo predial"
+},
+{
+"source": "Language",
+"translation": "Idioma"
+},
+{
+"source": "Languages",
+"translation": "Idiomas"
+},
+{
+"source": "Last",
+"translation": "Última"
+},
+{
+"source": "Leases and Licences",
+"translation": "Arrendamentos e licenças"
+},
+{
+"source": "Leave",
+"translation": "Férias e ausências"
+},
+{
+"source": "Legacy Archive",
+"translation": "Arquivo antigo"
+},
+{
+"source": "Legal Documents",
+"translation": "Documentos jurídicos"
+},
+{
+"source": "Lessons Learned",
+"translation": "Lições aprendidas"
+},
+{
+"source": "Level names",
+"translation": "Nomes dos níveis"
+},
+{
+"source": "Levels of Service",
+"translation": "Níveis de serviço"
+},
+{
+"source": "Library Loans & Membership",
+"translation": "Empréstimos e sócios da biblioteca"
+},
+{
+"source": "Licensing Fees",
+"translation": "Taxas de licenciamento"
+},
+{
+"source": "Lighterage",
+"translation": "Alijamento"
+},
+{
+"source": "Linked documents",
+"translation": "Documentos vinculados"
+},
+{
+"source": "Liquor Licences",
+"translation": "Licenças de bebidas alcoólicas"
+},
+{
+"source": "Live Runs",
+"translation": "Ciclos em curso"
+},
+{
+"source": "Loading…",
+"translation": "A carregar…"
+},
+{
+"source": "Location defaults",
+"translation": "Localização padrão"
+},
+{
+"source": "Mail-out Settings",
+"translation": "Definições de envios"
+},
+{
+"source": "Mail-outs & SMS",
+"translation": "Envios e SMS"
+},
+{
+"source": "Maps, GIS, SMS & Microsoft 365",
+"translation": "Mapas, SIG, SMS e Microsoft 365"
+},
+{
+"source": "Mark in use",
+"translation": "Marcar como em uso"
+},
+{
+"source": "Mark not in use",
+"translation": "Marcar como fora de uso"
+},
+{
+"source": "Master Venues & Fields",
+"translation": "Espaços e campos principais"
+},
+{
+"source": "Match Invoices",
+"translation": "Conferir faturas"
+},
+{
+"source": "Meetings & Agendas",
+"translation": "Reuniões e ordens de trabalhos"
+},
+{
+"source": "Memorials",
+"translation": "Memoriais"
+},
+{
+"source": "Menu Layout",
+"translation": "Disposição do menu"
+},
+{
+"source": "Merge Customers",
+"translation": "Fundir clientes"
+},
+{
+"source": "Milestones and Reviews",
+"translation": "Marcos e revisões"
+},
+{
+"source": "Moderation",
+"translation": "Moderação"
+},
+{
+"source": "Modules",
+"translation": "Módulos"
+},
+{
+"source": "My Account",
+"translation": "A minha conta"
+},
+{
+"source": "My Export Requests",
+"translation": "Os meus pedidos de exportação"
+},
+{
+"source": "My Favourites",
+"translation": "Os meus favoritos"
+},
+{
+"source": "My Forms & Leave",
+"translation": "Os meus formulários e férias"
+},
+{
+"source": "My Jobs",
+"translation": "Os meus trabalhos"
+},
+{
+"source": "My Payslips",
+"translation": "Os meus recibos de vencimento"
+},
+{
+"source": "My Purchasing Card",
+"translation": "O meu cartão de compras"
+},
+{
+"source": "My Reviews",
+"translation": "As minhas avaliações"
+},
+{
+"source": "My Roster",
+"translation": "A minha escala"
+},
+{
+"source": "My Timesheets",
+"translation": "As minhas folhas de horas"
+},
+{
+"source": "Name",
+"translation": "Nome"
+},
+{
+"source": "Nature Strip Help",
+"translation": "Ajuda sobre a faixa verde"
+},
+{
+"source": "Navigation",
+"translation": "Navegação"
+},
+{
+"source": "Needs Attention",
+"translation": "Requer atenção"
+},
+{
+"source": "Next",
+"translation": "Seguinte"
+},
+{
+"source": "No",
+"translation": "Não"
+},
+{
+"source": "Notes",
+"translation": "Notas"
+},
+{
+"source": "Notifications",
+"translation": "Notificações"
+},
+{
+"source": "Notifications & Extracts",
+"translation": "Notificações e extratos"
+},
+{
+"source": "Number Formats",
+"translation": "Formatos de numeração"
+},
+{
+"source": "Number Plates",
+"translation": "Matrículas"
+},
+{
+"source": "Offboarding",
+"translation": "Saídas"
+},
+{
+"source": "Offences & Penalties",
+"translation": "Infrações e coimas"
+},
+{
+"source": "Onboarding",
+"translation": "Integração"
+},
+{
+"source": "Order Dashboard",
+"translation": "Painel de ordens"
+},
+{
+"source": "Order Emails and Receipts",
+"translation": "E-mails de encomenda e recibos"
+},
+{
+"source": "Order Settings",
+"translation": "Definições de ordens"
+},
+{
+"source": "Order Types",
+"translation": "Tipos de ordem"
+},
+{
+"source": "Orders & Notices",
+"translation": "Ordens e notificações"
+},
+{
+"source": "Orders for Collection",
+"translation": "Encomendas para levantar"
+},
+{
+"source": "Org Structure",
+"translation": "Organograma"
+},
+{
+"source": "Organisations",
+"translation": "Organizações"
+},
+{
+"source": "Overdue & Enforcement",
+"translation": "Em atraso e execução"
+},
+{
+"source": "Overview",
+"translation": "Visão geral"
+},
+{
+"source": "PIN pad",
+"translation": "Terminal PIN"
+},
+{
+"source": "Page",
+"translation": "Página"
+},
+{
+"source": "Panels and Quote Bands",
+"translation": "Painéis e escalões de orçamento"
+},
+{
+"source": "Parking Dashboard",
+"translation": "Painel de estacionamento"
+},
+{
+"source": "Parking Permits",
+"translation": "Autorizações de estacionamento"
+},
+{
+"source": "Participants",
+"translation": "Participantes"
+},
+{
+"source": "Pay History (old system)",
+"translation": "Histórico salarial (sistema antigo)"
+},
+{
+"source": "Payables Settings",
+"translation": "Definições de contas a pagar"
+},
+{
+"source": "Paying",
+"translation": "Pagando"
+},
+{
+"source": "Payment Gateways",
+"translation": "Plataformas de pagamento"
+},
+{
+"source": "Payment Run",
+"translation": "Ciclo de pagamentos"
+},
+{
+"source": "Payment Run Files",
+"translation": "Ficheiros do ciclo de pagamentos"
+},
+{
+"source": "Payment Transactions",
+"translation": "Transações de pagamento"
+},
+{
+"source": "Payments",
+"translation": "Pagamentos"
+},
+{
+"source": "Payroll",
+"translation": "Processamento salarial"
+},
+{
+"source": "Penalty Notices",
+"translation": "Autos de contraordenação"
+},
+{
+"source": "People & Payroll",
+"translation": "Pessoas e salários"
+},
+{
+"source": "Performance",
+"translation": "Desempenho"
+},
+{
+"source": "Permit",
+"translation": "Autorização"
+},
+{
+"source": "Permit Areas & Streets",
+"translation": "Zonas e ruas de autorização"
+},
+{
+"source": "Permit Rules & Fees",
+"translation": "Regras e taxas de autorização"
+},
+{
+"source": "Permits & Approvals",
+"translation": "Autorizações e aprovações"
+},
+{
+"source": "Phone",
+"translation": "Telefone"
+},
+{
+"source": "Photo Identity Cards",
+"translation": "Cartões de identificação com fotografia"
+},
+{
+"source": "Plant and Fleet",
+"translation": "Equipamento e frota"
+},
+{
+"source": "Plant and Fleet Settings",
+"translation": "Definições de equipamento e frota"
+},
+{
+"source": "Plaque Nominations",
+"translation": "Propostas de placas"
+},
+{
+"source": "Plots and Graves",
+"translation": "Talhões e sepulturas"
+},
+{
+"source": "Pool & Fire Dashboard",
+"translation": "Painel de piscinas e incêndios"
+},
+{
+"source": "Pool & Fire Safety",
+"translation": "Segurança de piscinas e contra incêndios"
+},
+{
+"source": "Pool & Fire Settings",
+"translation": "Definições de piscinas e incêndios"
+},
+{
+"source": "Pool Classes",
+"translation": "Classes de piscinas"
+},
+{
+"source": "Pool Vehicle Drivers & Keys",
+"translation": "Condutores e chaves das viaturas de serviço"
+},
+{
+"source": "Pool Vehicles",
+"translation": "Viaturas de serviço"
+},
+{
+"source": "Positions",
+"translation": "Cargos"
+},
+{
+"source": "Possible Duplicate Customers",
+"translation": "Possíveis clientes duplicados"
+},
+{
+"source": "Previous",
+"translation": "Anterior"
+},
+{
+"source": "Print",
+"translation": "Imprimir"
+},
+{
+"source": "Print A4",
+"translation": "Imprimir em A4"
+},
+{
+"source": "Print every payment taken",
+"translation": "Imprimir todos os pagamentos recebidos"
+},
+{
+"source": "Print slip",
+"translation": "Imprimir talão"
+},
+{
+"source": "Privacy & Erasure",
+"translation": "Privacidade e apagamento"
+},
+{
+"source": "Private Works",
+"translation": "Obras particulares"
+},
+{
+"source": "Process Mapping",
+"translation": "Mapeamento de processos"
+},
+{
+"source": "Process Register",
+"translation": "Registo de processos"
+},
+{
+"source": "Processing",
+"translation": "Processamento"
+},
+{
+"source": "Procurement",
+"translation": "Aprovisionamento"
+},
+{
+"source": "Procurement & Purchasing",
+"translation": "Aprovisionamento e compras"
+},
+{
+"source": "Procurement Reports",
+"translation": "Relatórios de aprovisionamento"
+},
+{
+"source": "Procurement Settings",
+"translation": "Definições de aprovisionamento"
+},
+{
+"source": "Products",
+"translation": "Produtos"
+},
+{
+"source": "Programs",
+"translation": "Programas"
+},
+{
+"source": "Programs & Public View",
+"translation": "Programas e vista pública"
+},
+{
+"source": "Properties",
+"translation": "Imóveis"
+},
+{
+"source": "Property",
+"translation": "Imóvel"
+},
+{
+"source": "Property Attributes",
+"translation": "Atributos dos imóveis"
+},
+{
+"source": "Property Claims",
+"translation": "Reivindicações de imóveis"
+},
+{
+"source": "Public Holidays",
+"translation": "Feriados"
+},
+{
+"source": "Public Record",
+"translation": "Registo público"
+},
+{
+"source": "Public Speakers",
+"translation": "Intervenções do público"
+},
+{
+"source": "Purchase Orders",
+"translation": "Notas de encomenda"
+},
+{
+"source": "Push Credentials",
+"translation": "Credenciais de notificação"
+},
+{
+"source": "Query Builder",
+"translation": "Criador de consultas"
+},
+{
+"source": "Quick actions",
+"translation": "Ações rápidas"
+},
+{
+"source": "Quick entry",
+"translation": "Registo rápido"
+},
+{
+"source": "RFQ Evaluation",
+"translation": "Avaliação de pedidos de cotação"
+},
+{
+"source": "Radio Advertising",
+"translation": "Publicidade na rádio"
+},
+{
+"source": "Ranger Inspections",
+"translation": "Inspeções da fiscalização"
+},
+{
+"source": "Ranger in the Field",
+"translation": "Fiscalização no terreno"
+},
+{
+"source": "Rate Notice Template",
+"translation": "Modelo de aviso de imposto"
+},
+{
+"source": "Rates",
+"translation": "Imposto municipal"
+},
+{
+"source": "Rates Configuration",
+"translation": "Configuração do imposto municipal"
+},
+{
+"source": "Rating Settings",
+"translation": "Definições de tributação"
+},
+{
+"source": "Readings",
+"translation": "Leituras"
+},
+{
+"source": "Receipt Enquiry",
+"translation": "Consulta de recibos"
+},
+{
+"source": "Receipt Types",
+"translation": "Tipos de recibo"
+},
+{
+"source": "Receipting",
+"translation": "Cobrança"
+},
+{
+"source": "Receipting Codes",
+"translation": "Códigos de recebimento"
+},
+{
+"source": "Receipting codes",
+"translation": "Códigos de recebimento"
+},
+{
+"source": "Receipts",
+"translation": "Recibos"
+},
+{
+"source": "Receivables Settings",
+"translation": "Definições de contas a receber"
+},
+{
+"source": "Records",
+"translation": "Registos"
+},
+{
+"source": "Records & Classification",
+"translation": "Registos e classificação"
+},
+{
+"source": "Records Created",
+"translation": "Registos criados"
+},
+{
+"source": "Records Mapping",
+"translation": "Correspondência de registos"
+},
+{
+"source": "Recovery Ladder",
+"translation": "Escalões de cobrança"
+},
+{
+"source": "Recruitment",
+"translation": "Recrutamento"
+},
+{
+"source": "Recurring Work",
+"translation": "Trabalhos recorrentes"
+},
+{
+"source": "Reference",
+"translation": "Referência"
+},
+{
+"source": "Refresh",
+"translation": "Atualizar"
+},
+{
+"source": "Register",
+"translation": "Registo"
+},
+{
+"source": "Register Settings",
+"translation": "Definições do registo"
+},
+{
+"source": "Registers",
+"translation": "Registos"
+},
+{
+"source": "Registration Checks",
+"translation": "Verificações de registo"
+},
+{
+"source": "Registration, Inspections & Insurance",
+"translation": "Matrícula, inspeções e seguro"
+},
+{
+"source": "Registrations Due",
+"translation": "Registos a vencer"
+},
+{
+"source": "Registry & Licensing",
+"translation": "Registo e licenciamento"
+},
+{
+"source": "Registry Fees",
+"translation": "Taxas de registo"
+},
+{
+"source": "Regulated Premises",
+"translation": "Estabelecimentos regulados"
+},
+{
+"source": "Reminders",
+"translation": "Lembretes"
+},
+{
+"source": "Remove",
+"translation": "Remover"
+},
+{
+"source": "Renewal Forecast",
+"translation": "Previsão de renovações"
+},
+{
+"source": "Renewals Due",
+"translation": "Renovações a vencer"
+},
+{
+"source": "Rent to Invoice",
+"translation": "Rendas a faturar"
+},
+{
+"source": "Reorder Report",
+"translation": "Relatório de reposição"
+},
+{
+"source": "Report Incident",
+"translation": "Comunicar incidente"
+},
+{
+"source": "Reporting",
+"translation": "Relatórios"
+},
+{
+"source": "Reports",
+"translation": "Relatórios"
+},
+{
+"source": "Reports to Council",
+"translation": "Relatórios à câmara"
+},
+{
+"source": "Requisitions",
+"translation": "Requisições"
+},
+{
+"source": "Resident App",
+"translation": "Aplicação para residentes"
+},
+{
+"source": "Resident Feedback",
+"translation": "Opiniões dos residentes"
+},
+{
+"source": "Resident Property Links",
+"translation": "Ligações residente-imóvel"
+},
+{
+"source": "Restore",
+"translation": "Restaurar"
+},
+{
+"source": "Retentions and Guarantees",
+"translation": "Retenções e garantias"
+},
+{
+"source": "Reviews",
+"translation": "Revisões"
+},
+{
+"source": "Rights of Burial",
+"translation": "Direitos de sepultura"
+},
+{
+"source": "Risk Classes",
+"translation": "Classes de risco"
+},
+{
+"source": "Risk Register",
+"translation": "Registo de riscos"
+},
+{
+"source": "Rostering",
+"translation": "Escalas"
+},
+{
+"source": "Rows per page",
+"translation": "Linhas por página"
+},
+{
+"source": "Runs",
+"translation": "Ciclos"
+},
+{
+"source": "Salary Reviews",
+"translation": "Revisões salariais"
+},
+{
+"source": "Save",
+"translation": "Guardar"
+},
+{
+"source": "Scheme & Returns",
+"translation": "Regime e declarações"
+},
+{
+"source": "Schemes & Tariffs",
+"translation": "Regimes e tarifas"
+},
+{
+"source": "Search",
+"translation": "Pesquisar"
+},
+{
+"source": "Search All Three",
+"translation": "Pesquisar nos três"
+},
+{
+"source": "Search Customers",
+"translation": "Pesquisar clientes"
+},
+{
+"source": "Search Land Parcels",
+"translation": "Pesquisar parcelas"
+},
+{
+"source": "Search Properties",
+"translation": "Pesquisar imóveis"
+},
+{
+"source": "Search Streets",
+"translation": "Pesquisar ruas"
+},
+{
+"source": "Search Suburbs",
+"translation": "Pesquisar bairros"
+},
+{
+"source": "Search menu or records…",
+"translation": "Pesquisar no menu ou nos registos…"
+},
+{
+"source": "Section 603 Certificates",
+"translation": "Certidões da secção 603"
+},
+{
+"source": "Section 721 Certificates",
+"translation": "Certidões da secção 721"
+},
+{
+"source": "Security Settings",
+"translation": "Definições de segurança"
+},
+{
+"source": "Segments",
+"translation": "Segmentos"
+},
+{
+"source": "Service Packs",
+"translation": "Pacotes de serviço"
+},
+{
+"source": "Service Request Statistics",
+"translation": "Estatísticas de pedidos de serviço"
+},
+{
+"source": "Service Requests",
+"translation": "Pedidos de serviço"
+},
+{
+"source": "Service Reviews",
+"translation": "Revisões de serviço"
+},
+{
+"source": "Service Types",
+"translation": "Tipos de serviço"
+},
+{
+"source": "Services Due",
+"translation": "Serviços a vencer"
+},
+{
+"source": "Set Up Your Council",
+"translation": "Configurar o seu município"
+},
+{
+"source": "Settings",
+"translation": "Definições"
+},
+{
+"source": "Setup and Maintenance",
+"translation": "Configuração e manutenção"
+},
+{
+"source": "Several Spaces in One Booking",
+"translation": "Vários espaços numa reserva"
+},
+{
+"source": "Sign in",
+"translation": "Iniciar sessão"
+},
+{
+"source": "Sign out",
+"translation": "Terminar sessão"
+},
+{
+"source": "Single Touch Payroll",
+"translation": "Declaração salarial em tempo real"
+},
+{
+"source": "Special Schedule 7",
+"translation": "Anexo especial 7"
+},
+{
+"source": "Sportsground Seasons",
+"translation": "Épocas dos campos desportivos"
+},
+{
+"source": "Standing Invoices",
+"translation": "Faturas recorrentes"
+},
+{
+"source": "Status",
+"translation": "Estado"
+},
+{
+"source": "Stock Cost File",
+"translation": "Ficheiro de custos de existências"
+},
+{
+"source": "Stock Movements",
+"translation": "Movimentos de existências"
+},
+{
+"source": "Stock Trial Balance",
+"translation": "Balancete de existências"
+},
+{
+"source": "Stock Valuation",
+"translation": "Valorização de existências"
+},
+{
+"source": "Stocktakes",
+"translation": "Inventários"
+},
+{
+"source": "Stores and Inventory",
+"translation": "Armazéns e existências"
+},
+{
+"source": "Stores and Inventory Settings",
+"translation": "Definições de armazéns e existências"
+},
+{
+"source": "Street",
+"translation": "Rua"
+},
+{
+"source": "Street Address Requests",
+"translation": "Pedidos de endereço"
+},
+{
+"source": "Streets",
+"translation": "Ruas"
+},
+{
+"source": "Structures",
+"translation": "Estruturas"
+},
+{
+"source": "Subdivision / Consolidation Proposals",
+"translation": "Propostas de divisão ou emparcelamento"
+},
+{
+"source": "Submit",
+"translation": "Submeter"
+},
+{
+"source": "Suburb",
+"translation": "Bairro"
+},
+{
+"source": "Suburbs",
+"translation": "Bairros"
+},
+{
+"source": "Supplier Controls",
+"translation": "Controlos de fornecedores"
+},
+{
+"source": "Surveys",
+"translation": "Inquéritos"
+},
+{
+"source": "Swimming Pools",
+"translation": "Piscinas"
+},
+{
+"source": "System Health",
+"translation": "Estado do sistema"
+},
+{
+"source": "System Health and Maintenance",
+"translation": "Saúde e manutenção do sistema"
+},
+{
+"source": "Take receipt",
+"translation": "Cobrar"
+},
+{
+"source": "TechnologyOne",
+"translation": "TechnologyOne"
+},
+{
+"source": "Templates (letters, resident notices, letterhead)",
+"translation": "Modelos (cartas, avisos aos residentes, papel timbrado)"
+},
+{
+"source": "Tenders & Quotes",
+"translation": "Concursos e orçamentos"
+},
+{
+"source": "The Pound",
+"translation": "O canil"
+},
+{
+"source": "The map",
+"translation": "O mapa"
+},
+{
+"source": "The whole migration package",
+"translation": "O pacote completo de migração"
+},
+{
+"source": "Ticketing",
+"translation": "Bilheteira"
+},
+{
+"source": "Time & Attendance",
+"translation": "Tempo e assiduidade"
+},
+{
+"source": "Timesheet Costing",
+"translation": "Custeio das folhas de horas"
+},
+{
+"source": "Title Searches",
+"translation": "Pesquisas de títulos"
+},
+{
+"source": "Title Types",
+"translation": "Tipos de título"
+},
+{
+"source": "Today",
+"translation": "Hoje"
+},
+{
+"source": "Total",
+"translation": "Total"
+},
+{
+"source": "Trade Accounts",
+"translation": "Contas comerciais"
+},
+{
+"source": "Transfers",
+"translation": "Transferências"
+},
+{
+"source": "Treated Timber Plant",
+"translation": "Fábrica de madeira tratada"
+},
+{
+"source": "Trust Register",
+"translation": "Registo fiduciário"
+},
+{
+"source": "Type",
+"translation": "Tipo"
+},
+{
+"source": "Units, Categories and Locations",
+"translation": "Unidades, categorias e locais"
+},
+{
+"source": "Users & Roles",
+"translation": "Utilizadores e funções"
+},
+{
+"source": "Utilities, Registry & Enterprises",
+"translation": "Serviços públicos, registo e empresas"
+},
+{
+"source": "Utility Accounts",
+"translation": "Contas de serviços públicos"
+},
+{
+"source": "Variations",
+"translation": "Alterações ao contrato"
+},
+{
+"source": "Vehicle Fees",
+"translation": "Taxas de veículos"
+},
+{
+"source": "Vehicle Registry",
+"translation": "Registo de veículos"
+},
+{
+"source": "Venue Fee Lines",
+"translation": "Linhas de taxas de espaços"
+},
+{
+"source": "Venue Fee Wizard",
+"translation": "Assistente de taxas de espaços"
+},
+{
+"source": "Venue Types",
+"translation": "Tipos de espaço"
+},
+{
+"source": "Venues & Fields",
+"translation": "Espaços e campos"
+},
+{
+"source": "Venues & Fields Map",
+"translation": "Mapa de espaços e campos"
+},
+{
+"source": "Volunteer Applications",
+"translation": "Candidaturas de voluntários"
+},
+{
+"source": "Volunteers",
+"translation": "Voluntários"
+},
+{
+"source": "Vouchers",
+"translation": "Vales"
+},
+{
+"source": "WHS Register",
+"translation": "Registo de SST"
+},
+{
+"source": "WHS Report",
+"translation": "Relatório de SST"
+},
+{
+"source": "Wage Declarations Due",
+"translation": "Declarações salariais a vencer"
+},
+{
+"source": "Warnings & History",
+"translation": "Advertências e histórico"
+},
+{
+"source": "Waste Bookings",
+"translation": "Reservas de recolha de resíduos"
+},
+{
+"source": "Water Billing",
+"translation": "Faturação da água"
+},
+{
+"source": "Water Settings",
+"translation": "Definições da água"
+},
+{
+"source": "Which Bin? Guide",
+"translation": "Guia: que contentor?"
+},
+{
+"source": "Which workflows use them",
+"translation": "Que fluxos as utilizam"
+},
+{
+"source": "Who is in them",
+"translation": "Quem faz parte"
+},
+{
+"source": "Work Orders",
+"translation": "Ordens de serviço"
+},
+{
+"source": "Work in Progress",
+"translation": "Trabalhos em curso"
+},
+{
+"source": "Workers Comp Claims",
+"translation": "Participações de acidentes de trabalho"
+},
+{
+"source": "Workers Comp Employers",
+"translation": "Empregadores (acidentes de trabalho)"
+},
+{
+"source": "Workers Comp Rates",
+"translation": "Taxas de acidentes de trabalho"
+},
+{
+"source": "Works Program",
+"translation": "Programa de obras"
+},
+{
+"source": "Works Schedule",
+"translation": "Calendário de obras"
+},
+{
+"source": "Works Scheduling",
+"translation": "Planeamento de obras"
+},
+{
+"source": "Works in Kind",
+"translation": "Obras em espécie"
+},
+{
+"source": "Yes",
+"translation": "Sim"
+},
+{
+"source": "Your recent changes",
+"translation": "As suas alterações recentes"
+},
+{
+"source": "iWasteless Noticeboard",
+"translation": "Quadro de avisos iWasteless"
+}
+]
+}

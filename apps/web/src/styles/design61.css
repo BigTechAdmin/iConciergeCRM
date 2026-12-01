@@ -1,0 +1,76 @@
+/* =============================================================================
+ * design61.css: THE DESIGN BRIEF, BUILD 61 (LGERP Styling Improvements and the
+ * Design Brief & Technical Assessment, 30 November 2026).
+ *
+ * Additive only. Every rule here is a new class, or a hover, selected or density
+ * state of an existing one; nothing a screen already draws is taken away, and no
+ * grid's action menu (the three dots on each row) is touched. Colours come from
+ * the tokens, so the council's brand colour and the protected semantic colours
+ * apply. See STYLING.md, "Build 61 component classes".
+ * ===========================================================================*/
+
+/* ---- 1. Cards (brief 6.2) ---------------------------------------------------- */
+.lg-card { background: var(--lg-surface, var(--lg-white)); border: 1px solid var(--lg-line, var(--lg-bd)); border-radius: 8px; padding: 16px; box-shadow: var(--lg-shadow-1); min-width: 0; }
+.lg-card--muted { background: var(--lg-head-fill); box-shadow: none; }
+.lg-card__title { display: block; font-size: 13px; font-weight: 600; color: var(--lg-mut); margin: 0 0 10px; letter-spacing: .01em; }
+.lg-card__head { display: flex; align-items: center; justify-content: space-between; gap: var(--lg-sp-2); margin-bottom: 10px; }
+.lg-card--action { text-align: left; cursor: pointer; font: inherit; color: inherit; display: flex; flex-direction: column; gap: 4px; transition: border-color .12s, box-shadow .12s; }
+.lg-card--action:hover { border-color: var(--lg-brand); box-shadow: var(--lg-shadow-2); }
+.lg-card--action:focus-visible { outline: 3px solid var(--lg-brand); outline-offset: 2px; }
+
+/* ---- 2. One primary action, one secondary, one destructive (brief 6.3) ------- */
+/* .lg-btn has always been the primary (brand fill, white text). These names say so
+   and are what new screens use; the existing classes keep working unchanged. */
+.lg-btn--primary { background: var(--lg-brand); color: var(--lg-white); border: none; border-radius: 7px; padding: 8px 14px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.lg-btn--secondary { background: var(--lg-white); color: var(--lg-blue-750); border: 1px solid var(--lg-bd); border-radius: 7px; padding: 7px 13px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.lg-btn:focus-visible, .lg-btn--ghost:focus-visible, .lg-btn--primary:focus-visible, .lg-btn--secondary:focus-visible, .lg-btn--danger:focus-visible { outline: 3px solid var(--lg-brand); outline-offset: 2px; }
+/* The action bar at the foot of a form: the primary action sits bottom right. */
+.lg-actionbar { display: flex; justify-content: flex-end; align-items: center; gap: var(--lg-sp-2); flex-wrap: wrap; margin-top: var(--lg-sp-4); padding-top: var(--lg-sp-3); border-top: 1px solid var(--lg-row-rule, var(--lg-bd)); }
+
+/* ---- 3. Semantic chips from the wash tokens (brief 6.3) ---------------------- */
+.lg-chip { display: inline-flex; align-items: center; gap: 6px; border-radius: 20px; padding: 3px 10px; font-size: 12px; font-weight: 600; white-space: nowrap; background: var(--lg-brand-chip); color: var(--lg-ink); border: 1px solid transparent; }
+.lg-chip--success { background: var(--lg-success-wash); color: var(--lg-success); border-color: var(--lg-success-wash); }
+.lg-chip--warning { background: var(--lg-warning-wash); color: var(--lg-warning-text); border-color: var(--lg-warning-wash); }
+.lg-chip--danger { background: var(--lg-danger-wash); color: var(--lg-danger-text); border-color: var(--lg-danger-wash); }
+.lg-chip--info { background: var(--lg-info-wash); color: var(--lg-ink); border-color: var(--lg-info-wash); }
+.lg-chip--neutral { background: var(--lg-head-fill); color: var(--lg-ink); border-color: var(--lg-bd); }
+.lg-chip b { font-weight: 800; }
+
+/* ---- 4. Grids: a row under the pointer, and a row that is ticked (brief 6.5) --- */
+/* Only the background changes: the row's action menu, its tick box and every
+   button in it are untouched, and work exactly as before. */
+.lg-gridwrap .lg-row:hover > td, .lg-table .lg-row:hover > td { background: var(--lg-brand-tint); }
+.lg-gridwrap .lg-row--selected > td, .lg-table .lg-row--selected > td { background: var(--lg-brand-wash); }
+.lg-gridwrap .lg-row--selected > td:first-child { box-shadow: inset 3px 0 0 var(--lg-brand); }
+.lg-gridwrap .lg-row:focus-within > td { background: var(--lg-brand-tint); }
+
+/* ---- 5. Empty states: a short line, then what to do (brief 6.5) -------------- */
+.lg-empty-state { display: flex; flex-direction: column; gap: 4px; padding: var(--lg-sp-3) 0; }
+.lg-empty-state .lg-btn, .lg-empty-state .lg-btn--primary { align-self: flex-start; margin-top: var(--lg-sp-2); }
+
+/* ---- 6. Vertical rhythm on long forms (brief 6.1) ---------------------------- */
+/* A section heading after other content gets more room above it than below, so
+   the eye finds the start of each group (Ownership, Rates, Contacts, History). */
+:root:not([data-density="compact"]):not([data-density="dense"]) .lg-group-head:not(:first-child) { margin-top: 22px; }
+.lg-section-rule { border: 0; border-top: 1px solid var(--lg-row-rule, var(--lg-bd)); margin: var(--lg-sp-5) 0 var(--lg-sp-3); }
+
+/* ---- 7. High density, for long registers on a large screen (brief 6.1) ------- */
+:root[data-density="dense"] { --lg-control-h: 26px; }
+:root[data-density="dense"] .lg-input { padding-top: 3px; padding-bottom: 3px; font-size: 13px; }
+:root[data-density="dense"] .lg-td, :root[data-density="dense"] .lg-gridwrap td, :root[data-density="dense"] .lg-gridwrap th { padding-top: 2px; padding-bottom: 2px; font-size: 12.5px; }
+:root[data-density="dense"] .lg-dash-kit__dash-card-box, :root[data-density="dense"] .lg-card { padding-top: var(--lg-sp-2); padding-bottom: var(--lg-sp-2); }
+:root[data-density="dense"] #lg-sidebar .lg-nav-item { min-height: 26px; }
+:root[data-density="dense"] .lg-group-head { margin: 8px 0 4px; }
+:root[data-density="dense"] .lg-field { margin-bottom: 6px; }
+
+/* ---- 8. Touch targets on the staff phone screens (brief 6.6) ----------------- */
+/* 44 px for the actions a field officer presses with a thumb (WCAG 2.5.8 asks 24). */
+.lg-staffm .lg-btn, .lg-staffm .lg-btn--primary, .lg-staffm .lg-btn--ghost, .lg-staffm button[type="submit"] { min-height: 44px; }
+.lg-staffm a, .lg-staffm [role="button"] { min-height: 32px; }
+
+/* ---- Set Up Your Council: the whole migration package card ------------------- */
+.lg-mig61__package > div:first-child { flex: 1 1 420px; }
+
+/* ---- Theme editor: what is fixed (brief 6.7) -------------------------------- */
+.lg-theme__fixed-note { background: var(--lg-info-wash); border-left: 3px solid var(--lg-info); padding: 8px 12px; border-radius: 4px; margin: 0 0 var(--lg-sp-3); }
+.lg-theme__fixed-tag { margin-left: 8px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; background: var(--lg-head-fill); color: var(--lg-mut); border: 1px solid var(--lg-bd); border-radius: 10px; padding: 1px 8px; }

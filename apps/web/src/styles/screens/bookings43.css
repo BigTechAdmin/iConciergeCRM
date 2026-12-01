@@ -1,0 +1,21 @@
+/* Build 43: the sportsground fixture grid and the room screens. Tokens only;
+ * names follow lg-bk43__<element>. */
+.lg-bk43__layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--lg-sp-3); align-items: start; }
+.lg-bk43__teams { background: var(--lg-white); border: 1px solid var(--lg-line); border-radius: var(--lg-radius); padding: var(--lg-sp-2); max-height: 640px; overflow: auto; }
+.lg-bk43__team { display: block; width: 100%; text-align: left; background: none; border: 1px solid var(--lg-line); border-radius: var(--lg-radius); padding: var(--lg-sp-2); margin-bottom: var(--lg-sp-1); cursor: pointer; font: inherit; color: var(--lg-ink); }
+.lg-bk43__team[aria-pressed="true"] { border-color: var(--lg-brand); background: var(--lg-brand-wash); }
+.lg-bk43__team small { display: block; color: var(--lg-mut); }
+.lg-bk43__gridwrap { overflow: auto; max-height: 640px; border: 1px solid var(--lg-line); border-radius: var(--lg-radius); background: var(--lg-white); }
+.lg-bk43__grid { border-collapse: collapse; width: 100%; }
+.lg-bk43__grid th, .lg-bk43__grid td { border: 1px solid var(--lg-line); padding: 2px 4px; font-size: var(--lg-fs-sm); vertical-align: top; }
+.lg-bk43__grid th { position: sticky; top: 0; background: var(--lg-grey-50); z-index: 1; }
+.lg-bk43__grid td.lg-bk43__time { white-space: nowrap; color: var(--lg-mut); width: 56px; }
+.lg-bk43__cell { width: 100%; min-height: 22px; background: none; border: 0; cursor: pointer; text-align: left; font: inherit; color: var(--lg-ink); padding: 0; }
+.lg-bk43__cell:hover, .lg-bk43__cell:focus-visible { background: var(--lg-brand-wash); }
+.lg-bk43__chip { display: block; width: 100%; text-align: left; border: 0; border-left: 3px solid var(--lg-brand); background: var(--lg-brand-wash); padding: 2px 4px; margin: 1px 0; cursor: pointer; font: inherit; font-size: var(--lg-fs-sm); color: var(--lg-ink); }
+.lg-bk43__chip--clash { border-left-color: var(--lg-red-550); background: var(--lg-grey-50); }
+.lg-bk43__chip--issued { border-left-color: var(--lg-success); }
+.lg-bk43__dark { background: var(--lg-grey-50); }
+.lg-bk43__clashes { margin: 0 0 var(--lg-sp-2) 0; padding-left: var(--lg-sp-4); color: var(--lg-red-550); }
+.lg-bk43__panel-link { word-break: break-all; font-family: monospace; font-size: var(--lg-fs-sm); }
+@media (max-width: 900px) { .lg-bk43__layout { grid-template-columns: 1fr; } }

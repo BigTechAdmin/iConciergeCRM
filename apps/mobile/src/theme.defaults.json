@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "colors": {
+    "accent": "#c9a227",
+    "bg": "#f4f6f6",
+    "card": "#ffffff",
+    "text": "#1f2430",
+    "textDim": "#5c626e",
+    "line": "#e6e8ec",
+    "disabledText": "#8c929c",
+    "danger": "#c0392b",
+    "dangerBg": "#fdecea",
+    "success": "#256029",
+    "successBg": "#eef7ee",
+    "warn": "#836819",
+    "warnBg": "#fbf4dd",
+    "white": "#ffffff",
+    "black": "#000000",
+    "environment": "#a4004b",
+    "subtle": "#4b5563",
+    "border": "#cbd0d6",
+    "strengthStrong": "#26663c",
+    "strengthGood": "#2f7d4a",
+    "strengthFair": "#c07a2b",
+    "strengthTrack": "#c9ccd0",
+    "referFg": "#7a6100",
+    "referFgStrong": "#8a6d00",
+    "referBorder": "#c8a415",
+    "referBg": "#fff8e1",
+    "calendarOffText": "#b3b3bb",
+    "calendarOffLine": "#e6e6ea",
+    "calendarOffBg": "#f1f1f4",
+    "ticketBg": "#e6f0ff",
+    "tableStripe": "#f9fafb"
+  },
+  "tint": {
+    "blueBg": "#e6eefb",
+    "blueFg": "#1c62eb",
+    "purpleBg": "#eee8f6",
+    "purpleFg": "#6a3fa0",
+    "greenBg": "#e6f4ea",
+    "greenFg": "#297c4d",
+    "redBg": "#fdeaea",
+    "redFg": "#c53245",
+    "tealBg": "#e2f3f0",
+    "tealFg": "#2a7674",
+    "orangeBg": "#fdeede",
+    "orangeFg": "#a95619",
+    "yellowBg": "#fbf1d6",
+    "yellowFg": "#856b1a"
+  },
+  "status": {
+    "newBg": "#e5edf6",
+    "newFg": "#2c4a6b",
+    "activeBg": "#e6f4ea",
+    "activeFg": "#2d7944",
+    "finalBg": "#ececf0",
+    "finalFg": "#6b6577",
+    "draftBg": "#fbf1d6",
+    "draftFg": "#866a19",
+    "issuedBg": "#e0f2f0",
+    "issuedFg": "#0f766e",
+    "okFg": "#2e7d46",
+    "pendingFg": "#8a6d1a",
+    "refusedFg": "#aa0033"
+  },
+  "radius": {
+    "sm": 8,
+    "md": 12,
+    "lg": 18
+  },
+  "type": {
+    "h1": 24,
+    "h2": 19,
+    "h3": 16,
+    "body": 15,
+    "label": 13,
+    "small": 12
+  },
+  "space": {
+    "unit": 4
+  },
+  "components": {
+    "button": {
+      "radius": 999,
+      "fontWeight": "700",
+      "paddingV": 13
+    },
+    "input": {
+      "radius": 8,
+      "borderWidth": 1
+    },
+    "card": {
+      "radius": 12,
+      "padding": 16
+    },
+    "listRow": {
+      "paddingV": 14
+    },
+    "chip": {
+      "radius": 999
+    },
+    "header": {
+      "fontSize": 18
+    },
+    "tabBar": {
+      "fontSize": 12
+    }
+  }
+}

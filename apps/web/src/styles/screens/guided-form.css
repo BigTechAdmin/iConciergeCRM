@@ -1,0 +1,69 @@
+/* Build 38 (Changes for Claude version 8): Guided or Single form on every long form. */
+[data-lg-guided-off] { display: none !important; }
+.lg-guided-form__toggle {
+  border: 1px solid var(--lg-brand);
+  border-radius: var(--lg-r-md);
+  overflow: hidden;
+}
+.lg-guided-form__toggle-btn {
+  padding: var(--lg-sp-2) var(--lg-sp-3);
+  border: none;
+  background: var(--lg-white);
+  color: var(--lg-brand);
+}
+.lg-guided-form__toggle-btn--on { background: var(--lg-brand); color: var(--lg-white); }
+.lg-quick-filters { align-items: center; }
+/* A predefined-filter row above a register that draws its own toolbar (Search Properties). */
+.lg-quick-filters--bar { padding: var(--lg-sp-3) var(--lg-sp-4) 0; }
+.lg-guided-form__bar { overflow-x: auto; }
+/* A short record summary, label beside value (the land parcel record). */
+.lg-dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--lg-sp-2) var(--lg-sp-5); margin: 0 0 var(--lg-sp-4); }
+.lg-dl dt { color: var(--lg-mut); font-weight: 600; }
+.lg-dl dd { margin: 0; }
+/* Build 39: a flag beside a language. */
+.lg-flag { display: inline-block; width: 20px; height: 14px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.18); object-fit: cover; flex-shrink: 0; vertical-align: middle; }
+.lg-flag--none { box-shadow: none; }
+.lg-langpick { position: relative; display: inline-flex; align-items: center; gap: var(--lg-sp-2); }
+.lg-langpick__btn { display: inline-flex; align-items: center; gap: var(--lg-sp-2); min-width: 160px; justify-content: space-between; background: var(--lg-white); color: var(--lg-ink, inherit); border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); padding: 6px 10px; cursor: pointer; font: inherit; }
+.lg-langpick__btn-in { display: inline-flex; align-items: center; gap: var(--lg-sp-2); }
+.lg-langpick__list { position: absolute; z-index: 1200; top: calc(100% + 4px); left: 0; min-width: 100%; max-height: 320px; overflow-y: auto; background: var(--lg-white); border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); box-shadow: 0 8px 24px rgba(17,24,26,.18); margin: 0; padding: 4px 0; list-style: none; }
+.lg-langpick__opt { display: flex; align-items: center; gap: var(--lg-sp-2); padding: 6px 12px; cursor: pointer; color: var(--lg-ink, inherit); white-space: nowrap; }
+.lg-langpick__opt[aria-selected="true"] { font-weight: 700; }
+.lg-langpick__opt--active, .lg-langpick__opt:hover { background: var(--lg-brand-tint, rgba(0,0,0,.06)); }
+/* Build 39 (Changes for Claude version 9): "Some forms are still right aligned when they open."
+   A side panel drawn by a screen of its own (not through the shared Drawer) now opens where Create
+   Customer does: across the content area beside the menu, rather than as a strip on the right. */
+.lg-overlay:not(.lg-drawer-layer):has(> .lg-drawer) { left: 350px; background: transparent; justify-content: stretch; }
+.lg-overlay:not(.lg-drawer-layer):has(> .lg-drawer) > .lg-drawer { width: 100% !important; max-width: none !important; box-shadow: none; }
+@media (max-width: 959.98px) { .lg-overlay:not(.lg-drawer-layer):has(> .lg-drawer) { left: 0; } }
+.lg-drawer-page { display: contents; }
+.lg-backups__log { background: var(--lg-page, rgba(0,0,0,.04)); padding: var(--lg-sp-3); border-radius: var(--lg-r-md); max-height: 260px; overflow: auto; white-space: pre-wrap; }
+.lg-backups__panel { border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); background: var(--lg-white); }
+
+/* Build 39: Bookings Calendar month view. */
+.lg-cal-month { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: 1px solid var(--lg-border, #d8dee6); border-radius: 10px; overflow: hidden; background: #fff; }
+.lg-cal-month__head { padding: 6px 8px; font-size: 12px; font-weight: 700; text-align: center; background: var(--lg-brand-wash, #eef4f8); border-bottom: 1px solid var(--lg-border, #d8dee6); }
+.lg-cal-month__cell { min-height: 104px; padding: 4px; border-right: 1px solid var(--lg-border, #e3e8ee); border-bottom: 1px solid var(--lg-border, #e3e8ee); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.lg-cal-month__cell:nth-child(7n) { border-right: 0; }
+.lg-cal-month__cell--other { background: #f7f9fb; }
+.lg-cal-month__cell--other .lg-cal-month__day { color: #6b7785; }
+.lg-cal-month__cell--today { box-shadow: inset 0 0 0 2px var(--lg-brand, #1f4d78); }
+.lg-cal-month__day { align-self: flex-end; border: 0; background: none; font-weight: 700; font-size: 13px; cursor: pointer; padding: 2px 6px; border-radius: 6px; }
+.lg-cal-month__day:hover, .lg-cal-month__day:focus-visible { background: var(--lg-brand-wash, #eef4f8); }
+.lg-cal-month__item { text-align: left; border: 1px solid #9fc3dc; background: #e8f2f9; color: #12385a; border-radius: 5px; font-size: 11px; font-weight: 600; padding: 1px 5px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lg-cal-month__item--tentative { border-style: dashed; background: #fff; }
+.lg-cal-month__more { text-align: left; border: 0; background: none; font-size: 11px; color: #1f4d78; text-decoration: underline; cursor: pointer; padding: 1px 5px; }
+/* Build 39: venue availability calendar. */
+.lg-cal-avail { padding: 0; }
+.lg-cal-avail__btn { all: unset; box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; height: 100%; padding: 6px; cursor: pointer; }
+.lg-cal-avail__btn:disabled { cursor: not-allowed; }
+.lg-cal-avail__btn:focus-visible { outline: 2px solid var(--lg-brand, #1f4d78); outline-offset: -2px; }
+.lg-cal-avail--open { background: #eaf6ee; }
+.lg-cal-avail--open .lg-cal-avail__btn { color: #14532d; }
+.lg-cal-avail--shut { background: #f4f5f7; color: #5b6573; }
+.lg-cal-avail--picked { box-shadow: inset 0 0 0 2px var(--lg-brand, #1f4d78); }
+.lg-cal-avail .lg-cal-month__day { align-self: flex-start; padding: 0; }
+.lg-cal-avail__slot { border-color: #6aa77f; }
+.lg-cal-avail__slot--taken { text-decoration: line-through; color: #6b7785; }
+/* Build 39: venue booking form section headings in List layout. */
+.lg-booking-section { font-size: 15px; font-weight: 700; color: var(--lg-brand, #1f4d78); margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 1px solid var(--lg-border, #d8dee6); }

@@ -1,0 +1,15 @@
+{
+  "name": "@lgerp/db",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Database migrations, seed data and setup scripts",
+  "scripts": {
+    "createdb": "node createdb.js",
+    "migrate": "node run.js migrate",
+    "seed": "node run.js seed",
+    "reset": "node run.js reset"
+  },
+  "dependencies": {
+    "pg": "^8.22.0"
+  }
+}

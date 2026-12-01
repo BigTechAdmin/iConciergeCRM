@@ -1,0 +1,398 @@
+/* =============================================================================
+ * tokens.css: every colour, size, space, radius and shadow the staff app paints
+ * with, as one custom property each (LGERP Styling Migration Spec, S1).
+ *
+ * CHANGE A VALUE HERE AND IT CHANGES EVERYWHERE IT IS USED. The constants in
+ * ui.ts (INK, MUT, BD, FONT and the S objects built from them) are references
+ * to these properties, so a screen styled inline through ui.ts and a screen
+ * styled with an lg- class read the same value.
+ *
+ * THE BRAND FAMILY IS NOT DECLARED HERE, ON PURPOSE. --lg-brand, -on, -hover,
+ * -active, -light, -wash, -tint, -chip and -edge keep their names and their
+ * teal fallbacks exactly where they were (Design decision 3):
+ *   - index.html's :root block is the floor, written from brand.json at build
+ *     time, so a copy with no JavaScript is still in the council's colour;
+ *   - applyBranding() writes the council's derived values onto <html> as an
+ *     inline style before React renders, which outranks any stylesheet.
+ * A second copy of the teal here would load AFTER index.html and paint over a
+ * council's own colour for the moment before the script runs. Use them as
+ * var(--lg-brand) and so on, as everything already does.
+ *
+ * SEMANTIC COLOURS NEVER FOLLOW THE COUNCIL COLOUR. Danger, success, warning
+ * and information are fixed, chosen for WCAG 2.1 AA, and are not derived from
+ * the brand.
+ * ===========================================================================*/
+:root {
+  /* ---- Neutrals ---------------------------------------------------------- */
+  --lg-ink: #1f2430;          /* primary text (ui.ts INK) */
+  --lg-mut: #5c626e;          /* muted text (ui.ts MUT; must equal brand.ts MUTED_TEXT) */
+  --lg-bd: #656b74;           /* control border, 3:1 (ui.ts BD) */
+  --lg-line: #e6e8ec;         /* panel hairline, decoration only */
+  --lg-row-rule: #f0f1f3;     /* row separator inside a table body */
+  --lg-head-fill: #fbfbfc;    /* register header band */
+  --lg-surface: #ffffff;      /* cards, screens, inputs */
+  --lg-page: #eef1f3;         /* the page behind the screen card */
+
+  /* ---- Semantic (fixed, never brand-derived) ------------------------------ */
+  --lg-danger: #be382b;       /* alert borders and icons */
+  --lg-danger-text: #a03;     /* alert text and required-field outline */
+  --lg-danger-wash: #fdecea;
+  --lg-success: #117937;
+  --lg-success-wash: #eef7ee;
+  --lg-warning: #945f06;
+  --lg-warning-text: #8a5300;
+  --lg-warning-wash: #fff8e1;
+  --lg-info: #1e5eeb;
+  --lg-info-wash: #eef4ff;
+
+  /* ---- Palette (Styling Migration S3) --------------------------------------
+     Every other colour the staff app paints with, by family and darkness
+     (50 lightest to 950 darkest), with the exact value each screen used before.
+     Colours within an imperceptible distance of each other were merged. These
+     are decoration and status shades; the colours a council is expected to
+     change (brand, text, borders, surfaces, danger, success, warning,
+     information) are the named tokens above, and the theme editor shows those
+     first. Every token here can still be changed from the editor's Advanced
+     list. The mapping from old value to token is in docs/STYLING-S3-MAPPING.md. */
+  --lg-white: #ffffff;
+  --lg-black: #000000;
+  --lg-grey-25: #fafafa;
+  --lg-grey-25-2: #fff4f4;
+  --lg-grey-25-3: #fbfaff;
+  --lg-grey-25-4: #fffaf3;
+  --lg-grey-25-5: #fffdf8;
+  --lg-grey-25-6: #f5f3ff;
+  --lg-grey-50: #eeeeee;
+  --lg-grey-50-10: #ecfdf5;
+  --lg-grey-50-11: #fdf3f2;
+  --lg-grey-50-12: #f2f7fd;
+  --lg-grey-50-13: #fdf0ef;
+  --lg-grey-50-14: #fdf9f1;
+  --lg-grey-50-15: #f4faf4;
+  --lg-grey-50-16: #eef2ff;
+  --lg-grey-50-17: #eefaf0;
+  --lg-grey-50-18: #eaf1f1;
+  --lg-grey-50-19: #fffbeb;
+  --lg-grey-50-2: #fdf7ec;
+  --lg-grey-50-20: #eafbf0;
+  --lg-grey-50-21: #e9eefb;
+  --lg-grey-50-22: #efe9fd;
+  --lg-grey-50-23: #eef4fb;
+  --lg-grey-50-24: #fdeceb;
+  --lg-grey-50-25: #eaf2fc;
+  --lg-grey-50-3: #f3f4f6;
+  --lg-grey-50-4: #edeff3;
+  --lg-grey-50-5: #e7f6ec;
+  --lg-grey-50-6: #fdecef;
+  --lg-grey-50-7: #f6f7f9;
+  --lg-grey-50-8: #f0fdf4;
+  --lg-grey-50-9: #f0f2f4;
+  --lg-grey-100: #e5e7eb;
+  --lg-grey-100-2: #e2e5e8;
+  --lg-grey-100-3: #dfe8e5;
+  --lg-grey-100-4: #e2eceb;
+  --lg-grey-100-5: #e3f4e8;
+  --lg-grey-150: #dddddd;
+  --lg-grey-150-2: #d7dbe0;
+  --lg-grey-150-3: #d5d8de;
+  --lg-grey-150-4: #cdd3da;
+  --lg-grey-200: #c7ccd2;
+  --lg-grey-200-2: #cccccc;
+  --lg-grey-200-3: #c9ced6;
+  --lg-grey-200-4: #c3c8ce;
+  --lg-grey-250: #b9c7c3;
+  --lg-grey-250-2: #b6bcc4;
+  --lg-grey-250-3: #b9bec7;
+  --lg-grey-300: #aab2bd;
+  --lg-grey-550: #636976;
+  --lg-grey-600: #646a74;
+  --lg-grey-600-2: #666666;
+  --lg-grey-650: #555555;
+  --lg-grey-700: #4a5059;
+  --lg-grey-800: #333333;
+  --lg-grey-800-2: #2b2f38;
+  --lg-grey-850: #222222;
+  --lg-grey-850-2: #1f2933;
+  --lg-grey-900: #1a1a1a;
+  --lg-grey-900-2: #111820;
+  --lg-red-50: #fee2e2;
+  --lg-red-100: #fecaca;
+  --lg-red-100-2: #f9d4d4;
+  --lg-red-150: #f3c9c4;
+  --lg-red-150-2: #f5c6c0;
+  --lg-red-150-3: #f0c4bd;
+  --lg-red-150-4: #f3c9c9;
+  --lg-red-150-5: #e6c3c3;
+  --lg-red-200: #e6b0aa;
+  --lg-red-200-2: #e7c3bd;
+  --lg-red-200-3: #e7b3ad;
+  --lg-red-200-4: #e7b9b6;
+  --lg-red-200-5: #e0b4b4;
+  --lg-red-200-6: #e5b4b4;
+  --lg-red-250: #e0a0a0;
+  --lg-red-400: #ef4444;
+  --lg-red-450: #d64545;
+  --lg-red-550: #c82020;
+  --lg-red-550-2: #b3362a;
+  --lg-red-550-3: #cb1637;
+  --lg-red-600: #b42318;
+  --lg-red-600-2: #b91c1c;
+  --lg-red-600-3: #a0342b;
+  --lg-red-600-4: #a4452f;
+  --lg-red-600-5: #b3261e;
+  --lg-red-600-6: #a4262c;
+  --lg-red-650: #a12a1e;
+  --lg-red-650-2: #aa1111;
+  --lg-red-650-3: #a0301f;
+  --lg-red-650-4: #8f2a20;
+  --lg-red-650-5: #9a2b20;
+  --lg-red-650-6: #991b1b;
+  --lg-red-650-7: #8a1c1c;
+  --lg-red-650-8: #8a2a1e;
+  --lg-red-700: #7f1d1d;
+  --lg-red-700-2: #8a241b;
+  --lg-red-700-3: #7d2020;
+  --lg-red-700-4: #8a1c12;
+  --lg-red-750: #7a1a12;
+  --lg-orange-50: #fdf3e3;
+  --lg-orange-100: #fde3cf;
+  --lg-orange-150: #fed7aa;
+  --lg-orange-150-2: #f0dcc2;
+  --lg-orange-200: #f0c9a8;
+  --lg-orange-250: #f0c987;
+  --lg-orange-250-2: #e6c9a3;
+  --lg-orange-400: #dd8054;
+  --lg-orange-450: #d68a45;
+  --lg-orange-500: #f59e0b;
+  --lg-orange-550: #ce4914;
+  --lg-orange-600: #c2410c;
+  --lg-orange-600-2: #9e5732;
+  --lg-orange-600-3: #c9520f;
+  --lg-orange-650: #aa4f09;
+  --lg-orange-650-2: #9a3412;
+  --lg-orange-650-3: #b45309;
+  --lg-orange-650-4: #b54708;
+  --lg-orange-650-5: #946412;
+  --lg-orange-650-6: #8c601e;
+  --lg-orange-650-7: #8f5f19;
+  --lg-orange-700: #8a5a10;
+  --lg-orange-700-10: #8a5a1a;
+  --lg-orange-700-11: #8a3b12;
+  --lg-orange-700-12: #945f07;
+  --lg-orange-700-13: #7c2d12;
+  --lg-orange-700-14: #9c3d09;
+  --lg-orange-700-2: #985b00;
+  --lg-orange-700-3: #996206;
+  --lg-orange-700-4: #9d5705;
+  --lg-orange-700-5: #9d5900;
+  --lg-orange-700-6: #92400e;
+  --lg-orange-700-7: #8a4b08;
+  --lg-orange-700-8: #935f0b;
+  --lg-orange-700-9: #8a4708;
+  --lg-orange-750: #7a4a00;
+  --lg-orange-750-2: #8a5200;
+  --lg-orange-750-3: #713f12;
+  --lg-orange-800: #6b3a06;
+  --lg-orange-850: #4a3005;
+  --lg-amber-50: #fff6e5;
+  --lg-amber-50-2: #fbf4dd;
+  --lg-amber-50-3: #fcf4e3;
+  --lg-amber-50-4: #fff9e8;
+  --lg-amber-50-5: #fff6e0;
+  --lg-amber-100: #f0ead0;
+  --lg-amber-100-2: #fef3c7;
+  --lg-amber-100-3: #fff4d6;
+  --lg-amber-150: #f0dcb8;
+  --lg-amber-150-2: #f0e2c8;
+  --lg-amber-150-3: #f0e6c8;
+  --lg-amber-150-4: #f0e0b8;
+  --lg-amber-150-5: #eddfc4;
+  --lg-amber-200: #f0dcb0;
+  --lg-amber-200-2: #f5d99a;
+  --lg-amber-200-3: #f0d8a0;
+  --lg-amber-200-4: #f0dcb4;
+  --lg-amber-200-5: #f0d9a8;
+  --lg-amber-200-6: #e9d3a8;
+  --lg-amber-200-7: #f1d9ad;
+  --lg-amber-250: #f0d98a;
+  --lg-amber-250-2: #fde68a;
+  --lg-amber-250-3: #e8cf9a;
+  --lg-amber-250-4: #f0d58a;
+  --lg-amber-300: #e3cf8a;
+  --lg-amber-300-2: #f0c674;
+  --lg-amber-300-3: #f0c36d;
+  --lg-amber-550: #b4832a;
+  --lg-amber-550-2: #e0a400;
+  --lg-amber-550-3: #e6b800;
+  --lg-amber-550-4: #e0a10f;
+  --lg-amber-600: #b07a10;
+  --lg-amber-650: #816637;
+  --lg-amber-650-2: #83652e;
+  --lg-amber-700: #816618;
+  --lg-amber-700-2: #6f5626;
+  --lg-amber-700-3: #8a6414;
+  --lg-amber-700-4: #8f5e00;
+  --lg-amber-700-5: #9a6b00;
+  --lg-amber-750: #826700;
+  --lg-amber-750-2: #7a5600;
+  --lg-amber-750-3: #8a5a00;
+  --lg-amber-750-4: #7a5410;
+  --lg-amber-750-5: #7a4f00;
+  --lg-amber-750-6: #7e670d;
+  --lg-amber-750-7: #8a6100;
+  --lg-amber-750-8: #6b5312;
+  --lg-amber-800: #6b5600;
+  --lg-amber-800-2: #6b4e00;
+  --lg-amber-800-3: #5c3d00;
+  --lg-olive-650: #65a30d;
+  --lg-olive-750: #497609;
+  --lg-olive-750-2: #5a6b1f;
+  --lg-olive-850: #2c4605;
+  --lg-green-100: #d1fae5;
+  --lg-green-150: #bbf7d0;
+  --lg-green-150-2: #cfe6cf;
+  --lg-green-150-3: #cde3d2;
+  --lg-green-200: #a7f3d0;
+  --lg-green-200-2: #bfe3c9;
+  --lg-green-200-3: #bfe0bf;
+  --lg-green-200-4: #b7e2c8;
+  --lg-green-200-5: #bfe3d3;
+  --lg-green-250: #9fd3b6;
+  --lg-green-300: #8fd19e;
+  --lg-green-600: #4c9a2a;
+  --lg-green-600-2: #3b8a4f;
+  --lg-green-600-3: #4f7a63;
+  --lg-green-600-4: #3f8f4f;
+  --lg-green-650: #387746;
+  --lg-green-650-2: #2f7d3f;
+  --lg-green-700: #14793a;
+  --lg-green-700-2: #2c7847;
+  --lg-green-700-3: #2c7730;
+  --lg-green-700-4: #15875e;
+  --lg-green-750: #256029;
+  --lg-green-750-2: #166534;
+  --lg-green-750-3: #1d6b3e;
+  --lg-green-750-4: #117b38;
+  --lg-green-750-5: #28503a;
+  --lg-green-750-6: #1c6b33;
+  --lg-green-800: #11603a;
+  --lg-green-800-2: #14532d;
+  --lg-green-800-3: #0f5c2c;
+  --lg-green-800-4: #155d2b;
+  --lg-teal-600: #498781;
+  --lg-teal-600-2: #10b981;
+  --lg-teal-600-3: #14b8a6;
+  --lg-teal-700: #06738e;
+  --lg-teal-700-2: #26746c;
+  --lg-teal-700-3: #0e728e;
+  --lg-teal-700-4: #0b7285;
+  --lg-teal-700-5: #2b746a;
+  --lg-teal-750: #107856;
+  --lg-teal-750-2: #0a766c;
+  --lg-teal-750-3: #0f766e;
+  --lg-teal-750-4: #0f6b7a;
+  --lg-teal-750-5: #047857;
+  --lg-teal-800: #0b5e56;
+  --lg-cyan-650: #0b6ea8;
+  --lg-cyan-700: #28527a;
+  --lg-cyan-700-2: #0369a1;
+  --lg-cyan-800: #003b5c;
+  --lg-blue-50: #e0edff;
+  --lg-blue-50-2: #e6f0ff;
+  --lg-blue-100: #d6e5f7;
+  --lg-blue-100-2: #cfe3fb;
+  --lg-blue-100-3: #c9defa;
+  --lg-blue-150: #cbd5e1;
+  --lg-blue-150-2: #bfdbfe;
+  --lg-blue-200: #a9c7e8;
+  --lg-blue-350: #9aa4b2;
+  --lg-blue-450: #3b5bdb;
+  --lg-map-point: #2563eb;  /* points drawn on the GIS map */
+  --lg-blue-500: #0b61ee;
+  --lg-blue-500-2: #2876d2;
+  --lg-blue-500-3: #1d4ed8;
+  --lg-blue-500-4: #2162d9;
+  --lg-blue-500-5: #3a63c0;
+  --lg-blue-500-6: #3764cd;
+  --lg-blue-550: #6b7280;
+  --lg-blue-550-2: #2e6cac;
+  --lg-blue-550-3: #246abd;
+  --lg-blue-600: #1e40af;
+  --lg-blue-600-2: #5b6470;
+  --lg-blue-600-3: #31479b;
+  --lg-blue-600-4: #2f5ea8;
+  --lg-blue-650: #475569;
+  --lg-blue-650-2: #274690;
+  --lg-blue-650-3: #4b5563;
+  --lg-blue-650-4: #1e3a8a;
+  --lg-blue-750: #374151;
+  --lg-blue-750-2: #1d2b6b;
+  --lg-blue-750-3: #0b2f78;
+  --lg-blue-850: #1f2937;
+  --lg-blue-900: #111827;
+  --lg-violet-50: #f3e8ff;
+  --lg-violet-100: #ddd6fe;
+  --lg-violet-150: #c4b5fd;
+  --lg-violet-400: #7c3aed;
+  --lg-violet-450: #6a4bd0;
+  --lg-violet-500: #6d28d9;
+  --lg-violet-500-2: #5a3fc0;
+  --lg-violet-750: #3b1a6b;
+  --lg-magenta-100: #fbcfe8;
+  --lg-magenta-400: #ec4899;
+  --lg-magenta-500: #aa4a63;
+  --lg-magenta-550: #c32069;
+  --lg-magenta-600: #be185d;
+  --lg-magenta-650: #9f1239;
+  --lg-magenta-700: #a4004b;
+
+  /* ---- Type ---------------------------------------------------------------- */
+  --lg-font: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --lg-fs-xs: 11px;
+  --lg-fs-sm: 12px;
+  --lg-fs-md: 13px;
+  --lg-fs-base: 14px;
+  --lg-fs-lg: 16px;
+  --lg-fs-xl: 18px;
+  --lg-fs-2xl: 22px;
+  --lg-fs-3xl: 26px;   /* headline figures on dashboards and tiles */
+  --lg-fs-4xl: 28px;
+  --lg-fs-5xl: 30px;
+
+  /* ---- Form controls (build 55, styling fixes) ------------------------------ */
+  --lg-control-h: 36px;        /* one height for every input, select and line box */
+  --lg-check-size: 16px;       /* one checkbox size */
+  --lg-check-gap: 8px;         /* checkbox to its words */
+  --lg-form-label-w: 180px;    /* the label column on a settings page (at least) */
+  --lg-disabled-bg: #f1f3f5;   /* a read-only field: grey wash */
+  --lg-disabled-ink: #5c626e;  /* its text, the muted ink */
+  --lg-disabled-bd: #d3d7dc;   /* its border, quieter than an editable one */
+
+  /* ---- Space (4px steps) ------------------------------------------------- */
+  --lg-sp-1: 4px;
+  --lg-sp-2: 8px;
+  --lg-sp-3: 12px;
+  --lg-sp-4: 16px;
+  --lg-sp-5: 20px;
+  --lg-sp-6: 24px;
+  --lg-sp-7: 28px;
+  --lg-sp-8: 32px;
+  --lg-sp-9: 36px;    /* one step past the scale, for the few wide insets that had it */
+
+  /* ---- Radii and shadows --------------------------------------------------- */
+  --lg-r-sm: 4px;
+  --lg-r-md: 6px;
+  --lg-r-lg: 10px;
+  --lg-shadow-1: 0 1px 3px rgba(20, 20, 40, .05);
+  --lg-shadow-2: 0 4px 14px rgba(20, 20, 40, .12);
+  --lg-shadow-3: 0 12px 32px rgba(20, 20, 40, .18);
+
+  /* ---- Focus ring ---------------------------------------------------------- */
+  --lg-focus-width: 3px;
+  --lg-focus-offset: 2px;
+
+  /* ---- Layout -------------------------------------------------------------- */
+  --lg-app-max: 1240px;       /* the screen card's maximum width */
+  /* Breakpoints are 640, 960 and 1240px. Custom properties cannot be used in a
+     media query, so they are written out in each @media and named here. */
+}

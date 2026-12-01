@@ -1,0 +1,12 @@
+NAR_NO,PROPERTY_NO,ASSESSMENT_NO,PROPERTY_ADDRESS,ROLE,SHARE,START_DATE,END_DATE
+10001,P100001,,"158 Beardy Street, Armidale",OWN,,01/02/2004,
+10001,P100001,,"158 Beardy Street, Armidale",RPY,,01/02/2004,
+10002,P100002,,"47 Kentucky Street, Armidale",OWN,0.5,15/06/2009,
+10003,P100002,,"47 Kentucky Street, Armidale",OWN,50,15/06/2009,
+10004,P100006,,"40 John Street, Camden",OWN,,05/05/2011,
+10004,P100007,,"Liverpool Road, Chullora",OWN,,05/05/2011,
+10005,,,"9 Poplar Avenue, Elizabeth Hills",OWN,,21/01/2013,
+10006,,,"9 Poplar Avenue, Elizabeth Hills",RPY,,21/01/2013,
+10007,A-0008,,"2 Worth Street, Chullora",OCC,,11/09/2015,
+10008,A-9999,,"17 Nowhere Lane, Faketown",OWN,,03/02/2020,
+10010,P100003,,"135 Rusden Street, Armidale",OWN,,15/04/2001,30/09/2021

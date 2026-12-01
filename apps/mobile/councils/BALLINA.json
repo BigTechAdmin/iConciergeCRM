@@ -1,0 +1,41 @@
+{
+  "code": "BALLINA",
+  "distribution": "store",
+  "notes": "WORKED EXAMPLE, not a customer. Colour only, and a bootstrap document on the council's main website rather than on the API host — which is the point of it: if resident.ballina.nsw.gov.au is what moved, a bootstrap living there could not tell anybody where it went.",
+  "council": {
+    "name": "Ballina Shire Council",
+    "shortName": "Ballina",
+    "state": "NSW"
+  },
+  "app": {
+    "displayName": "Ballina",
+    "storeName": "Ballina Shire Council",
+    "slug": "ballina-resident",
+    "scheme": "ballinacouncil",
+    "version": "1.0.0",
+    "iosBundleIdentifier": "au.gov.nsw.ballina.resident",
+    "androidPackage": "au.gov.nsw.ballina.resident"
+  },
+  "api": {
+    "url": "https://resident.ballina.nsw.gov.au",
+    "configUrl": "https://www.ballina.nsw.gov.au/.well-known/lgerp-resident.json",
+    "councilCode": "BALLINA"
+  },
+  "brand": {
+    "colour": "#1f4d3a",
+    "logo": null
+  },
+  "support": {
+    "phone": "02 6686 4444",
+    "url": null,
+    "email": "council@ballina.nsw.gov.au"
+  },
+  "store": {
+    "expoOwner": "ballina-shire-council",
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": "https://www.ballina.nsw.gov.au/privacy"
+  }
+}

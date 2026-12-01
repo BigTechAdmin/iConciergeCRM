@@ -1,0 +1,27 @@
+-- =============================================================================
+-- 0128_permit_type_wording.sql  —  what each shipped permit type asks for.
+--
+-- Migration 0281 gave property.permit_type its own wording (asks_location,
+-- location_label, location_hint, description_label, description_hint,
+-- details_heading) so that a companion animal registration stops asking a
+-- resident for a "description of works", and it filled that wording in for the
+-- 54 permit types this product ships (seeds 0045 and 0046).
+--
+-- That backfill reaches a council UPGRADING, whose catalogue already exists. It
+-- reaches a FRESH install not at all: run.js applies every migration before the
+-- first seed, so when 0281 ran this database had no permit types in it, and the
+-- catalogue arrives afterwards from seeds 0045 and 0046. This file is the second
+-- call site. It runs the very same function, so the two paths cannot drift apart
+-- and the wording lives in exactly one place.
+--
+-- Not demonstration data, so no fence: a council that installs with
+-- `seed --clean` still needs its application form to make sense.
+--
+-- Idempotent and non destructive. The function writes each column only where it
+-- is NULL, so a council that has already reworded a permit type keeps its own
+-- words, and a type the council added itself is left alone entirely (the API
+-- resolves those from the type's category, which is a better answer than a guess
+-- frozen into a seed).
+-- =============================================================================
+
+SELECT property.permit_type_default_wording();

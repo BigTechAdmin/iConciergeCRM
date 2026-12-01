@@ -1,0 +1,22 @@
+-- =============================================================================
+-- 0162 — Every dangerous dog declaration is carried onto the animal register.
+--
+-- WHY THIS EXISTS AS WELL AS THE MIGRATION. From the companion animals delivery
+-- a declaration is about an ANIMAL on the register rather than a note typed at a
+-- property, so every declaration has to have one. Migration 0319 defines the
+-- carry-over as property.carry_declarations_onto_animals() and calls it, which
+-- covers a council upgrading: its declarations are already in the table when the
+-- migration runs.
+--
+-- A FRESH INSTALL IS THE OTHER WAY ROUND. The migrations run first against an
+-- empty table, and the declarations arrive afterwards with the data load, so
+-- there is nothing for the migration to carry and the load has to ask again.
+-- This file asks. It is the same function, so the two paths cannot disagree, and
+-- it is safe to run on every load: the function only looks at declarations that
+-- have no animal yet, and returns the number it carried.
+--
+-- IT IS NOT DEMONSTRATION DATA and is deliberately not fenced. A council loading
+-- its own converted dangerous dog register through the data load needs the same
+-- carry-over, and `node run.js seed --clean` must not take it away.
+-- =============================================================================
+SELECT property.carry_declarations_onto_animals();

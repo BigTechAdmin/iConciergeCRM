@@ -1,0 +1,32 @@
+/* Build 27: the appointments calendar (Day, Week, Month). Colours are the council theme's tokens. */
+.lg-appt-cal__key { display: inline-flex; gap: var(--lg-sp-3); flex-wrap: wrap; font-size: var(--lg-fs-sm); color: var(--lg-mut); }
+.lg-appt-cal__keyitem { display: inline-flex; align-items: center; gap: var(--lg-sp-1); }
+.lg-appt-cal__swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+.lg-appt-cal__grid { display: grid; grid-template-columns: 56px repeat(7, minmax(110px, 1fr)); border: 1px solid var(--lg-grey-100); border-radius: var(--lg-r-md); overflow: auto; background: var(--lg-white); }
+.lg-appt-cal__grid--day { grid-template-columns: 56px minmax(240px, 1fr); }
+.lg-appt-cal__corner, .lg-appt-cal__colhead { position: sticky; top: 0; z-index: 2; background: var(--lg-surface); border-bottom: 1px solid var(--lg-grey-100); padding: var(--lg-sp-2); font-weight: 700; font-size: var(--lg-fs-sm); text-align: center; }
+.lg-appt-cal__colhead--today { color: var(--lg-brand); box-shadow: inset 0 -3px 0 var(--lg-brand); }
+.lg-appt-cal__times { grid-row: 2; grid-column: 1; border-right: 1px solid var(--lg-grey-100); }
+.lg-appt-cal__time { height: var(--lg-appt-hour-px); font-size: var(--lg-fs-xs); color: var(--lg-mut); text-align: right; padding: 2px var(--lg-sp-2) 0 0; box-sizing: border-box; }
+.lg-appt-cal__col { grid-row: 2; position: relative; border-right: 1px solid var(--lg-grey-50); min-height: calc(var(--lg-appt-hours) * var(--lg-appt-hour-px)); }
+.lg-appt-cal__slot { display: block; width: 100%; height: var(--lg-appt-hour-px); border: 0; border-bottom: 1px solid var(--lg-grey-50); background: transparent; cursor: pointer; padding: 0; }
+.lg-appt-cal__slot:hover, .lg-appt-cal__slot:focus-visible { background: var(--lg-brand-wash); }
+.lg-appt-cal__event { position: absolute; top: var(--lg-appt-top); height: var(--lg-appt-h); left: calc(var(--lg-appt-left) + 2px); width: calc(var(--lg-appt-w) - 4px); z-index: 1; overflow: hidden; text-align: left; border-radius: var(--lg-r-sm); padding: 2px var(--lg-sp-2); border: 1px solid transparent; cursor: pointer; font-size: var(--lg-fs-xs); line-height: 1.25; display: flex; flex-direction: column; }
+.lg-appt-cal__etime { font-weight: 700; }
+.lg-appt-cal__ename { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lg-appt-cal__esub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lg-appt-cal__event--confirmed { background: var(--lg-brand); color: var(--lg-white); }
+.lg-appt-cal__event--pending_confirmation { background: var(--lg-amber-100-2); color: var(--lg-ink); border-color: var(--lg-orange-150); }
+.lg-appt-cal__event--checked_in { background: var(--lg-green-150); color: var(--lg-ink); border-color: var(--lg-success); }
+.lg-appt-cal__event--checked_out, .lg-appt-cal__event--completed { background: var(--lg-grey-50); color: var(--lg-ink); border-color: var(--lg-grey-100); }
+.lg-appt-cal__event--cancelled { background: var(--lg-grey-50); color: var(--lg-mut); border-color: var(--lg-grey-100); text-decoration: line-through; }
+.lg-appt-cal__event--no_show { background: var(--lg-red-50); color: var(--lg-ink); border-color: var(--lg-danger); }
+.lg-appt-cal__month { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: 1px solid var(--lg-grey-100); border-radius: var(--lg-r-md); overflow: hidden; background: var(--lg-white); }
+.lg-appt-cal__dow { background: var(--lg-surface); padding: var(--lg-sp-2); font-weight: 700; font-size: var(--lg-fs-sm); text-align: center; border-bottom: 1px solid var(--lg-grey-100); }
+.lg-appt-cal__cell { min-height: 110px; border-right: 1px solid var(--lg-grey-50); border-bottom: 1px solid var(--lg-grey-50); padding: var(--lg-sp-1); display: flex; flex-direction: column; gap: 2px; }
+.lg-appt-cal__cell--out { background: var(--lg-page); color: var(--lg-mut); }
+.lg-appt-cal__cell--today { box-shadow: inset 0 0 0 2px var(--lg-brand); }
+.lg-appt-cal__daynum { border: 0; background: transparent; font-weight: 700; cursor: pointer; padding: 2px var(--lg-sp-1); color: inherit; }
+.lg-appt-cal__add { border: 1px solid var(--lg-grey-100); background: var(--lg-white); border-radius: var(--lg-r-sm); cursor: pointer; width: 22px; height: 22px; line-height: 1; color: var(--lg-brand); }
+.lg-appt-cal__chip { border: 1px solid transparent; border-radius: var(--lg-r-sm); padding: 1px var(--lg-sp-1); font-size: var(--lg-fs-xs); text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+.lg-appt-cal__more { border: 0; background: transparent; color: var(--lg-brand); font-size: var(--lg-fs-xs); text-align: left; cursor: pointer; padding: 0 var(--lg-sp-1); }

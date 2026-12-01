@@ -1,0 +1,11 @@
+NAR_NO,NAME_TYPE,TITLE,GIVEN_NAMES,SURNAME,COMPANY_NAME,ABN,STATUS,MERGED_INTO,DATE_CREATED
+10001,P,Ms,Harriet Jane,Okonkwo-Bell,,,A,,14/03/2004
+10002,P,Mr,Desmond,Faulkner,,,A,,02/07/2009
+10003,P,Mr,Desmond,FAULKNER,,,A,,19/11/2016
+10004,C,,,,Wattlebrook Holdings Pty Ltd,51 824 753 556,A,,05/05/2011
+10005,P,Mrs,Priya,Ramaswamy,,,A,,21/01/2013
+10006,P,Mrs,Priya,Ramaswamy,,,I,10005,30/06/2018
+10007,P,Dr,Tomasz,Wierzbicki,,,A,,11/09/2015
+10008,P,Mr,Tomasz,Wierzbicki,,,A,,03/02/2020
+10009,O,,,,Northside Netball Association Inc,,A,,27/08/2012
+10010,P,Ms,Aroha,Ngata,,,D,,15/04/2001

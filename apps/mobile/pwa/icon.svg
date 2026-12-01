@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="LGERP Resident">
+  <title>LGERP Resident</title>
+  <rect width="512" height="512" rx="113" fill="#0b5e56"/>
+  <g fill="#ffffff">
+    <circle cx="256.0" cy="256.0" r="144.4" fill="none" stroke="#ffffff" stroke-width="19.7"/>
+    <rect x="188.2" y="254.4" width="95.2" height="76.2"/>
+    <rect x="290.4" y="227.4" width="33.3" height="103.2"/>
+    <rect x="195.7" y="336.9" width="120.6" height="14.3"/>
+    <path d="M 217.2 204.6 A 42.9 42.9 0 0 1 294.8 204.6" fill="none" stroke="#ffffff" stroke-width="16.5" stroke-linecap="round"/>
+    <path d="M 191.3 192.5 A 71.4 71.4 0 0 1 320.7 192.5" fill="none" stroke="#ffffff" stroke-width="16.5" stroke-linecap="round"/>
+    <circle cx="256.0" cy="222.7" r="12.1"/>
+    <rect x="205.7" y="269.6" width="16.5" height="16.5" fill="#0b5e56"/>
+    <rect x="242.2" y="269.6" width="16.5" height="16.5" fill="#0b5e56"/>
+    <rect x="205.7" y="300.8" width="16.5" height="16.5" fill="#0b5e56"/>
+    <rect x="242.2" y="300.8" width="16.5" height="16.5" fill="#0b5e56"/>
+  </g>
+</svg>

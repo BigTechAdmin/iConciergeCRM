@@ -1,0 +1,58 @@
+/* Build 58 (Changes v18): counter receipting by receipt type. */
+.lg-cr { display: flex; flex-direction: column; gap: 14px; }
+.lg-cr__box { border: 1px solid var(--lg-line); border-radius: 8px; padding: 14px 16px; background: var(--lg-white); }
+.lg-cr__h { font-size: var(--lg-fs-md, 14px); font-weight: 700; margin: 0 0 10px; }
+.lg-cr__row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.lg-cr__filter { max-width: 420px; margin-bottom: 8px; }
+.lg-cr__lines td { vertical-align: top; }
+.lg-cr__lines select.lg-input { min-width: 280px; }
+.lg-cr__qty { width: 80px; }
+.lg-cr__amt { width: 120px; }
+.lg-cr__bsb { width: 150px; }
+.lg-cr__tender-details { display: flex; gap: 6px; flex-wrap: wrap; }
+.lg-cr__row-actions { white-space: nowrap; }
+.lg-cr__row-actions > * + * { margin-left: 6px; }
+.lg-cr__summary { display: flex; gap: 24px; justify-content: flex-end; margin-top: 10px; font-size: var(--lg-fs-md, 14px); }
+.lg-cr__finish { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.lg-cr__finish .lg-btn { margin-left: auto; }
+.lg-cr__format { margin: 0; }
+.lg-cr__check { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; }
+.lg-cr__done { border: 1px solid var(--lg-line); border-left: 4px solid var(--lg-brand); border-radius: 8px; padding: 10px 14px; }
+.lg-cr__actions { display: inline-flex; gap: 6px; margin-left: 12px; flex-wrap: wrap; vertical-align: middle; }
+.lg-cr__email { display: inline-flex; gap: 6px; align-items: center; }
+.lg-cr__email .lg-input { width: 220px; margin: 0; }
+.lg-cr__toolbar { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+.lg-cr__toolbar .lg-label { margin: 0; }
+.lg-cr__tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--lg-line); }
+.lg-cr__tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 14px; cursor: pointer; font: inherit; color: var(--lg-mut); }
+.lg-cr__tab--on { border-bottom-color: var(--lg-brand); color: inherit; font-weight: 700; }
+.lg-cr__form { display: flex; flex-direction: column; gap: 10px; }
+.lg-cr__form--wide { max-width: 620px; }
+.lg-cr__warn { color: var(--lg-danger-text); font-size: var(--lg-fs-sm, 12px); }
+.lg-cr__view { border: 1px solid var(--lg-line); border-radius: 8px; padding: 14px; }
+.lg-cr__view table { width: 100%; border-collapse: collapse; }
+.lg-cr__view .r { text-align: right; }
+.lg-cr__view .tot td { border-top: 1px solid var(--lg-line); font-weight: 700; }
+.lg-cr__view .small, .lg-cr__view .muted { color: var(--lg-mut); font-size: var(--lg-fs-sm, 12px); }
+.lg-cr__cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.lg-cr__card { border: 1px solid var(--lg-line); border-radius: 8px; padding: 10px 12px; background: var(--lg-white); }
+.lg-cr__card-label { font-size: var(--lg-fs-sm, 12px); color: var(--lg-mut); text-transform: uppercase; letter-spacing: 0.03em; }
+.lg-cr__card-value { font-size: 20px; font-weight: 800; margin: 2px 0; }
+.lg-cr-print-frame { position: fixed; right: 0; bottom: 0; width: 0; height: 0; border: 0; }
+
+/* Build 59 (Changes v19): who is paying, card and PIN pad. */
+.lg-cr__payer { position: relative; min-width: 320px; flex: 1; }
+.lg-cr__payer-chosen { display: flex; align-items: center; gap: var(--lg-sp-2); padding: 8px 0; }
+.lg-cr__hits { list-style: none; margin: 4px 0 0; padding: 0; border: 1px solid var(--lg-bd); border-radius: 6px; max-height: 260px; overflow: auto; background: var(--lg-surface); }
+.lg-cr__hits > li { border-bottom: 1px solid var(--lg-row-rule); }
+.lg-cr__hits > li.lg-hint { padding: 8px 10px; }
+.lg-cr__hit { display: block; width: 100%; text-align: left; padding: 8px 10px; background: none; border: 0; cursor: pointer; font: inherit; }
+.lg-cr__hit:hover, .lg-cr__hit:focus-visible { background: var(--lg-brand-tint); }
+.lg-cr__newcust { margin-top: var(--lg-sp-2); padding: var(--lg-sp-3); border: 1px dashed var(--lg-bd); border-radius: 6px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--lg-sp-2); }
+.lg-cr__newcust > .lg-err, .lg-cr__newcust > .lg-cr__check, .lg-cr__newcust > .lg-cr__actions { grid-column: 1 / -1; }
+.lg-cr__card { margin-top: var(--lg-sp-3); padding: var(--lg-sp-3); border: 1px solid var(--lg-bd); border-radius: 6px; max-width: 560px; }
+.lg-cr__pinpad { max-width: 320px; margin-top: var(--lg-sp-2); }
+.lg-cr__pinmsg { margin-top: var(--lg-sp-2); padding: 8px 10px; background: var(--lg-warning-wash); border-radius: 6px; }
+.lg-cr__foot-amt { text-align: left; }
+.lg-cr__bulkbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--lg-sp-2); padding: 8px 10px; background: var(--lg-brand-tint); border-radius: 6px; }
+.lg-cr__fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }

@@ -1,0 +1,114 @@
+-- =============================================================================
+-- 0126_who_may_read_a_residents_circumstances.sql
+--
+-- `rates.hardship_read` REACHES EVERY ROLE THAT ALREADY ASSESSES HARDSHIP.
+--
+-- -----------------------------------------------------------------------------
+-- WHAT THIS IS FOR
+-- -----------------------------------------------------------------------------
+-- A hardship application is the most sensitive thing the rates module holds: the
+-- reason for hardship in the resident's own words, the household's income and
+-- expenses line by line, the pension type, the Centrelink reference, the
+-- pensioner concession card number, and a scan of the Centrelink income
+-- statement behind all of it. Until now the whole of that was readable on
+-- `rates.view`, which is the permission a council gives a counter officer on
+-- their first day. It is now readable on `rates.view` plus
+-- `rates.hardship_read`, applied to the application, its reason, its documents
+-- and the low-code query runner together. The whole argument, including what was
+-- reachable and by which shipped role, is in
+-- apps/api/src/rates/hardship-access.ts.
+--
+-- What stays on `rates.view` is the fact that an application exists: which
+-- assessment, which address, who applied, what relief was sought, what stage it
+-- is at, for how much, and when it was lodged and decided. A rates officer
+-- taking a payment at a counter needs that, so they do not start recovery
+-- against somebody the council has already agreed terms with. They do not need
+-- to read that the applicant lost their job.
+--
+-- -----------------------------------------------------------------------------
+-- WHY A GRANT IS NEEDED AT ALL, AND WHY IT IS THIS SHAPE
+-- -----------------------------------------------------------------------------
+-- A new permission is one that NO EXISTING ROLE HOLDS, and a new permission that
+-- nobody holds is a feature locked out of every install until somebody edits a
+-- role by hand. That is a real cost and it is the reason `governance.confidential`
+-- was reused rather than a new permission invented for the report attachments
+-- round. Here it is handled rather than accepted, in three parts:
+--
+--   1. `hasPermission` honours wildcards (apps/api/src/auth/auth.decorators.ts),
+--      so `administrator` ('*') and `rates_officer` ('rates.*') hold the new
+--      permission the moment it exists. Nothing to do for those two.
+--
+--   2. `finance_officer` is the role that actually assesses hardship in a council
+--      and it carries an EXPLICIT permission list, including 'rates.hardship' and
+--      NOT 'rates.edit'. A wildcard does not reach it, so without this file the
+--      one shipped role whose job this is could decide an application it could no
+--      longer read: an outage on a council's Monday morning, and precisely the
+--      failure this file exists to prevent.
+--
+--   3. The predicate is `holds rates.hardship` rather than
+--      `code = 'finance_officer'`, and that is the point of the shape. A council
+--      that has been running LGERP for a year has its OWN roles. Whichever of
+--      them it granted 'rates.hardship' to is the population it already decided
+--      may assess hardship, which means it has already made this decision; the
+--      only thing this file does is keep those people able to do the job they
+--      were already doing. A council role granted 'rates.*' is covered by the
+--      wildcard and is deliberately left alone rather than having a redundant
+--      string appended to it.
+--
+-- WHO DELIBERATELY DOES NOT GET IT, because this is the change and not a
+-- side-effect of it:
+--
+--   read_only        ('rates.view', 'lowcode.run', and a dozen other module
+--                     views). The counter and enquiries role. Keeps the fact of
+--                     the application; loses the reason, the means test and the
+--                     documents.
+--   records_officer  ('rates.view', 'lowcode.*', 'property.*', 'customers.*').
+--                     The sharpest case that existed, because 'lowcode.*' let it
+--                     BUILD a query over property.hardship_application and export
+--                     the whole register. Same outcome: the fact, not the reason.
+--   records_manager  (disposal and privacy permissions, no 'rates.view' at all).
+--                     Unchanged. It can already list the FILE NAMES on a hardship
+--                     file through GET /api/records/file/... on 'disposal.view',
+--                     which is a records function, and it still cannot download
+--                     one, because that goes through /api/attachments and now asks
+--                     for 'rates.hardship_read'.
+--
+-- A council that wants a community support officer or a team leader to read
+-- hardship applications without the power to decide one, or to write money off,
+-- can now say exactly that: 'rates.hardship_read' is offered in the role editor
+-- (Administration -> Users & Roles) as its own tick. That separation is the
+-- reason a new permission was added instead of reusing 'rates.hardship', which is
+-- a money authority as well as a privacy one.
+--
+-- -----------------------------------------------------------------------------
+-- WHY A SEED AND NOT A MIGRATION
+-- -----------------------------------------------------------------------------
+-- Both populations are covered by a seed alone, so there is no second copy of
+-- this statement to keep in step with the first:
+--
+--   A FRESH INSTALL runs every migration and then every seed (db/run.js), so
+--   'finance_officer' already exists (migration 0055) by the time this file runs,
+--   and so does every role created by a LATER seed than 0055 (0086, 0091, 0097,
+--   0112, 0113), which is exactly the population a migration would have MISSED.
+--   That is the bug db/seed/0110 was written to repair, and this file avoids it by
+--   being a seed in the first place.
+--
+--   AN EXISTING INSTALL has not applied this filename, so it runs on the next
+--   upgrade. A seed already recorded as applied is never re-read, which is why
+--   this is a new file rather than an edit to 0055 or 0086.
+--
+-- No migration is needed for anything else either: this change adds no table, no
+-- column and no function. `gov_report` needed migration 0275 because whether a
+-- report may be read depends on the ROW. Nothing about a hardship application
+-- depends on the row, so the rule is a permission test and not a predicate, and
+-- it costs no query on any path.
+--
+-- Written as a DISTINCT union, the way 0097, 0110 and 0244 write it: it cannot
+-- remove a permission an administrator granted by hand, and re-seeding changes
+-- nothing.
+-- =============================================================================
+
+UPDATE platform.app_role
+   SET permissions = ARRAY(SELECT DISTINCT unnest(permissions || ARRAY['rates.hardship_read']))
+ WHERE 'rates.hardship' = ANY(permissions)
+   AND NOT (permissions @> ARRAY['rates.hardship_read']);

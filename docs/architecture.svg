@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#7a5a99"/>
+    </marker>
+    <style>
+      .lbl{fill:#333;font-size:14px}
+      .sub{fill:#666;font-size:11.5px}
+      .box{rx:10;stroke-width:1.5}
+      .title{fill:#fff;font-size:15px;font-weight:600}
+      .tag{fill:#4b2367;font-size:12px;font-weight:600}
+      .flow{stroke:#7a5a99;stroke-width:2;fill:none}
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1040" height="700" fill="#f6f4f8"/>
+  <text x="30" y="38" fill="#4b2367" font-size="22" font-weight="700">Production Architecture — UpCloud</text>
+  <text x="30" y="60" class="sub" font-size="13">Stateless, horizontally scalable, no IIS. Sized for 200+ concurrent users with headroom.</text>
+
+  <!-- Actors -->
+  <rect x="150" y="86" width="300" height="58" rx="10" fill="#fff" stroke="#c9bcd6"/>
+  <text x="300" y="110" text-anchor="middle" class="lbl" font-weight="600">Council staff</text>
+  <text x="300" y="129" text-anchor="middle" class="sub">Web browsers (React app)</text>
+  <rect x="590" y="86" width="300" height="58" rx="10" fill="#fff" stroke="#c9bcd6"/>
+  <text x="740" y="110" text-anchor="middle" class="lbl" font-weight="600">Residents</text>
+  <text x="740" y="129" text-anchor="middle" class="sub">Native mobile app (iOS / Android)</text>
+
+  <text x="520" y="170" text-anchor="middle" class="tag">HTTPS / TLS  (encrypted, public internet)</text>
+  <path class="flow" d="M300,144 L300,186" marker-end="url(#arw)"/>
+  <path class="flow" d="M740,144 L740,186" marker-end="url(#arw)"/>
+
+  <!-- UpCloud boundary -->
+  <rect x="30" y="188" width="980" height="470" rx="14" fill="#ffffff" stroke="#4b2367" stroke-dasharray="6 5" stroke-width="1.5"/>
+  <text x="48" y="210" class="tag">UpCloud region  ·  private network (SDN)  ·  firewall</text>
+
+  <!-- Load Balancer -->
+  <rect x="300" y="224" width="440" height="56" rx="10" fill="#4b2367"/>
+  <text x="520" y="248" text-anchor="middle" class="title">Managed Load Balancer</text>
+  <text x="520" y="267" text-anchor="middle" fill="#e5d9f0" font-size="11.5">TLS termination · health checks · spreads traffic across API instances</text>
+
+  <path class="flow" d="M430,280 L430,318" marker-end="url(#arw)"/>
+  <path class="flow" d="M610,280 L610,318" marker-end="url(#arw)"/>
+
+  <!-- API instances -->
+  <rect x="300" y="320" width="205" height="72" rx="10" fill="#6b4a8a"/>
+  <text x="402" y="345" text-anchor="middle" class="title">API instance #1</text>
+  <text x="402" y="364" text-anchor="middle" fill="#eadff5" font-size="11">NestJS in Docker</text>
+  <text x="402" y="380" text-anchor="middle" fill="#eadff5" font-size="11">stateless</text>
+  <rect x="535" y="320" width="205" height="72" rx="10" fill="#6b4a8a"/>
+  <text x="637" y="345" text-anchor="middle" class="title">API instance #2</text>
+  <text x="637" y="364" text-anchor="middle" fill="#eadff5" font-size="11">NestJS in Docker</text>
+  <text x="637" y="380" text-anchor="middle" fill="#eadff5" font-size="11">stateless</text>
+
+  <!-- Static web + object storage (right column) -->
+  <rect x="790" y="224" width="200" height="72" rx="10" fill="#fff" stroke="#c9bcd6"/>
+  <text x="890" y="250" text-anchor="middle" class="lbl" font-weight="600">Static Web</text>
+  <text x="890" y="268" text-anchor="middle" class="sub">React build served via</text>
+  <text x="890" y="283" text-anchor="middle" class="sub">Object Storage / CDN</text>
+
+  <rect x="790" y="320" width="200" height="72" rx="10" fill="#fff" stroke="#c9bcd6"/>
+  <text x="890" y="346" text-anchor="middle" class="lbl" font-weight="600">Object Storage</text>
+  <text x="890" y="364" text-anchor="middle" class="sub">attachments &amp; media</text>
+  <text x="890" y="379" text-anchor="middle" class="sub">(S3-compatible)</text>
+  <path class="flow" d="M740,360 L788,360" marker-end="url(#arw)"/>
+
+  <!-- Connection pool -->
+  <path class="flow" d="M430,392 L430,430" marker-end="url(#arw)"/>
+  <path class="flow" d="M610,392 L610,430" marker-end="url(#arw)"/>
+  <rect x="300" y="432" width="440" height="52" rx="10" fill="#8a6ba8"/>
+  <text x="520" y="454" text-anchor="middle" class="title" font-size="14">Connection pool — PgBouncer</text>
+  <text x="520" y="472" text-anchor="middle" fill="#eadff5" font-size="11">built into UpCloud Managed PostgreSQL · ~200 users share a small pool</text>
+
+  <!-- Managed PostgreSQL HA -->
+  <path class="flow" d="M520,484 L520,520" marker-end="url(#arw)"/>
+  <rect x="250" y="522" width="540" height="112" rx="12" fill="#f0eaf5" stroke="#4b2367"/>
+  <text x="520" y="546" text-anchor="middle" class="tag" font-size="13">Managed PostgreSQL — High Availability  ·  one database per council</text>
+  <rect x="286" y="560" width="220" height="58" rx="9" fill="#4b2367"/>
+  <text x="396" y="584" text-anchor="middle" class="title" font-size="14">Primary</text>
+  <text x="396" y="603" text-anchor="middle" fill="#e5d9f0" font-size="11">reads + writes</text>
+  <rect x="534" y="560" width="220" height="58" rx="9" fill="#6b4a8a"/>
+  <text x="644" y="584" text-anchor="middle" class="title" font-size="14">Standby</text>
+  <text x="644" y="603" text-anchor="middle" fill="#eadff5" font-size="11">auto-failover replica</text>
+  <path class="flow" d="M506,589 L532,589" stroke-dasharray="4 3" marker-end="url(#arw)"/>
+
+  <!-- Ops sidebar -->
+  <rect x="810" y="432" width="182" height="202" rx="10" fill="#fff" stroke="#c9bcd6"/>
+  <text x="901" y="456" text-anchor="middle" class="tag" font-size="12">Operations</text>
+  <text x="825" y="482" class="sub" font-size="12">• Automated backups</text>
+  <text x="825" y="506" class="sub" font-size="12">• Point-in-time restore</text>
+  <text x="825" y="530" class="sub" font-size="12">• Metrics &amp; dashboards</text>
+  <text x="825" y="554" class="sub" font-size="12">• Alerts</text>
+  <text x="825" y="578" class="sub" font-size="12">• Central logs</text>
+  <text x="825" y="602" class="sub" font-size="12">• IP access control</text>
+  <text x="825" y="626" class="sub" font-size="12">• Full audit trail</text>
+
+  <text x="30" y="686" class="sub" font-size="11">Staff auth via SSO (OIDC/SAML) · secrets in a managed vault · database reachable only on the private network, never the public internet.</text>
+</svg>

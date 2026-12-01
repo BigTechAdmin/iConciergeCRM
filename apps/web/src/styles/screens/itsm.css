@@ -1,0 +1,44 @@
+/* =============================================================================
+ * screens/itsm.css: IT Service Management (build 41) and the IT help panel in
+ * My Workspace. Tokens only; names follow lg-itsm__<element>.
+ * ===========================================================================*/
+
+.lg-itsm__row { display: flex; flex-wrap: wrap; gap: var(--lg-sp-2); align-items: center; }
+.lg-itsm__filters { display: flex; flex-wrap: wrap; gap: var(--lg-sp-2); align-items: flex-end; margin-bottom: var(--lg-sp-3); }
+.lg-itsm__filters label { font-size: var(--lg-fs-sm); color: var(--lg-mut); display: flex; flex-direction: column; gap: var(--lg-sp-1); }
+.lg-itsm__form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--lg-sp-3); }
+.lg-itsm__form > .lg-itsm__wide { grid-column: 1 / -1; }
+.lg-itsm__section { border-top: 1px solid var(--lg-line); margin-top: var(--lg-sp-4); padding-top: var(--lg-sp-3); }
+.lg-itsm__section h3 { font-size: var(--lg-fs-md); margin: 0 0 var(--lg-sp-2) 0; color: var(--lg-ink); }
+.lg-itsm__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--lg-sp-2) var(--lg-sp-4); font-size: var(--lg-fs-md); }
+.lg-itsm__facts dt { color: var(--lg-mut); font-size: var(--lg-fs-sm); }
+.lg-itsm__facts dd { margin: 0; }
+.lg-itsm__list { list-style: none; margin: 0; padding: 0; }
+.lg-itsm__list li { padding: var(--lg-sp-2) 0; border-bottom: 1px solid var(--lg-row-rule); font-size: var(--lg-fs-md); }
+.lg-itsm__note { white-space: pre-wrap; }
+.lg-itsm__internal { background: var(--lg-brand-wash); border-left: 3px solid var(--lg-brand); padding: var(--lg-sp-2); border-radius: var(--lg-r-sm); }
+.lg-itsm__public { background: var(--lg-grey-50); padding: var(--lg-sp-2); border-radius: var(--lg-r-sm); }
+.lg-itsm__warn { background: var(--lg-grey-50); border-left: 3px solid var(--lg-red-550); padding: var(--lg-sp-2) var(--lg-sp-3); border-radius: var(--lg-r-sm); font-size: var(--lg-fs-md); }
+.lg-itsm__tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: var(--lg-sp-3); margin-bottom: var(--lg-sp-4); }
+.lg-itsm__tile { background: var(--lg-white); border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); padding: var(--lg-sp-3); text-align: left; cursor: pointer; font: inherit; }
+.lg-itsm__tile:hover { border-color: var(--lg-brand); }
+.lg-itsm__tile b { display: block; font-size: 24px; color: var(--lg-ink); }
+.lg-itsm__tile span { font-size: var(--lg-fs-sm); color: var(--lg-mut); }
+.lg-itsm__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--lg-sp-4); }
+.lg-itsm__card { background: var(--lg-white); border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); padding: var(--lg-sp-3); }
+.lg-itsm__card h3 { margin: 0 0 var(--lg-sp-2) 0; font-size: var(--lg-fs-md); }
+.lg-itsm__matrix { border-collapse: collapse; }
+.lg-itsm__matrix th, .lg-itsm__matrix td { border: 1px solid var(--lg-line); padding: var(--lg-sp-1) var(--lg-sp-2); font-size: var(--lg-fs-md); text-align: center; }
+.lg-itsm__map { width: 100%; height: 420px; background: var(--lg-white); border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); }
+.lg-itsm__map-edge { stroke: var(--lg-grey-550); stroke-width: 1.5; }
+.lg-itsm__map-node { fill: var(--lg-white); stroke: var(--lg-brand); stroke-width: 2; }
+.lg-itsm__map-node--centre { fill: var(--lg-brand-wash); stroke-width: 3; }
+.lg-itsm__map-node--open { stroke: var(--lg-red-550); }
+.lg-itsm__map-label { font-size: 11px; fill: var(--lg-ink); text-anchor: middle; }
+.lg-itsm__map-kind { font-size: 10px; fill: var(--lg-mut); text-anchor: middle; }
+.lg-itsm__cal-day { border-top: 1px solid var(--lg-line); padding: var(--lg-sp-2) 0; }
+.lg-itsm__cal-day h4 { margin: 0 0 var(--lg-sp-1) 0; font-size: var(--lg-fs-sm); color: var(--lg-mut); }
+.lg-itsm__suggest { border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); padding: var(--lg-sp-2) var(--lg-sp-3); background: var(--lg-grey-50); }
+.lg-itsm__link-btn { background: none; border: none; color: var(--lg-brand); cursor: pointer; padding: 0; font: inherit; text-decoration: underline; }
+
+.lg-itsm__row .lg-input { width: auto; min-width: 200px; max-width: 360px; }

@@ -1,0 +1,28 @@
+/* =============================================================================
+ * base.css: element defaults that every screen shares (S1).
+ *
+ * The document-wide rules that already exist (the font on html and body, the
+ * box model, the 24px minimum targets, the reflow rules at 900 and 640px) still
+ * live in index.html's own <style> block for now, because the static checks in
+ * db/staffnavtest.js and db/residentmoduletest.js read them there. They move
+ * here with S4, together with those checks. Nothing in this file changes how a
+ * screen looks today.
+ * ===========================================================================*/
+/* Deliberately almost empty in S1. Element defaults such as a link colour or a
+   table's border model would change screens that rely on the browser's own,
+   and S1 changes nothing anybody can see. They arrive with the screens that
+   are moved onto classes in S5, one batch at a time, where each change is
+   photographed before and after. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+/* 22: in a right-to-left language (Arabic) each paragraph takes the direction of its
+   own script, so it reads and aligns right to left in its place; the layout stays. */
+html[data-lg-rtl] body * { unicode-bidi: plaintext; }
+
+/* Build 59 (Changes v19): "All field labels must be left aligned, not just in this
+   screen but across the whole application, including forms, queries etc."
+   A browser centres a table header by default, so every header that had no
+   alignment of its own came out centred. Headers and labels now start at the left;
+   a figure column that says right (lg-text-right, lg-th--r) still right aligns. */
+th { text-align: left; }
+label, .lg-label, legend { text-align: left; }

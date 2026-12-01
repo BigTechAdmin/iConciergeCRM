@@ -1,0 +1,2222 @@
+{
+"lang": "ja",
+"note": "Translations that come with the release (build 58): the menus, tabs and common buttons. The council's own translations come first; Administration, Languages, Export translations makes a file in this shape.",
+"entries": [
+{
+"source": "+ Add a new customer",
+"translation": "+ 新しい顧客を追加"
+},
+{
+"source": "+ Link an existing document",
+"translation": "+ 既存の文書をリンク"
+},
+{
+"source": "API Clients & Webhooks",
+"translation": "APIクライアントとWebhook"
+},
+{
+"source": "Accounts",
+"translation": "勘定科目"
+},
+{
+"source": "Accounts Payable",
+"translation": "買掛金"
+},
+{
+"source": "Accounts Receivable",
+"translation": "売掛金"
+},
+{
+"source": "Actions",
+"translation": "操作"
+},
+{
+"source": "Actions Arising",
+"translation": "発生した対応事項"
+},
+{
+"source": "Add",
+"translation": "追加"
+},
+{
+"source": "Address",
+"translation": "住所"
+},
+{
+"source": "Address Types",
+"translation": "住所の種類"
+},
+{
+"source": "Address Verification",
+"translation": "住所確認"
+},
+{
+"source": "Administration",
+"translation": "管理"
+},
+{
+"source": "Aged Creditors",
+"translation": "債権者の年齢分析"
+},
+{
+"source": "Aged Debtors",
+"translation": "債務者の年齢分析"
+},
+{
+"source": "Agency Claims",
+"translation": "機関への請求"
+},
+{
+"source": "Agency Schedules",
+"translation": "機関の料金表"
+},
+{
+"source": "Airport Movements",
+"translation": "空港の発着"
+},
+{
+"source": "All Integrations",
+"translation": "すべての連携"
+},
+{
+"source": "All Records",
+"translation": "すべての記録"
+},
+{
+"source": "Amount",
+"translation": "金額"
+},
+{
+"source": "Animal Dashboard",
+"translation": "動物ダッシュボード"
+},
+{
+"source": "Animal Register",
+"translation": "動物登録簿"
+},
+{
+"source": "Animal Settings",
+"translation": "動物の設定"
+},
+{
+"source": "Annual Parameters",
+"translation": "年次パラメーター"
+},
+{
+"source": "Annual Report Figures",
+"translation": "年次報告の数値"
+},
+{
+"source": "Annual Return",
+"translation": "年次申告"
+},
+{
+"source": "Annual Statement",
+"translation": "年次明細"
+},
+{
+"source": "Apply Receipts",
+"translation": "入金の消込"
+},
+{
+"source": "Appointments",
+"translation": "予約"
+},
+{
+"source": "Approvals",
+"translation": "承認"
+},
+{
+"source": "Approvals Inbox",
+"translation": "承認待ち"
+},
+{
+"source": "Archive & Cleanse",
+"translation": "アーカイブと整理"
+},
+{
+"source": "Arrangements",
+"translation": "分割払いの取り決め"
+},
+{
+"source": "Arrears & Recovery",
+"translation": "滞納と回収"
+},
+{
+"source": "Articles",
+"translation": "記事"
+},
+{
+"source": "Asset",
+"translation": "資産"
+},
+{
+"source": "Asset Classes",
+"translation": "資産区分"
+},
+{
+"source": "Asset Management Plans",
+"translation": "資産管理計画"
+},
+{
+"source": "Asset Register",
+"translation": "資産台帳"
+},
+{
+"source": "Asset Reports",
+"translation": "資産レポート"
+},
+{
+"source": "Assets",
+"translation": "資産"
+},
+{
+"source": "Assisted Bin Services",
+"translation": "ごみ容器の介助収集"
+},
+{
+"source": "Attacks & Nuisance",
+"translation": "襲撃と迷惑行為"
+},
+{
+"source": "Attractive Items",
+"translation": "盗難されやすい物品"
+},
+{
+"source": "Audit Trail",
+"translation": "監査証跡"
+},
+{
+"source": "Back",
+"translation": "戻る"
+},
+{
+"source": "Backups",
+"translation": "バックアップ"
+},
+{
+"source": "Ball Accounts",
+"translation": "ボールのアカウント"
+},
+{
+"source": "Banking Reconciliation",
+"translation": "銀行照合"
+},
+{
+"source": "Bay Board",
+"translation": "打席ボード"
+},
+{
+"source": "Bays",
+"translation": "打席"
+},
+{
+"source": "Billing Runs",
+"translation": "請求処理"
+},
+{
+"source": "Bills",
+"translation": "請求書"
+},
+{
+"source": "Bills Awaiting Approval",
+"translation": "承認待ちの請求書"
+},
+{
+"source": "Bin Service Requests",
+"translation": "ごみ容器のサービス依頼"
+},
+{
+"source": "Bond Refund Claims",
+"translation": "保証金返還請求"
+},
+{
+"source": "Bonded Liquor Store",
+"translation": "保税酒類倉庫"
+},
+{
+"source": "Book a Room",
+"translation": "部屋を予約"
+},
+{
+"source": "Booking Calendar",
+"translation": "予約カレンダー"
+},
+{
+"source": "Booking Types",
+"translation": "予約の種類"
+},
+{
+"source": "Bookings",
+"translation": "予約"
+},
+{
+"source": "Bookings Calendar",
+"translation": "予約カレンダー"
+},
+{
+"source": "Breakdown by Field or Venue",
+"translation": "競技場・会場別の内訳"
+},
+{
+"source": "Browse Venues & Fields",
+"translation": "会場と競技場を見る"
+},
+{
+"source": "Budget Availability",
+"translation": "予算の残額"
+},
+{
+"source": "Budget Position",
+"translation": "予算の状況"
+},
+{
+"source": "Building & Planning",
+"translation": "建築と都市計画"
+},
+{
+"source": "Business Continuity",
+"translation": "事業継続"
+},
+{
+"source": "Business Names",
+"translation": "商号"
+},
+{
+"source": "Cancel",
+"translation": "キャンセル"
+},
+{
+"source": "Capital Job Costs to WIP",
+"translation": "資本的工事費の仕掛振替"
+},
+{
+"source": "Capture and Import",
+"translation": "取り込みとインポート"
+},
+{
+"source": "Card Approvals",
+"translation": "カードの承認"
+},
+{
+"source": "Card Reports",
+"translation": "カードのレポート"
+},
+{
+"source": "Card Statements and Cards",
+"translation": "カード明細とカード"
+},
+{
+"source": "Cashier",
+"translation": "レジ"
+},
+{
+"source": "Catalogue",
+"translation": "カタログ"
+},
+{
+"source": "Categories",
+"translation": "カテゴリー"
+},
+{
+"source": "Cemeteries and Sections",
+"translation": "墓地と区画"
+},
+{
+"source": "Cemetery",
+"translation": "墓地"
+},
+{
+"source": "Certificate Orders",
+"translation": "証明書の注文"
+},
+{
+"source": "Certificate Register",
+"translation": "証明書台帳"
+},
+{
+"source": "Certificates",
+"translation": "証明書"
+},
+{
+"source": "Change the chosen",
+"translation": "選択項目を変更"
+},
+{
+"source": "Charges",
+"translation": "料金"
+},
+{
+"source": "Chart",
+"translation": "組織図"
+},
+{
+"source": "Chase Register",
+"translation": "督促台帳"
+},
+{
+"source": "Check a Registration",
+"translation": "登録を確認"
+},
+{
+"source": "Check and save",
+"translation": "確認して保存"
+},
+{
+"source": "Claims Against Council",
+"translation": "自治体への請求"
+},
+{
+"source": "Close",
+"translation": "閉じる"
+},
+{
+"source": "Closures",
+"translation": "閉鎖"
+},
+{
+"source": "Closures & Changes",
+"translation": "閉鎖と変更"
+},
+{
+"source": "Coaching",
+"translation": "コーチング"
+},
+{
+"source": "Codes & Job Types",
+"translation": "コードと作業の種類"
+},
+{
+"source": "Coding Rules",
+"translation": "科目設定ルール"
+},
+{
+"source": "Collection Slots",
+"translation": "収集枠"
+},
+{
+"source": "Collection Zones",
+"translation": "収集区域"
+},
+{
+"source": "Collections Settings",
+"translation": "回収の設定"
+},
+{
+"source": "Columns",
+"translation": "列"
+},
+{
+"source": "Committees",
+"translation": "委員会"
+},
+{
+"source": "Community Engagement",
+"translation": "地域参加"
+},
+{
+"source": "Companion Animals",
+"translation": "ペット"
+},
+{
+"source": "Compliance Cases",
+"translation": "指導案件"
+},
+{
+"source": "Configuration",
+"translation": "構成"
+},
+{
+"source": "Configuration Promotion",
+"translation": "構成の移行"
+},
+{
+"source": "Configure Fields",
+"translation": "項目の設定"
+},
+{
+"source": "Consultations",
+"translation": "意見募集"
+},
+{
+"source": "Consumption Alerts",
+"translation": "使用量の警告"
+},
+{
+"source": "Contacts",
+"translation": "連絡先"
+},
+{
+"source": "Continuity",
+"translation": "継続性"
+},
+{
+"source": "Contract KPIs",
+"translation": "契約の主要指標"
+},
+{
+"source": "Contract Management",
+"translation": "契約管理"
+},
+{
+"source": "Contract Management Settings",
+"translation": "契約管理の設定"
+},
+{
+"source": "Contract Types and Checklists",
+"translation": "契約の種類とチェックリスト"
+},
+{
+"source": "Contractor Compliance",
+"translation": "請負業者の適合性"
+},
+{
+"source": "Contractor Performance",
+"translation": "請負業者の実績"
+},
+{
+"source": "Contracts Register",
+"translation": "契約台帳"
+},
+{
+"source": "Contribution Plans",
+"translation": "負担金計画"
+},
+{
+"source": "Contributions Dashboard",
+"translation": "負担金ダッシュボード"
+},
+{
+"source": "Contributions Register",
+"translation": "負担金台帳"
+},
+{
+"source": "Contributions Settings",
+"translation": "負担金の設定"
+},
+{
+"source": "Cost Allocation",
+"translation": "費用配分"
+},
+{
+"source": "Cost by Request and Officer",
+"translation": "依頼別・担当者別の費用"
+},
+{
+"source": "Council Details",
+"translation": "自治体の詳細"
+},
+{
+"source": "Council Enterprises",
+"translation": "自治体の事業"
+},
+{
+"source": "Council Identity",
+"translation": "自治体の情報"
+},
+{
+"source": "Council Meetings",
+"translation": "議会"
+},
+{
+"source": "Councillor Requests",
+"translation": "議員からの依頼"
+},
+{
+"source": "Create Customer",
+"translation": "顧客を作成"
+},
+{
+"source": "Credit Notes",
+"translation": "貸方票"
+},
+{
+"source": "Creditor Reports",
+"translation": "債権者レポート"
+},
+{
+"source": "Creditors",
+"translation": "債権者"
+},
+{
+"source": "Customer",
+"translation": "顧客"
+},
+{
+"source": "Customers",
+"translation": "顧客"
+},
+{
+"source": "Dangerous Dog Declarations",
+"translation": "危険犬の指定"
+},
+{
+"source": "Dashboard",
+"translation": "ダッシュボード"
+},
+{
+"source": "Date",
+"translation": "日付"
+},
+{
+"source": "Debtor Reports",
+"translation": "債務者レポート"
+},
+{
+"source": "Debtor Rules on Bookings",
+"translation": "予約に関する債務者ルール"
+},
+{
+"source": "Debtors",
+"translation": "債務者"
+},
+{
+"source": "Delegation Check",
+"translation": "権限委任の確認"
+},
+{
+"source": "Delete",
+"translation": "削除"
+},
+{
+"source": "Delete the chosen",
+"translation": "選択項目を削除"
+},
+{
+"source": "Depreciation Run",
+"translation": "減価償却処理"
+},
+{
+"source": "Description",
+"translation": "説明"
+},
+{
+"source": "Details",
+"translation": "詳細"
+},
+{
+"source": "Deterioration Modelling",
+"translation": "劣化予測"
+},
+{
+"source": "Developer Contributions",
+"translation": "開発負担金"
+},
+{
+"source": "Devices",
+"translation": "端末"
+},
+{
+"source": "Direct Debit Plans",
+"translation": "口座振替プラン"
+},
+{
+"source": "Disposal & Holds",
+"translation": "廃棄と保留"
+},
+{
+"source": "Disposal Authorities",
+"translation": "廃棄基準"
+},
+{
+"source": "Disposals",
+"translation": "処分"
+},
+{
+"source": "Document Templates",
+"translation": "文書テンプレート"
+},
+{
+"source": "Documents to Sign",
+"translation": "署名する文書"
+},
+{
+"source": "Download",
+"translation": "ダウンロード"
+},
+{
+"source": "Driver Licences",
+"translation": "運転免許"
+},
+{
+"source": "Driving Range",
+"translation": "ゴルフ練習場"
+},
+{
+"source": "Due for Renewal",
+"translation": "更新期限"
+},
+{
+"source": "Dunning",
+"translation": "督促"
+},
+{
+"source": "Duplicate Detection",
+"translation": "重複の検出"
+},
+{
+"source": "EDRMS Drop Folder",
+"translation": "文書管理の取込フォルダー"
+},
+{
+"source": "Edit",
+"translation": "編集"
+},
+{
+"source": "Edit details",
+"translation": "詳細を編集"
+},
+{
+"source": "Edit units",
+"translation": "部署を編集"
+},
+{
+"source": "Elected Members",
+"translation": "議員"
+},
+{
+"source": "Elections",
+"translation": "選挙"
+},
+{
+"source": "Email",
+"translation": "メール"
+},
+{
+"source": "Employees",
+"translation": "職員"
+},
+{
+"source": "Encryption & Storage",
+"translation": "暗号化と保存"
+},
+{
+"source": "Enterprise Operations",
+"translation": "事業の運営"
+},
+{
+"source": "Enterprise Price Lists",
+"translation": "事業の価格表"
+},
+{
+"source": "Enterprise Rates",
+"translation": "事業の料金"
+},
+{
+"source": "Erasure Requests",
+"translation": "削除請求"
+},
+{
+"source": "Establishment",
+"translation": "定員"
+},
+{
+"source": "Event Search",
+"translation": "イベント検索"
+},
+{
+"source": "Event Types",
+"translation": "イベントの種類"
+},
+{
+"source": "Events Calendar",
+"translation": "イベントカレンダー"
+},
+{
+"source": "Events, Proposals & Orders",
+"translation": "イベント、提案、注文"
+},
+{
+"source": "Every cashier",
+"translation": "すべての出納係"
+},
+{
+"source": "Expense Claims",
+"translation": "経費精算"
+},
+{
+"source": "Export",
+"translation": "エクスポート"
+},
+{
+"source": "Export Requests",
+"translation": "エクスポート依頼"
+},
+{
+"source": "Export for EDRMS",
+"translation": "文書管理へのエクスポート"
+},
+{
+"source": "Facility Types",
+"translation": "施設の種類"
+},
+{
+"source": "Fee Categories",
+"translation": "手数料の区分"
+},
+{
+"source": "Fee Modules",
+"translation": "手数料モジュール"
+},
+{
+"source": "Fee Schedules",
+"translation": "手数料表"
+},
+{
+"source": "Fee Structures",
+"translation": "手数料体系"
+},
+{
+"source": "Fees",
+"translation": "手数料"
+},
+{
+"source": "Fees & Charges",
+"translation": "手数料と料金"
+},
+{
+"source": "Field Captures",
+"translation": "現場での記録"
+},
+{
+"source": "Field Inspections",
+"translation": "現場検査"
+},
+{
+"source": "Field Records",
+"translation": "現場記録"
+},
+{
+"source": "Field Work",
+"translation": "現場作業"
+},
+{
+"source": "Financials",
+"translation": "財務"
+},
+{
+"source": "Fire Safety Register",
+"translation": "防火安全台帳"
+},
+{
+"source": "Fleet Performance",
+"translation": "車両の実績"
+},
+{
+"source": "Fleet Reports",
+"translation": "車両レポート"
+},
+{
+"source": "Food & Health Inspections",
+"translation": "食品・衛生検査"
+},
+{
+"source": "Form Builder",
+"translation": "フォーム作成"
+},
+{
+"source": "Forms",
+"translation": "フォーム"
+},
+{
+"source": "Fuel",
+"translation": "燃料"
+},
+{
+"source": "Fuel Imports",
+"translation": "燃料データの取込"
+},
+{
+"source": "Fuel Tax Credits",
+"translation": "燃料税控除"
+},
+{
+"source": "Future Collections",
+"translation": "今後の収集"
+},
+{
+"source": "General Ledger",
+"translation": "総勘定元帳"
+},
+{
+"source": "Grant Applications",
+"translation": "補助金申請"
+},
+{
+"source": "Grant Assessment",
+"translation": "補助金の審査"
+},
+{
+"source": "Grant Assessments",
+"translation": "補助金の審査"
+},
+{
+"source": "Grant Funding",
+"translation": "補助金"
+},
+{
+"source": "Grant Rounds",
+"translation": "補助金の募集回"
+},
+{
+"source": "Groups & Eligibility Codes",
+"translation": "グループと資格コード"
+},
+{
+"source": "Guided steps",
+"translation": "ガイド付き手順"
+},
+{
+"source": "HR Forms",
+"translation": "人事フォーム"
+},
+{
+"source": "Health Dashboard",
+"translation": "衛生ダッシュボード"
+},
+{
+"source": "Help",
+"translation": "ヘルプ"
+},
+{
+"source": "High-density view (most on screen)",
+"translation": "高密度表示（最大表示）"
+},
+{
+"source": "Hire Terms, Pricing & Resources",
+"translation": "貸出条件、料金、設備"
+},
+{
+"source": "Home",
+"translation": "ホーム"
+},
+{
+"source": "Households",
+"translation": "世帯"
+},
+{
+"source": "IT Help",
+"translation": "ITサポート"
+},
+{
+"source": "IT Service Management",
+"translation": "ITサービス管理"
+},
+{
+"source": "Identity Checks",
+"translation": "本人確認"
+},
+{
+"source": "Import",
+"translation": "インポート"
+},
+{
+"source": "Import / Export",
+"translation": "インポート/エクスポート"
+},
+{
+"source": "Import Titles",
+"translation": "登記を取り込む"
+},
+{
+"source": "In the Field",
+"translation": "現場で"
+},
+{
+"source": "Incomplete Hours or Fees",
+"translation": "未入力の時間・料金"
+},
+{
+"source": "Information Management",
+"translation": "情報管理"
+},
+{
+"source": "Infringement Dashboard",
+"translation": "違反ダッシュボード"
+},
+{
+"source": "Infringement Settings",
+"translation": "違反の設定"
+},
+{
+"source": "Infringements",
+"translation": "違反"
+},
+{
+"source": "Integrated Planning & Reporting",
+"translation": "統合計画と報告"
+},
+{
+"source": "Integrations",
+"translation": "連携"
+},
+{
+"source": "Interest Register",
+"translation": "利害関係登録簿"
+},
+{
+"source": "Interest Run",
+"translation": "利息計算"
+},
+{
+"source": "Interments",
+"translation": "埋葬"
+},
+{
+"source": "Internal Rooms",
+"translation": "内部の部屋"
+},
+{
+"source": "Invoice Capture Queue",
+"translation": "請求書取込の待ち行列"
+},
+{
+"source": "Invoice Groups and Templates",
+"translation": "請求書グループとテンプレート"
+},
+{
+"source": "Invoice Queries",
+"translation": "請求書の問い合わせ"
+},
+{
+"source": "Invoices",
+"translation": "請求書"
+},
+{
+"source": "Issue a Certificate",
+"translation": "証明書を発行"
+},
+{
+"source": "Issues and Returns",
+"translation": "払出と返却"
+},
+{
+"source": "Job Costing",
+"translation": "作業原価"
+},
+{
+"source": "Job Costing Settings",
+"translation": "作業原価の設定"
+},
+{
+"source": "Jobs & Work Orders",
+"translation": "作業と作業指示"
+},
+{
+"source": "Kerbside Collections",
+"translation": "戸別収集"
+},
+{
+"source": "Knowledge Base",
+"translation": "ナレッジベース"
+},
+{
+"source": "Labour and Plant Costs",
+"translation": "人件費と機械費"
+},
+{
+"source": "Land Dealings",
+"translation": "土地取引"
+},
+{
+"source": "Land Parcels",
+"translation": "地番"
+},
+{
+"source": "Land Title Fees",
+"translation": "登記手数料"
+},
+{
+"source": "Land Titles Register",
+"translation": "土地登記簿"
+},
+{
+"source": "Language",
+"translation": "言語"
+},
+{
+"source": "Languages",
+"translation": "言語"
+},
+{
+"source": "Last",
+"translation": "最後"
+},
+{
+"source": "Leases and Licences",
+"translation": "賃貸借と使用許可"
+},
+{
+"source": "Leave",
+"translation": "休暇"
+},
+{
+"source": "Legacy Archive",
+"translation": "旧システムの保管記録"
+},
+{
+"source": "Legal Documents",
+"translation": "法的文書"
+},
+{
+"source": "Lessons Learned",
+"translation": "教訓"
+},
+{
+"source": "Level names",
+"translation": "階層の名称"
+},
+{
+"source": "Levels of Service",
+"translation": "サービス水準"
+},
+{
+"source": "Library Loans & Membership",
+"translation": "図書館の貸出と会員"
+},
+{
+"source": "Licensing Fees",
+"translation": "許可手数料"
+},
+{
+"source": "Lighterage",
+"translation": "はしけ運送"
+},
+{
+"source": "Linked documents",
+"translation": "リンクされた文書"
+},
+{
+"source": "Liquor Licences",
+"translation": "酒類販売免許"
+},
+{
+"source": "Live Runs",
+"translation": "実行中の処理"
+},
+{
+"source": "Loading…",
+"translation": "読み込み中…"
+},
+{
+"source": "Location defaults",
+"translation": "所在地の既定値"
+},
+{
+"source": "Mail-out Settings",
+"translation": "一斉送付の設定"
+},
+{
+"source": "Mail-outs & SMS",
+"translation": "一斉送付とSMS"
+},
+{
+"source": "Maps, GIS, SMS & Microsoft 365",
+"translation": "地図、GIS、SMS、Microsoft 365"
+},
+{
+"source": "Mark in use",
+"translation": "使用中にする"
+},
+{
+"source": "Mark not in use",
+"translation": "未使用にする"
+},
+{
+"source": "Master Venues & Fields",
+"translation": "主要な会場と競技場"
+},
+{
+"source": "Match Invoices",
+"translation": "請求書を照合"
+},
+{
+"source": "Meetings & Agendas",
+"translation": "会議と議事日程"
+},
+{
+"source": "Memorials",
+"translation": "記念碑"
+},
+{
+"source": "Menu Layout",
+"translation": "メニューの配置"
+},
+{
+"source": "Merge Customers",
+"translation": "顧客を統合"
+},
+{
+"source": "Milestones and Reviews",
+"translation": "節目とレビュー"
+},
+{
+"source": "Moderation",
+"translation": "モデレーション"
+},
+{
+"source": "Modules",
+"translation": "モジュール"
+},
+{
+"source": "My Account",
+"translation": "マイアカウント"
+},
+{
+"source": "My Export Requests",
+"translation": "自分のエクスポート依頼"
+},
+{
+"source": "My Favourites",
+"translation": "お気に入り"
+},
+{
+"source": "My Forms & Leave",
+"translation": "自分のフォームと休暇"
+},
+{
+"source": "My Jobs",
+"translation": "自分の作業"
+},
+{
+"source": "My Payslips",
+"translation": "自分の給与明細"
+},
+{
+"source": "My Purchasing Card",
+"translation": "自分の購買カード"
+},
+{
+"source": "My Reviews",
+"translation": "自分の評価"
+},
+{
+"source": "My Roster",
+"translation": "自分の勤務表"
+},
+{
+"source": "My Timesheets",
+"translation": "自分の勤務時間表"
+},
+{
+"source": "Name",
+"translation": "名前"
+},
+{
+"source": "Nature Strip Help",
+"translation": "歩道脇緑地のヘルプ"
+},
+{
+"source": "Navigation",
+"translation": "ナビゲーション"
+},
+{
+"source": "Needs Attention",
+"translation": "要対応"
+},
+{
+"source": "Next",
+"translation": "次へ"
+},
+{
+"source": "No",
+"translation": "いいえ"
+},
+{
+"source": "Notes",
+"translation": "メモ"
+},
+{
+"source": "Notifications",
+"translation": "通知"
+},
+{
+"source": "Notifications & Extracts",
+"translation": "通知と抽出"
+},
+{
+"source": "Number Formats",
+"translation": "番号の書式"
+},
+{
+"source": "Number Plates",
+"translation": "ナンバープレート"
+},
+{
+"source": "Offboarding",
+"translation": "退職手続き"
+},
+{
+"source": "Offences & Penalties",
+"translation": "違反と罰則"
+},
+{
+"source": "Onboarding",
+"translation": "入職手続き"
+},
+{
+"source": "Order Dashboard",
+"translation": "命令ダッシュボード"
+},
+{
+"source": "Order Emails and Receipts",
+"translation": "注文メールと領収書"
+},
+{
+"source": "Order Settings",
+"translation": "命令の設定"
+},
+{
+"source": "Order Types",
+"translation": "命令の種類"
+},
+{
+"source": "Orders & Notices",
+"translation": "命令と通知"
+},
+{
+"source": "Orders for Collection",
+"translation": "受取待ちの注文"
+},
+{
+"source": "Org Structure",
+"translation": "組織図"
+},
+{
+"source": "Organisations",
+"translation": "団体"
+},
+{
+"source": "Overdue & Enforcement",
+"translation": "延滞と執行"
+},
+{
+"source": "Overview",
+"translation": "概要"
+},
+{
+"source": "PIN pad",
+"translation": "PINパッド"
+},
+{
+"source": "Page",
+"translation": "ページ"
+},
+{
+"source": "Panels and Quote Bands",
+"translation": "業者リストと見積区分"
+},
+{
+"source": "Parking Dashboard",
+"translation": "駐車ダッシュボード"
+},
+{
+"source": "Parking Permits",
+"translation": "駐車許可"
+},
+{
+"source": "Participants",
+"translation": "参加者"
+},
+{
+"source": "Pay History (old system)",
+"translation": "給与履歴（旧システム）"
+},
+{
+"source": "Payables Settings",
+"translation": "買掛金の設定"
+},
+{
+"source": "Paying",
+"translation": "支払額"
+},
+{
+"source": "Payment Gateways",
+"translation": "決済サービス"
+},
+{
+"source": "Payment Run",
+"translation": "支払処理"
+},
+{
+"source": "Payment Run Files",
+"translation": "支払処理ファイル"
+},
+{
+"source": "Payment Transactions",
+"translation": "決済取引"
+},
+{
+"source": "Payments",
+"translation": "支払い"
+},
+{
+"source": "Payroll",
+"translation": "給与"
+},
+{
+"source": "Penalty Notices",
+"translation": "反則金の通知"
+},
+{
+"source": "People & Payroll",
+"translation": "人事と給与"
+},
+{
+"source": "Performance",
+"translation": "業績"
+},
+{
+"source": "Permit",
+"translation": "許可"
+},
+{
+"source": "Permit Areas & Streets",
+"translation": "許可区域と道路"
+},
+{
+"source": "Permit Rules & Fees",
+"translation": "許可の規則と手数料"
+},
+{
+"source": "Permits & Approvals",
+"translation": "許可と承認"
+},
+{
+"source": "Phone",
+"translation": "電話"
+},
+{
+"source": "Photo Identity Cards",
+"translation": "写真付き身分証"
+},
+{
+"source": "Plant and Fleet",
+"translation": "機械と車両"
+},
+{
+"source": "Plant and Fleet Settings",
+"translation": "機械と車両の設定"
+},
+{
+"source": "Plaque Nominations",
+"translation": "記念プレートの推薦"
+},
+{
+"source": "Plots and Graves",
+"translation": "区画と墓"
+},
+{
+"source": "Pool & Fire Dashboard",
+"translation": "プールと防火のダッシュボード"
+},
+{
+"source": "Pool & Fire Safety",
+"translation": "プールと防火の安全"
+},
+{
+"source": "Pool & Fire Settings",
+"translation": "プールと防火の設定"
+},
+{
+"source": "Pool Classes",
+"translation": "プールの区分"
+},
+{
+"source": "Pool Vehicle Drivers & Keys",
+"translation": "公用車の運転者と鍵"
+},
+{
+"source": "Pool Vehicles",
+"translation": "公用車"
+},
+{
+"source": "Positions",
+"translation": "役職"
+},
+{
+"source": "Possible Duplicate Customers",
+"translation": "重複の可能性がある顧客"
+},
+{
+"source": "Previous",
+"translation": "前へ"
+},
+{
+"source": "Print",
+"translation": "印刷"
+},
+{
+"source": "Print A4",
+"translation": "A4で印刷"
+},
+{
+"source": "Print every payment taken",
+"translation": "受領したすべての支払いを印刷"
+},
+{
+"source": "Print slip",
+"translation": "レシートを印刷"
+},
+{
+"source": "Privacy & Erasure",
+"translation": "プライバシーと削除"
+},
+{
+"source": "Private Works",
+"translation": "受託工事"
+},
+{
+"source": "Process Mapping",
+"translation": "業務フロー図"
+},
+{
+"source": "Process Register",
+"translation": "業務台帳"
+},
+{
+"source": "Processing",
+"translation": "処理"
+},
+{
+"source": "Procurement",
+"translation": "調達"
+},
+{
+"source": "Procurement & Purchasing",
+"translation": "調達と購買"
+},
+{
+"source": "Procurement Reports",
+"translation": "調達レポート"
+},
+{
+"source": "Procurement Settings",
+"translation": "調達の設定"
+},
+{
+"source": "Products",
+"translation": "製品"
+},
+{
+"source": "Programs",
+"translation": "プログラム"
+},
+{
+"source": "Programs & Public View",
+"translation": "プログラムと公開表示"
+},
+{
+"source": "Properties",
+"translation": "物件"
+},
+{
+"source": "Property",
+"translation": "物件"
+},
+{
+"source": "Property Attributes",
+"translation": "物件の属性"
+},
+{
+"source": "Property Claims",
+"translation": "物件の申し立て"
+},
+{
+"source": "Public Holidays",
+"translation": "祝日"
+},
+{
+"source": "Public Record",
+"translation": "公開記録"
+},
+{
+"source": "Public Speakers",
+"translation": "傍聴者の発言"
+},
+{
+"source": "Purchase Orders",
+"translation": "発注書"
+},
+{
+"source": "Push Credentials",
+"translation": "プッシュ通知の資格情報"
+},
+{
+"source": "Query Builder",
+"translation": "クエリ作成"
+},
+{
+"source": "Quick actions",
+"translation": "クイック操作"
+},
+{
+"source": "Quick entry",
+"translation": "簡易入力"
+},
+{
+"source": "RFQ Evaluation",
+"translation": "見積依頼の評価"
+},
+{
+"source": "Radio Advertising",
+"translation": "ラジオ広告"
+},
+{
+"source": "Ranger Inspections",
+"translation": "巡視員の検査"
+},
+{
+"source": "Ranger in the Field",
+"translation": "現場の巡視員"
+},
+{
+"source": "Rate Notice Template",
+"translation": "固定資産税通知のテンプレート"
+},
+{
+"source": "Rates",
+"translation": "固定資産税"
+},
+{
+"source": "Rates Configuration",
+"translation": "固定資産税の構成"
+},
+{
+"source": "Rating Settings",
+"translation": "課税の設定"
+},
+{
+"source": "Readings",
+"translation": "検針"
+},
+{
+"source": "Receipt Enquiry",
+"translation": "領収書の検索"
+},
+{
+"source": "Receipt Types",
+"translation": "領収の種類"
+},
+{
+"source": "Receipting",
+"translation": "収納"
+},
+{
+"source": "Receipting Codes",
+"translation": "入金コード"
+},
+{
+"source": "Receipting codes",
+"translation": "入金コード"
+},
+{
+"source": "Receipts",
+"translation": "領収書"
+},
+{
+"source": "Receivables Settings",
+"translation": "売掛金の設定"
+},
+{
+"source": "Records",
+"translation": "記録"
+},
+{
+"source": "Records & Classification",
+"translation": "記録と分類"
+},
+{
+"source": "Records Created",
+"translation": "作成された記録"
+},
+{
+"source": "Records Mapping",
+"translation": "記録の対応付け"
+},
+{
+"source": "Recovery Ladder",
+"translation": "回収の段階"
+},
+{
+"source": "Recruitment",
+"translation": "採用"
+},
+{
+"source": "Recurring Work",
+"translation": "定期作業"
+},
+{
+"source": "Reference",
+"translation": "参照番号"
+},
+{
+"source": "Refresh",
+"translation": "更新"
+},
+{
+"source": "Register",
+"translation": "台帳"
+},
+{
+"source": "Register Settings",
+"translation": "台帳の設定"
+},
+{
+"source": "Registers",
+"translation": "台帳"
+},
+{
+"source": "Registration Checks",
+"translation": "登録の確認"
+},
+{
+"source": "Registration, Inspections & Insurance",
+"translation": "登録、検査、保険"
+},
+{
+"source": "Registrations Due",
+"translation": "期限の登録"
+},
+{
+"source": "Registry & Licensing",
+"translation": "登録と許可"
+},
+{
+"source": "Registry Fees",
+"translation": "登録手数料"
+},
+{
+"source": "Regulated Premises",
+"translation": "規制対象施設"
+},
+{
+"source": "Reminders",
+"translation": "リマインダー"
+},
+{
+"source": "Remove",
+"translation": "削除"
+},
+{
+"source": "Renewal Forecast",
+"translation": "更新の見通し"
+},
+{
+"source": "Renewals Due",
+"translation": "期限の更新"
+},
+{
+"source": "Rent to Invoice",
+"translation": "請求する賃料"
+},
+{
+"source": "Reorder Report",
+"translation": "発注点レポート"
+},
+{
+"source": "Report Incident",
+"translation": "事故を報告"
+},
+{
+"source": "Reporting",
+"translation": "レポート"
+},
+{
+"source": "Reports",
+"translation": "レポート"
+},
+{
+"source": "Reports to Council",
+"translation": "議会への報告"
+},
+{
+"source": "Requisitions",
+"translation": "購入依頼"
+},
+{
+"source": "Resident App",
+"translation": "住民アプリ"
+},
+{
+"source": "Resident Feedback",
+"translation": "住民の声"
+},
+{
+"source": "Resident Property Links",
+"translation": "住民と物件の紐付け"
+},
+{
+"source": "Restore",
+"translation": "復元"
+},
+{
+"source": "Retentions and Guarantees",
+"translation": "保留金と保証"
+},
+{
+"source": "Reviews",
+"translation": "レビュー"
+},
+{
+"source": "Rights of Burial",
+"translation": "埋葬権"
+},
+{
+"source": "Risk Classes",
+"translation": "リスク区分"
+},
+{
+"source": "Risk Register",
+"translation": "リスク台帳"
+},
+{
+"source": "Rostering",
+"translation": "勤務表作成"
+},
+{
+"source": "Rows per page",
+"translation": "1ページの行数"
+},
+{
+"source": "Runs",
+"translation": "処理"
+},
+{
+"source": "Salary Reviews",
+"translation": "給与の見直し"
+},
+{
+"source": "Save",
+"translation": "保存"
+},
+{
+"source": "Scheme & Returns",
+"translation": "制度と申告"
+},
+{
+"source": "Schemes & Tariffs",
+"translation": "制度と料金表"
+},
+{
+"source": "Search",
+"translation": "検索"
+},
+{
+"source": "Search All Three",
+"translation": "3つすべてを検索"
+},
+{
+"source": "Search Customers",
+"translation": "顧客を検索"
+},
+{
+"source": "Search Land Parcels",
+"translation": "地番を検索"
+},
+{
+"source": "Search Properties",
+"translation": "物件を検索"
+},
+{
+"source": "Search Streets",
+"translation": "道路を検索"
+},
+{
+"source": "Search Suburbs",
+"translation": "地区を検索"
+},
+{
+"source": "Search menu or records…",
+"translation": "メニューや記録を検索…"
+},
+{
+"source": "Section 603 Certificates",
+"translation": "第603条証明書"
+},
+{
+"source": "Section 721 Certificates",
+"translation": "第721条証明書"
+},
+{
+"source": "Security Settings",
+"translation": "セキュリティ設定"
+},
+{
+"source": "Segments",
+"translation": "セグメント"
+},
+{
+"source": "Service Packs",
+"translation": "サービスパック"
+},
+{
+"source": "Service Request Statistics",
+"translation": "サービス依頼の統計"
+},
+{
+"source": "Service Requests",
+"translation": "サービス依頼"
+},
+{
+"source": "Service Reviews",
+"translation": "サービスの見直し"
+},
+{
+"source": "Service Types",
+"translation": "サービスの種類"
+},
+{
+"source": "Services Due",
+"translation": "期限のサービス"
+},
+{
+"source": "Set Up Your Council",
+"translation": "自治体の初期設定"
+},
+{
+"source": "Settings",
+"translation": "設定"
+},
+{
+"source": "Setup and Maintenance",
+"translation": "設定と保守"
+},
+{
+"source": "Several Spaces in One Booking",
+"translation": "1件の予約で複数の場所"
+},
+{
+"source": "Sign in",
+"translation": "サインイン"
+},
+{
+"source": "Sign out",
+"translation": "サインアウト"
+},
+{
+"source": "Single Touch Payroll",
+"translation": "給与のリアルタイム報告"
+},
+{
+"source": "Special Schedule 7",
+"translation": "特別別表7"
+},
+{
+"source": "Sportsground Seasons",
+"translation": "競技場のシーズン"
+},
+{
+"source": "Standing Invoices",
+"translation": "定期請求書"
+},
+{
+"source": "Status",
+"translation": "状態"
+},
+{
+"source": "Stock Cost File",
+"translation": "在庫原価ファイル"
+},
+{
+"source": "Stock Movements",
+"translation": "在庫の移動"
+},
+{
+"source": "Stock Trial Balance",
+"translation": "在庫の試算表"
+},
+{
+"source": "Stock Valuation",
+"translation": "在庫評価"
+},
+{
+"source": "Stocktakes",
+"translation": "棚卸"
+},
+{
+"source": "Stores and Inventory",
+"translation": "倉庫と在庫"
+},
+{
+"source": "Stores and Inventory Settings",
+"translation": "倉庫と在庫の設定"
+},
+{
+"source": "Street",
+"translation": "道路"
+},
+{
+"source": "Street Address Requests",
+"translation": "住所の申請"
+},
+{
+"source": "Streets",
+"translation": "道路"
+},
+{
+"source": "Structures",
+"translation": "組織構造"
+},
+{
+"source": "Subdivision / Consolidation Proposals",
+"translation": "分筆・合筆の提案"
+},
+{
+"source": "Submit",
+"translation": "送信"
+},
+{
+"source": "Suburb",
+"translation": "地区"
+},
+{
+"source": "Suburbs",
+"translation": "地区"
+},
+{
+"source": "Supplier Controls",
+"translation": "仕入先の管理"
+},
+{
+"source": "Surveys",
+"translation": "アンケート"
+},
+{
+"source": "Swimming Pools",
+"translation": "プール"
+},
+{
+"source": "System Health",
+"translation": "システムの状態"
+},
+{
+"source": "System Health and Maintenance",
+"translation": "システムの状態と保守"
+},
+{
+"source": "Take receipt",
+"translation": "収納する"
+},
+{
+"source": "TechnologyOne",
+"translation": "TechnologyOne"
+},
+{
+"source": "Templates (letters, resident notices, letterhead)",
+"translation": "テンプレート（手紙、住民への通知、レターヘッド）"
+},
+{
+"source": "Tenders & Quotes",
+"translation": "入札と見積"
+},
+{
+"source": "The Pound",
+"translation": "動物保護施設"
+},
+{
+"source": "The map",
+"translation": "地図"
+},
+{
+"source": "The whole migration package",
+"translation": "移行パッケージ一式"
+},
+{
+"source": "Ticketing",
+"translation": "チケット販売"
+},
+{
+"source": "Time & Attendance",
+"translation": "勤怠"
+},
+{
+"source": "Timesheet Costing",
+"translation": "勤務時間の原価計算"
+},
+{
+"source": "Title Searches",
+"translation": "登記の検索"
+},
+{
+"source": "Title Types",
+"translation": "登記の種類"
+},
+{
+"source": "Today",
+"translation": "今日"
+},
+{
+"source": "Total",
+"translation": "合計"
+},
+{
+"source": "Trade Accounts",
+"translation": "取引口座"
+},
+{
+"source": "Transfers",
+"translation": "振替"
+},
+{
+"source": "Treated Timber Plant",
+"translation": "防腐木材工場"
+},
+{
+"source": "Trust Register",
+"translation": "預り金台帳"
+},
+{
+"source": "Type",
+"translation": "種類"
+},
+{
+"source": "Units, Categories and Locations",
+"translation": "単位、区分、場所"
+},
+{
+"source": "Users & Roles",
+"translation": "ユーザーと役割"
+},
+{
+"source": "Utilities, Registry & Enterprises",
+"translation": "公共サービス、登録、事業"
+},
+{
+"source": "Utility Accounts",
+"translation": "公共料金の口座"
+},
+{
+"source": "Variations",
+"translation": "変更契約"
+},
+{
+"source": "Vehicle Fees",
+"translation": "車両手数料"
+},
+{
+"source": "Vehicle Registry",
+"translation": "車両登録簿"
+},
+{
+"source": "Venue Fee Lines",
+"translation": "会場料金の明細"
+},
+{
+"source": "Venue Fee Wizard",
+"translation": "会場料金のウィザード"
+},
+{
+"source": "Venue Types",
+"translation": "会場の種類"
+},
+{
+"source": "Venues & Fields",
+"translation": "会場と競技場"
+},
+{
+"source": "Venues & Fields Map",
+"translation": "会場と競技場の地図"
+},
+{
+"source": "Volunteer Applications",
+"translation": "ボランティアの応募"
+},
+{
+"source": "Volunteers",
+"translation": "ボランティア"
+},
+{
+"source": "Vouchers",
+"translation": "利用券"
+},
+{
+"source": "WHS Register",
+"translation": "労働安全衛生台帳"
+},
+{
+"source": "WHS Report",
+"translation": "労働安全衛生レポート"
+},
+{
+"source": "Wage Declarations Due",
+"translation": "期限の賃金申告"
+},
+{
+"source": "Warnings & History",
+"translation": "警告と履歴"
+},
+{
+"source": "Waste Bookings",
+"translation": "ごみ収集の予約"
+},
+{
+"source": "Water Billing",
+"translation": "水道料金の請求"
+},
+{
+"source": "Water Settings",
+"translation": "水道の設定"
+},
+{
+"source": "Which Bin? Guide",
+"translation": "どのごみ容器？ガイド"
+},
+{
+"source": "Which workflows use them",
+"translation": "どの業務で使うか"
+},
+{
+"source": "Who is in them",
+"translation": "所属する人"
+},
+{
+"source": "Work Orders",
+"translation": "作業指示"
+},
+{
+"source": "Work in Progress",
+"translation": "仕掛工事"
+},
+{
+"source": "Workers Comp Claims",
+"translation": "労災請求"
+},
+{
+"source": "Workers Comp Employers",
+"translation": "労災保険の雇用主"
+},
+{
+"source": "Workers Comp Rates",
+"translation": "労災保険料率"
+},
+{
+"source": "Works Program",
+"translation": "工事計画"
+},
+{
+"source": "Works Schedule",
+"translation": "工事日程"
+},
+{
+"source": "Works Scheduling",
+"translation": "工事の日程調整"
+},
+{
+"source": "Works in Kind",
+"translation": "現物による工事"
+},
+{
+"source": "Yes",
+"translation": "はい"
+},
+{
+"source": "Your recent changes",
+"translation": "最近の変更"
+},
+{
+"source": "iWasteless Noticeboard",
+"translation": "iWasteless掲示板"
+}
+]
+}

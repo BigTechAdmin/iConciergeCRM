@@ -1,0 +1,47 @@
+{
+  "code": "BIGTECH_DEV",
+  "distribution": "internal",
+  "notes": "Gloria's own device build of BigTech City, for a phone that can reach the Windows box running LGERP. NOT a store build and must never become one: it points at a private address over plain http, which the validator allows here and refuses for distribution 'store' precisely so this file cannot be promoted by accident. It carries its own bundle identifier so it installs alongside the store app rather than replacing it. api.councilCode is DEMO, not BIGTECH, because DEMO is the tenant a demonstration install of LGERP actually has: an app sending a code the server does not know reaches nothing. The council's NAME is display text and is changed in Administration, Council Identity; the CODE is the tenant key and is a deployment change, not a rename. Change api.url whenever the machine's address changes; on a phone there is no localhost.",
+
+  "council": {
+    "name": "BigTech City Council",
+    "shortName": "BigTech Dev",
+    "state": "NSW"
+  },
+
+  "app": {
+    "displayName": "BigTech Dev",
+    "storeName": "BigTech City (device)",
+    "slug": "bigtechcity-resident-dev",
+    "scheme": "bigtechcitydev",
+    "version": "1.0.0",
+    "iosBundleIdentifier": "au.com.bigtechnology.bigtechcity.resident.dev",
+    "androidPackage": "au.com.bigtechnology.bigtechcity.resident.dev"
+  },
+
+  "api": {
+    "url": "http://iconciergecrm-sql.bigtechnology.com.au:3000",
+    "configUrl": null,
+    "councilCode": "DEMO"
+  },
+
+  "brand": {
+    "colour": "#241F5E",
+    "logo": "logos/bigtechcity.png"
+  },
+
+  "support": {
+    "phone": "+61 2 7255 0488",
+    "url": null,
+    "email": "support@bigtechnology.com.au"
+  },
+
+  "store": {
+    "expoOwner": null,
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": null
+  }
+}

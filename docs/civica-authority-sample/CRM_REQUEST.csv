@@ -1,0 +1,7 @@
+REQUEST_NO,REQUEST_TYPE,STATUS,PRIORITY,DATE_RECEIVED,DATE_DUE,DATE_COMPLETED,NAR_NO,PROPERTY_NO,LOCATION,DESCRIPTION,OFFICER,DEPARTMENT
+CR-2019-00412,RD-POTHOLE,COMP,2,12/03/2019,19/03/2019,18/03/2019,10001,P100001,,"Pothole outside driveway, about 300mm across.",J Ellison,Roads
+CR-2021-01877,WASTE-MISSED,C,3,04/08/2021,05/08/2021,05/08/2021,10003,P100002,,Red bin missed on collection day.,K Duong,Waste
+CR-2022-02210,TREE-PRUNE,CANC,4,10/10/2022,31/10/2022,14/10/2022,10006,,"9 Poplar Avenue, Elizabeth Hills",Street tree overhanging footpath. Customer withdrew request.,M Thorpe,Parks
+CR-2024-03961,RD-POTHOLE,INPROG,1,22/05/2024,29/05/2024,,10007,,Worth St near the roundabout,"Deep pothole, car tyre damaged. Possible claim.",J Ellison,Roads
+CR-2025-04402,WASTE-MISSED,O,3,30/09/2025,02/10/2025,,10009,P100006,,Recycling bin not emptied at the netball courts.,,Waste
+CR-2025-04517,GRAFFITI,ZZ,3,14/10/2025,21/10/2025,,,,"Bus shelter, Rusden St",Graffiti on the bus shelter.,M Thorpe,Parks

@@ -1,0 +1,7 @@
+/* Build 46: paper timesheets, invoice capture and the order as a document. Tokens only. */
+.lg-b46-drop { border: 2px dashed var(--lg-line); border-radius: var(--lg-radius); background: var(--lg-white); }
+.lg-b46-drop--over { border: 2px dashed var(--lg-brand); border-radius: var(--lg-radius); background: var(--lg-warning-wash); }
+.lg-b46-flag td { background: var(--lg-warning-wash); }
+.lg-b46-scan { max-width: 100%; border: 1px solid var(--lg-line); border-radius: var(--lg-radius); }
+.lg-b46-list { max-height: 360px; overflow: auto; display: grid; gap: var(--lg-sp-1); }
+.lg-b46-fieldset { border: 0; padding: 0; margin: 0; max-width: 720px; }

@@ -1,0 +1,86 @@
+/* Resident app screenshots for build 24. Usage: DATABASE_URL=… node shot-24-resident.mjs */
+import { Pool } from 'pg';
+import { spawn, execSync } from 'child_process';
+import http from 'http';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import pw from '/opt/node-tools/node_modules/playwright-core/index.js';
+const { chromium } = pw;
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.join(__dirname, '..');
+const CHROME = (() => { for (const d of fs.readdirSync('/opt/pw-browsers').filter((x) => /^chromium-\d+$/.test(x)).sort().reverse()) for (const sub of ['chrome-linux64/chrome', 'chrome-linux/chrome']) { const p = `/opt/pw-browsers/${d}/${sub}`; if (fs.existsSync(p)) return p; } return null; })();
+const TEST_DB = 'lgerp_shot24_res', API_PORT = 3000, WEB_PORT = 4304;
+const OUT = process.env.SHOT_OUT || '/root/shots24'; fs.mkdirSync(OUT, { recursive: true });
+const adminUrl = new URL(process.env.DATABASE_URL); adminUrl.pathname = '/postgres';
+const testUrl = new URL(process.env.DATABASE_URL); testUrl.pathname = '/' + TEST_DB;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const DIST = path.join(ROOT, 'apps', 'mobile', 'dist');
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.json': 'application/json', '.png': 'image/png', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.ttf': 'font/ttf' };
+const API = `http://127.0.0.1:${API_PORT}`;
+const H = { 'Content-Type': 'application/json', 'X-Council-Code': 'DEMO' };
+async function call(method, p, body, tok) { const r = await fetch(API + p, { method, headers: { ...H, ...(tok ? { Authorization: 'Bearer ' + tok } : {}) }, body: body ? JSON.stringify(body) : undefined }); const t = await r.text(); try { return JSON.parse(t); } catch { return t; } }
+let apiProc, web, admin, browser;
+(async () => {
+  admin = new Pool({ connectionString: adminUrl.toString() });
+  const env = { ...process.env, DATABASE_URL: testUrl.toString() };
+  await admin.query(`DROP DATABASE IF EXISTS ${TEST_DB} WITH (FORCE)`); await admin.query(`CREATE DATABASE ${TEST_DB}`);
+  execSync('node run.js migrate', { cwd: __dirname, env, stdio: 'ignore' }); execSync('node run.js seed', { cwd: __dirname, env, stdio: 'ignore' });
+  apiProc = spawn('node', [path.join(ROOT, 'apps', 'api', 'dist', 'main.js')], { env: { ...env, PORT: String(API_PORT), DEFAULT_COUNCIL: 'DEMO', TENANT_REGISTRY: JSON.stringify([{ code: 'DEMO', connectionString: testUrl.toString() }]), JOB_WORKER: 'false' }, stdio: 'ignore' });
+  for (let i = 0; i < 60; i++) { try { if ((await fetch(API + '/health')).ok) break; } catch {} await sleep(500); }
+  const tok = (await call('POST', '/api/auth/login', { username: 'gloria', password: 'lgerp' })).token;
+  const db = new Pool({ connectionString: testUrl.toString() });
+  const plus = (n) => { const d = new Date(); const x = new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
+  const pr = (await db.query(`SELECT r.customer_id AS id, c.email FROM property.property_role r JOIN property.customer c ON c.id=r.customer_id WHERE r.is_current AND c.email IS NOT NULL AND c.is_active ORDER BY r.created_at LIMIT 1`)).rows[0];
+  const cust = pr;
+  await db.query(`DELETE FROM property.portal_account WHERE lower(email)=lower($1)`, [cust.email]).catch(() => {});
+  await db.query(`INSERT INTO property.portal_account (customer_id, email, password_hash, email_verified, password_changed_at) VALUES ($1,$2, crypt('Resident!1', gen_salt('bf',10)), true, now())`, [cust.id, cust.email]);
+  const other = (await db.query(`SELECT id FROM property.customer WHERE is_active AND id<>$1 ORDER BY created_at LIMIT 1`, [cust.id])).rows[0].id;
+  const rule = async (base, code, amount) => { await call('PUT', `${base}/rules/${code}`, { amount }, tok); await call('POST', `${base}/rules/${code}/confirm`, {}, tok); };
+  await rule('/api/personal-info', 'pi_request_days', 20); await rule('/api/bin-requests', 'waste_extra_bin_annual', 118); await rule('/api/bin-requests', 'waste_bin_delivery_fee', 35); await rule('/api/nature-strip', 'nature_strip_interval_days', 21); await rule('/api/fire-time', 'fire_extension_max_days', 90);
+  const prop = (await db.query(`SELECT property_id FROM property.resident_property_access WHERE customer_id=$1 LIMIT 1`, [cust.id])).rows[0].property_id;
+  const pi = await call('POST', '/api/personal-info', { customerId: cust.id, kind: 'access', detail: 'A copy of everything the council holds about me.' }, tok);
+  await call('POST', `/api/personal-info/${pi.id}/complete`, { response: 'The council holds the following information about you:\n- Your customer record\n- Rates assessments (1 record)\n- Service requests (3 records)' }, tok);
+  await call('POST', '/api/personal-info', { customerId: cust.id, kind: 'alteration', detail: 'My mobile number is out of date.', wantedChange: '0400 000 000' }, tok);
+  const bt = (await db.query(`SELECT id FROM property.waste_bin_type WHERE is_active ORDER BY sort_order LIMIT 1`)).rows[0].id;
+  const b1 = await call('POST', '/api/bin-requests', { propertyId: prop, customerId: cust.id, kind: 'additional', binTypeId: bt, quantity: 1, reason: 'Six people live here.' }, tok);
+  await call('POST', `/api/bin-requests/${b1.id}/approve`, {}, tok); await call('POST', `/api/bin-requests/${b1.id}/deliver`, {}, tok);
+  const n1 = await call('POST', '/api/nature-strip', { propertyId: prop, customerId: cust.id, reason: 'I am 88 and use a walking frame.', livesThere: true }, tok);
+  await call('POST', `/api/nature-strip/${n1.id}/approve`, { evidenceSighted: true, firstMow: plus(5) }, tok);
+  const asmt = (await db.query(`SELECT id FROM property.rate_assessment WHERE property_id=$1 AND is_active LIMIT 1`, [prop])).rows[0]?.id
+    || (await db.query(`INSERT INTO property.rate_assessment (assessment_number, property_id, rating_category_id, rateable_value, is_active, ratepayer_customer_id) VALUES ('A24SHOT',$1,(SELECT id FROM property.rating_category WHERE code='RESIDENTIAL'),650000,true,$2) RETURNING id`, [prop, cust.id])).rows[0].id;
+  await db.query(`UPDATE property.rate_rebate SET is_active=true, percent=10, max_amount=150 WHERE code='SENIORS_HEALTH_CARD'`);
+  const rb = await call('GET', '/api/rebate-apps/rebates', null, tok); const cshc = rb.find((x) => x.code === 'SENIORS_HEALTH_CARD');
+  await call('POST', `/api/rebate-apps/rebates/${cshc.id}`, { offeredInApp: true }, tok);
+  await call('POST', '/api/rebate-apps', { rebateId: cshc.id, assessmentId: asmt, customerId: cust.id, cardNumber: '987654321B', cardExpiry: plus(400), declared: true }, tok);
+  const business = (await db.query(`SELECT id FROM property.rating_category WHERE code='BUSINESS'`)).rows[0].id;
+  await call('POST', '/api/rating-category-apps', { assessmentId: asmt, customerId: cust.id, requestedCategoryId: business, reasons: 'The ground floor has been a shop for six years.' }, tok);
+  const fsb = (await db.query(`INSERT INTO property.fire_safety_building (building_number, name, customer_id, status, property_id, statement_due_on) VALUES ('FSB24R','Example Plaza',$1,'active',$2,current_date+14) RETURNING id`, [cust.id, prop])).rows[0].id;
+  await call('POST', '/api/fire-time', { buildingId: fsb, kind: 'extension', reason: 'The practitioner cannot inspect until next month.', untilDate: plus(45) }, tok);
+  const rw = (await db.query(`SELECT id FROM property.permit_type WHERE code='ROAD_WORKS'`)).rows[0].id;
+  const pm = (await db.query(`INSERT INTO property.permit (permit_number, permit_type_id, status, applicant_customer_id, applicant_name, property_id, description, lodged_date) VALUES ('PA24R01',$1,'approved',$2,(SELECT full_name FROM property.customer WHERE id=$2),$3,'New kerb and gutter, 12 metres',current_date-30) RETURNING id`, [rw, cust.id, prop])).rows[0].id;
+  const i1 = await call('POST', `/api/permit-inspections/permits/${pm}`, {}, tok); await call('POST', `/api/permit-inspections/${i1.id}/result`, { outcome: 'fail', notes: 'The kerb outlet is not to the specification. Reset it and ask again.' }, tok);
+  web = http.createServer((req, res) => { const p = decodeURIComponent(req.url.split('?')[0]); let f = path.join(DIST, p); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) f = path.join(DIST, 'index.html'); res.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(res); }).listen(WEB_PORT);
+
+  browser = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
+  const ctx = await browser.newContext({ viewport: { width: 402, height: 860 }, deviceScaleFactor: 2, isMobile: true });
+  const page = await ctx.newPage();
+  await page.goto(`http://127.0.0.1:${WEB_PORT}/`, { waitUntil: 'networkidle' }); await sleep(2500);
+  const inputs = page.locator('input'); await inputs.nth(0).fill(cust.email); await inputs.nth(1).fill('Resident!1');
+  await page.getByText('Sign in', { exact: false }).filter({ visible: true }).first().click(); await sleep(3500);
+  const shot = async (name) => { await sleep(900); await page.screenshot({ path: path.join(OUT, name) }); console.log('shot', name); };
+  const tap = async (label, exact = false) => { const l = page.getByText(label, { exact }).filter({ visible: true }); if (await l.count()) { await l.first().click(); await sleep(1600); return true; } console.log('  (no control)', label); return false; };
+  const safe = async (n, fn) => { try { await fn(); } catch (e) { console.log('skip', n, String(e).slice(0, 140)); } };
+
+  const openMenu = async (label) => { await page.goto(`http://127.0.0.1:${WEB_PORT}/`, { waitUntil: 'networkidle' }); await sleep(2500); return tap(label, true); };
+  const scrollTo = async (text) => { const l = page.getByText(text, { exact: false }).filter({ visible: true }); if (await l.count()) await l.first().evaluate((e) => e.scrollIntoView({ block: 'center' })); await sleep(700); };
+  await safe('pi', async () => { if (await openMenu('My Account') || await openMenu('Account')) { await scrollTo('Personal information'); if (await tap('Personal information', true)) await shot('13-resident-personal-information.png'); } });
+  await safe('rc', async () => { if (await openMenu('My Account') || await openMenu('Account')) { await scrollTo('Rating category'); if (await tap('Rating category', true)) await shot('14-resident-rating-category.png'); } });
+  await safe('rr', async () => { if (await openMenu('My Account') || await openMenu('Account')) { await scrollTo('Rate rebates'); if (await tap('Rate rebates', true)) { await shot('15-resident-rate-rebates.png'); if (await tap('Commonwealth Seniors Health Card holder rebate', true)) await shot('16-resident-applying-for-a-rebate.png'); } } });
+  await safe('bins', async () => { if (await openMenu('Waste Bookings')) { if (await tap('My bins', true)) await shot('17-resident-my-bins.png'); } });
+  await safe('ns', async () => { if (await openMenu('My Properties')) { if (await tap('Nature strip help', true)) await shot('18-resident-nature-strip-help.png'); } });
+  await safe('fire', async () => { if (await openMenu('Fire safety')) { if (await tap('FSB24R', false) || await tap('Example Plaza', false)) { await scrollTo('Need more time?'); await shot('19-resident-more-time-for-fire-safety.png'); } } });
+  await safe('permit', async () => { if (await openMenu('Permits')) { if (await tap('PA24R01', false) || await tap('Private works in the road reserve', false)) { await scrollTo('Final inspection'); await shot('20-resident-final-inspection.png'); } } });
+  await browser.close(); web.close(); apiProc.kill(); await db.end();
+  await sleep(500); await admin.query(`DROP DATABASE IF EXISTS ${TEST_DB} WITH (FORCE)`); await admin.end();
+})().catch(async (e) => { console.error(e); try { await browser?.close(); web?.close(); apiProc?.kill(); } catch {} process.exit(1); });

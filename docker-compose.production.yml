@@ -1,0 +1,99 @@
+# =============================================================================
+# PRODUCTION (build 56, remediation plan SEC-04 and ARC-03).
+#
+#   docker compose -f docker-compose.production.yml --env-file /opt/lgerp/.env up -d
+#
+# What makes this different from docker-compose.yml:
+#   * No default secrets. POSTGRES_PASSWORD and the rest must be in the .env
+#     file; compose refuses to start with a message naming the missing one.
+#   * The database publishes NO port. Only the API, on the private network
+#     compose makes, can reach it.
+#   * Nothing is installed at start-up. The API is the image built from
+#     apps/api (locked dependencies, npm ci); the two web apps are served from
+#     their prebuilt dist folders by the small static servers they ship with.
+#   * The API listens on 127.0.0.1 behind the TLS proxy (TRUST_PROXY), with an
+#     explicit CORS allow-list and the session cookie marked Secure.
+#   * Images are tagged with the release (LGERP_RELEASE), so rolling back is
+#     starting the previous tag.
+#
+# The council's existing server keeps its own compose file until its
+# administrator moves to this one; release.sh does not replace it.
+# =============================================================================
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-lgerp}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in the .env file}
+      POSTGRES_DB: ${POSTGRES_DB:-LGERP}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-lgerp} -d ${POSTGRES_DB:-LGERP}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: ./apps/api
+    image: lgerp-api:${LGERP_RELEASE:?set LGERP_RELEASE to the build being deployed, for example crm-2026-11-56}
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      LGERP_ENVIRONMENT: production
+      PORT: "3000"
+      HOST: 0.0.0.0
+      DEFAULT_COUNCIL: ${DEFAULT_COUNCIL:?set DEFAULT_COUNCIL}
+      TENANT_REGISTRY: ${TENANT_REGISTRY:?set TENANT_REGISTRY (one entry per council)}
+      TRUST_PROXY: "1"
+      CORS_ORIGINS: ${CORS_ORIGINS:?set CORS_ORIGINS to the staff and resident app addresses}
+      LGERP_SECRET_KEY_FILE: /run/secrets/lgerp-keyring
+      LGERP_REQUIRE_TLS: "false"
+      LGERP_STRICT_SECRETS: "true"
+      BACKUP_DIR: /backups
+    volumes:
+      - ${LGERP_BACKUP_HOST_DIR:?set LGERP_BACKUP_HOST_DIR}:/backups
+      - ${LGERP_KEYRING_FILE:?set LGERP_KEYRING_FILE}:/run/secrets/lgerp-keyring:ro
+    # Published on the loopback only: the TLS proxy on this host is the way in.
+    ports:
+      - "127.0.0.1:3000:3000"
+    healthcheck:
+      test: ["CMD-SHELL", "node -e \"fetch('http://127.0.0.1:3000/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))\""]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  staff:
+    image: node:22-alpine
+    restart: unless-stopped
+    user: node
+    working_dir: /app
+    depends_on: [api]
+    volumes:
+      - ./apps/web:/app
+    command: node serve.cjs
+    environment:
+      PORT: "5173"
+    ports:
+      - "127.0.0.1:5173:5173"
+
+  resident:
+    image: node:22-alpine
+    restart: unless-stopped
+    user: node
+    working_dir: /app
+    depends_on: [api]
+    volumes:
+      - ./apps/mobile:/app
+    command: node serve.cjs
+    environment:
+      PORT: "8081"
+    ports:
+      - "127.0.0.1:8081:8081"
+
+volumes:
+  pgdata:

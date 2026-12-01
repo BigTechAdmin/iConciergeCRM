@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm ci:*)",
+      "Bash(node db/testall.js:*)",
+      "Bash(node db/secret-scan.js:*)",
+      "Bash(node db/*test.js:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(git checkout:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git clean:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)",
+      "Bash(plink:*)",
+      "Bash(pscp:*)",
+      "Bash(terraform:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(*deploy-live*)",
+      "Bash(*deploy-test*)",
+      "Bash(*deploy-nirc*)",
+      "Bash(*Deploy-LGERP*)",
+      "Bash(*release.sh*)",
+      "Bash(rm -rf:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(node db/run.js:*)",
+      "Bash(npm install:*)",
+      "Bash(bash package.sh:*)",
+      "Bash(bash release-check.sh:*)"
+    ]
+  }
+}

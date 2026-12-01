@@ -1,0 +1,4 @@
+name,classCode,acquisitionDate,cost,accumulatedDepreciation,usefulLifeYears,residualValue,condition,replacementCost
+Backhoe Loader,PLANT,2020-07-01,185000,55500,10,0,2,210000
+Works Depot Shed,BUILD,2010-01-01,420000,168000,40,0,3,650000
+Main Street Reserve Land,LAND,2000-06-30,900000,0,,0,1,900000

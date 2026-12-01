@@ -1,0 +1,895 @@
+/* =============================================================================
+ * components.css: the lg- component classes (S1 declares them, S4 and S5 move
+ * screens onto them).
+ *
+ * Each class reproduces the matching S entry in ui.ts exactly, so a screen can
+ * be moved from style={S.btn} to className="lg-btn" with no visible change. The
+ * hover, active, focus and disabled states for every one of them are in
+ * states.css, which is the whole reason for having classes at all: an inline
+ * style cannot say :hover.
+ * ===========================================================================*/
+
+/* ---- The component classes (S4) -----------------------------------------
+ * One class for each entry that was in the S object in ui.ts, with exactly the
+ * values it had, so moving a screen from style={S.btn} to className="lg-btn"
+ * changed nothing anybody could see. Colours, and from the scale pass, font
+ * sizes, spaces and corners, are tokens, so a change made in the theme editor
+ * reaches every screen. The hover, focus, pressed and disabled states for these
+ * classes are in states.css.
+ * ------------------------------------------------------------------------- */
+/* S.app */
+.lg-app {
+  font-family: var(--lg-font, "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif);
+  color: var(--lg-ink);
+  max-width: 1240px;
+  margin: 24px auto;
+  border: 1px solid var(--lg-bd);
+  border-radius: 10px;
+  /* clip, not hidden (12 November): hidden made the card a scroll container,
+     which unpinned the screen header on every screen drawn in a card (Set up
+     your council among them). clip still trims to the rounded corners. */
+  overflow: clip;
+  box-shadow: 0 1px 3px rgba(20,20,40,.05);
+  background: var(--lg-white);
+}
+/* S.groupHead */
+.lg-group-head {
+  font-weight: 700;
+  color: var(--lg-mut);
+  margin: 14px 0 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+/* S.titlebar */
+.lg-titlebar {
+  background: var(--lg-white);
+  color: var(--lg-ink);
+  font-size: 18px;
+  font-weight: 700;
+  padding: 11px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--lg-bd);
+}
+/* S.toolbar */
+.lg-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px 12px;
+  background: var(--lg-white);
+}
+/* S.toolbarRuled */
+.lg-toolbar--ruled {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--lg-white);
+  border-bottom: 1px solid var(--lg-bd);
+}
+/* S.btn */
+.lg-btn {
+  background: var(--lg-brand);
+  color: var(--lg-white);
+  border: none;
+  border-radius: 7px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+/* S.btnGhost */
+.lg-btn--ghost {
+  background: var(--lg-white);
+  color: var(--lg-blue-750);
+  border: 1px solid var(--lg-bd);
+  border-radius: 7px;
+  padding: 7px 13px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+/* S.table */
+.lg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+/* S.th */
+.lg-th {
+  text-align: left;
+  padding: 7px 12px 4px;
+  color: var(--lg-mut);
+  font-weight: 700;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--lg-head-fill);
+}
+/* S.thLastInHeader */
+.lg-th--last {
+  text-align: left;
+  padding: 7px 12px;
+  color: var(--lg-mut);
+  font-weight: 700;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--lg-head-fill);
+  border-bottom: 1px solid var(--lg-bd);
+}
+/* S.filterTh */
+.lg-filter-th {
+  padding: 2px 12px 8px;
+  background: var(--lg-head-fill);
+  border-bottom: 1px solid var(--lg-bd);
+}
+/* S.filterInput */
+.lg-filter-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px 8px;
+  border: 1px solid var(--lg-bd);
+  border-radius: 6px;
+  background: var(--lg-white);
+}
+/* S.td */
+.lg-td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--lg-row-rule);
+}
+/* S.tdReg */
+.lg-td--reg {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--lg-row-rule);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px;
+}
+/* S.empty */
+.lg-empty {
+  color: var(--lg-mut);
+  font-style: italic;
+}
+/* S.cog */
+.lg-cog {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  line-height: 1;
+  background: var(--lg-white);
+  border: 1px solid var(--lg-bd);
+  border-radius: 6px;
+  min-width: 30px;
+  height: 28px;
+  padding: 0 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: var(--lg-mut);
+}
+/* S.menu */
+.lg-menu {
+  position: absolute;
+  right: 8px;
+  top: 40px;
+  background: var(--lg-white);
+  border: 1px solid var(--lg-bd);
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.15);
+  z-index: 10;
+  min-width: 200px;
+}
+/* S.menuItem */
+.lg-menu-item {
+  padding: 9px 14px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--lg-row-rule);
+  white-space: nowrap;
+}
+/* S.pager */
+.lg-pager {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 9px 14px;
+  font-size: 12.5px;
+  gap: 12px;
+}
+/* S.pageBtn */
+.lg-page-btn {
+  background: var(--lg-white);
+  border: 1px solid var(--lg-bd);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+/* S.overlay */
+.lg-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17,24,26,.45);
+  z-index: 50;
+  display: flex;
+  justify-content: flex-end;
+}
+/* S.drawer */
+.lg-drawer {
+  width: 560px;
+  max-width: 92vw;
+  height: 100%;
+  background: var(--lg-white);
+  box-shadow: -4px 0 24px rgba(0,0,0,.2);
+  display: flex;
+  flex-direction: column;
+}
+/* S.overlayContent */
+.lg-overlay-content {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 350px;   /* the left menu's width (Changes v3: 240px to 300px; Changes v19: 350px) */
+  z-index: 50;
+  display: flex;
+}
+/* S.drawerFull */
+.lg-drawer--full {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  background: var(--lg-white);
+  box-shadow: -4px 0 24px rgba(0,0,0,.12);
+  display: flex;
+  flex-direction: column;
+}
+/* S.drawerHead */
+.lg-drawer-head {
+  background: var(--lg-brand);
+  color: var(--lg-white);
+  padding: 16px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* S.drawerBody */
+.lg-drawer-body {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+/* S.drawerFoot */
+.lg-drawer-foot {
+  padding: 14px 20px;
+  border-top: 1px solid var(--lg-grey-50);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  background: var(--lg-head-fill);
+}
+/* S.label */
+.lg-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--lg-grey-650);
+  margin-bottom: 4px;
+}
+/* S.input */
+.lg-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 10px;
+  border: 1px solid var(--lg-bd);
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 2px;
+  font-family: var(--lg-font, "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif);
+}
+/* S.field */
+.lg-field {
+  margin-bottom: 14px;
+}
+/* S.hint */
+.lg-hint {
+  font-size: 11px;
+  color: var(--lg-mut);
+  margin-top: 2px;
+}
+/* S.req */
+.lg-req {
+  color: var(--lg-danger);
+  margin-left: 3px;
+}
+/* S.err */
+.lg-err {
+  background: var(--lg-danger-wash);
+  color: var(--lg-danger-text);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+/* S.closeX */
+.lg-close-x {
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.6);
+  color: var(--lg-white);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 6px;
+  min-width: 30px;
+  height: 28px;
+  padding: 0 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+/* S.seg */
+.lg-seg {
+  display: flex;
+  gap: 0;
+  margin-bottom: 16px;
+  border: 1px solid var(--lg-brand);
+  border-radius: 8px;
+  overflow: hidden;
+  width: fit-content;
+}
+/* S.lotRow */
+.lg-lot-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  align-items: center;
+}
+/* S.smallBtn */
+.lg-btn--sm {
+  background: var(--lg-white);
+  border: 1px solid var(--lg-bd);
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+/* A primary button made small (build 41): .lg-btn--sm comes after .lg-btn and
+   gave it a white background under white text, so twelve Confirm and Approve
+   buttons drew as empty boxes. The small size keeps the primary colours. */
+.lg-btn.lg-btn--sm {
+  background: var(--lg-brand);
+  color: var(--lg-white);
+  border-color: var(--lg-brand);
+}
+/* S.banner */
+.lg-banner {
+  background: var(--lg-success-wash);
+  color: var(--lg-green-750);
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+/* ---- The shell below 960px (9 November) -----------------------------------
+ * The menu does not stack above the content. Below 960px it is a drawer:
+ * a slim bar across the top carries a Menu button, the drawer slides in from
+ * the left over a dimmed page, and the screen keeps the full width. This is
+ * what WCAG 1.4.10 Reflow needs at 320px (nothing scrolls sideways) without
+ * pushing the screen half a page down under 200 menu rows.
+ *
+ * Closed, the drawer is visibility:hidden, so nothing in it can be reached
+ * by Tab or read by a screen reader. Open, the page behind it is inert (set
+ * in App.tsx), Escape or the backdrop closes it, and focus goes back to the
+ * Menu button. Choosing a screen closes it. Motion is dropped for anybody who
+ * has asked for less (states.css).
+ * ------------------------------------------------------------------------- */
+.lg-mobilebar { display: none; }
+@media (max-width: 959.98px) {
+  .lg-shell { flex-direction: column !important; }
+  .lg-mobilebar {
+    display: flex; align-items: center; gap: var(--lg-sp-3);
+    position: sticky; top: var(--lg-chrome-top, 0px); z-index: 55;
+    min-height: 48px; padding: var(--lg-sp-1) var(--lg-sp-3);
+    background: var(--lg-brand); color: var(--lg-brand-on);
+  }
+  .lg-menu-toggle {
+    display: inline-flex; align-items: center; gap: var(--lg-sp-2);
+    min-height: 44px; min-width: 44px; padding: 0 var(--lg-sp-3);
+    background: rgba(255, 255, 255, .14); color: var(--lg-brand-on);
+    border: 1px solid rgba(255, 255, 255, .45); border-radius: var(--lg-r-md);
+    font: inherit; font-size: var(--lg-fs-base); font-weight: 700; cursor: pointer;
+  }
+  .lg-menu-toggle:hover { background: rgba(255, 255, 255, .24); }
+  .lg-mobilebar :focus-visible { outline-color: var(--lg-brand-on) !important; }
+  .lg-mobilebar-name { font-weight: 700; font-size: var(--lg-fs-md); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+
+  .lg-sidebar {
+    /* Under the bar, not over it: the Menu button (now Close menu) stays in
+       view and in reach while the drawer is open. */
+    position: fixed !important; top: calc(48px + var(--lg-chrome-top, 0px)) !important; left: 0; bottom: 0;
+    height: calc(100vh - 48px - var(--lg-chrome-top, 0px)) !important; width: min(320px, 86vw) !important; z-index: 60;
+    transform: translateX(-100%); visibility: hidden;
+    transition: transform .2s ease, visibility 0s linear .2s;
+    box-shadow: var(--lg-shadow-3);
+  }
+  .lg-nav-open .lg-sidebar { transform: none; visibility: visible; transition: transform .2s ease; }
+  .lg-nav-backdrop { position: fixed; inset: calc(48px + var(--lg-chrome-top, 0px)) 0 0 0; background: rgba(17, 24, 26, .45); z-index: 59; }
+  /* A page overlay sized to the content area has no menu beside it now, and
+     sits under the bar so the Menu button stays reachable. */
+  .lg-content-overlay { left: 0 !important; top: calc(48px + var(--lg-chrome-top, 0px)) !important; }
+}
+@media (min-width: 960px) { .lg-nav-backdrop { display: none; } }
+
+/* ---- A destructive action (withdraw, remove) ------------------------------ */
+.lg-btn--danger {
+  background: var(--lg-surface); color: var(--lg-danger-text); border: 1px solid var(--lg-danger);
+  border-radius: 7px; padding: 7px 13px; cursor: pointer; font-size: var(--lg-fs-md); font-weight: 600;
+}
+
+/* ---- The theme editor (Administration, Council Identity, Appearance) ------- */
+.lg-theme__lead { font-size: var(--lg-fs-md); color: var(--lg-ink); max-width: 860px; margin: 0 0 var(--lg-sp-3); }
+.lg-theme__status { font-size: var(--lg-fs-md); background: var(--lg-brand-wash); border: 1px solid var(--lg-brand-edge); border-radius: var(--lg-r-md); padding: var(--lg-sp-2) var(--lg-sp-3); margin-bottom: var(--lg-sp-4); }
+.lg-theme__layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--lg-sp-5); align-items: start; }
+@media (max-width: 1239.98px) { .lg-theme__layout { grid-template-columns: minmax(0, 1fr); } }
+.lg-theme__bar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--lg-sp-3); margin-bottom: var(--lg-sp-3); }
+.lg-theme__bar .lg-label { flex-basis: 100%; margin-bottom: 0; }
+.lg-theme__picker { max-width: 520px; margin-bottom: 0; }
+.lg-theme__stage { font-size: var(--lg-fs-md); border-left: 4px solid var(--lg-bd); background: var(--lg-head-fill); padding: var(--lg-sp-2) var(--lg-sp-3); margin-bottom: var(--lg-sp-3); }
+.lg-theme__stage--draft { border-left-color: var(--lg-mut); }
+.lg-theme__stage--in_test { border-left-color: var(--lg-info); background: var(--lg-info-wash); }
+.lg-theme__stage--approved { border-left-color: var(--lg-warning); background: var(--lg-warning-wash); }
+.lg-theme__stage--published { border-left-color: var(--lg-success); background: var(--lg-success-wash); }
+.lg-theme__group { border: 1px solid var(--lg-line); border-radius: var(--lg-r-lg); padding: var(--lg-sp-2) var(--lg-sp-3) var(--lg-sp-3); margin: 0 0 var(--lg-sp-4); min-width: 0; }
+.lg-theme__group legend { padding: 0 var(--lg-sp-1); }
+.lg-theme__table { table-layout: fixed; width: 100%; }
+.lg-theme__table td { vertical-align: middle; }
+/* Every group's table uses the same four columns, so the Colours, Status
+   colours, Text sizes and Corners tables line up under each other. */
+.lg-theme__col-setting { width: 30%; }
+.lg-theme__col-app { width: 27%; }
+.lg-theme__col-same { width: 16%; }
+.lg-theme__swatch { width: 40px; height: 32px; padding: 2px; border: 1px solid var(--lg-bd); border-radius: var(--lg-r-sm); background: var(--lg-surface); cursor: pointer; }
+.lg-theme__hex { width: 110px; margin-bottom: 0; font-variant-numeric: tabular-nums; }
+.lg-theme__num { width: 140px; margin-bottom: 0; }
+.lg-theme__advanced { max-height: 420px; overflow: auto; border: 1px solid var(--lg-line); border-radius: var(--lg-r-md); }
+.lg-theme__adv-row { display: flex; align-items: center; justify-content: space-between; gap: var(--lg-sp-3); padding: var(--lg-sp-1) var(--lg-sp-2); border-bottom: 1px solid var(--lg-row-rule); }
+.lg-theme__approve { border: 1px solid var(--lg-line); border-radius: var(--lg-r-lg); padding: var(--lg-sp-3); margin-bottom: var(--lg-sp-4); }
+.lg-theme__screens { list-style: none; padding: 0; margin: 0 0 var(--lg-sp-3); display: grid; gap: var(--lg-sp-2); }
+.lg-theme__diff { display: block; max-width: 100%; margin-top: var(--lg-sp-1); border: 1px solid var(--lg-line); border-radius: var(--lg-r-sm); }
+.lg-theme__side { position: sticky; top: var(--lg-sp-3); }
+.lg-theme__fails { margin: 0; padding-left: var(--lg-sp-4); color: var(--lg-danger-text); font-size: var(--lg-fs-md); }
+.lg-theme__history { margin: 0; padding-left: var(--lg-sp-4); font-size: var(--lg-fs-sm); color: var(--lg-ink); display: grid; gap: var(--lg-sp-1); }
+
+/* ---- Controls inside a register's filter cell ---------------------------
+   lg-cell-ctl: a filter box at the header's own type size. Paired with
+   lg-filter-input. A <select> gets a maxWidth inline so its column is sized
+   by its heading and not by its longest option (a table lays itself out from
+   its cells' max-content width).
+   lg-cell-ctl--date: the two ends of a date range share one box; the inputs
+   flex and shrink inside it instead of widening the column. */
+.lg-cell-ctl { font-size: var(--lg-fs-md); padding: calc(var(--lg-sp-1) * 1.5) var(--lg-sp-2); }
+.lg-cell-ctl--date { font-size: var(--lg-fs-sm); padding: var(--lg-sp-1); }
+
+/* ---- Segmented buttons (Person / Business and the like) ------------------
+   One group of mutually exclusive choices. The chosen one is filled with the
+   council colour; aria-pressed says which it is to a screen reader. */
+.lg-seg-btn { padding: var(--lg-sp-2) var(--lg-sp-4); cursor: pointer; border: none; font: inherit; font-size: var(--lg-fs-md); font-weight: 600; background: var(--lg-white); color: var(--lg-brand); }
+.lg-seg-btn--on { background: var(--lg-brand); color: var(--lg-brand-on, var(--lg-white)); }
+
+/* ---- A compact ghost button, for small tab rows inside a panel ----------- */
+.lg-btn--compact { padding: var(--lg-sp-1) calc(var(--lg-sp-2) + 2px); font-size: var(--lg-fs-sm); }
+
+/* A typeahead option row; the one the arrow keys are on is washed. */
+.lg-menu-item--option { padding: var(--lg-sp-2) calc(var(--lg-sp-3) - 1px); }
+.lg-menu-item--active { background: var(--lg-brand-wash); }
+/* Filter-cell selects capped so the column is sized by its heading. */
+.lg-cell-ctl--w150 { max-width: 150px; }
+.lg-cell-ctl--w180 { max-width: 180px; }
+.lg-cell-ctl--w190 { max-width: 190px; }
+.lg-cell-ctl--w230 { max-width: 230px; }
+
+/* ---- The shared status chip (ui.ts StatusChip). Its two colours are worked
+   out from the tone so the text reads on its own tint, and arrive as
+   --lg-chip-bg and --lg-chip-fg. */
+.lg-status-chip { border-radius: 20px; padding: 2px 9px; font-size: 11.5px; font-weight: 700; white-space: nowrap; background: var(--lg-chip-bg); color: var(--lg-chip-fg); }
+
+/* ---- Where a screen's confirmation strip (useFlash) sits ---------------- */
+.lg-flash--mb10 { margin-bottom: 10px; }
+.lg-flash--mb14 { margin-bottom: 14px; }
+.lg-flash--inset { margin: 12px 16px; }
+.lg-flash--page { max-width: 1240px; margin: 16px auto 0; }
+.lg-flash--quiet { color: var(--lg-brand); background: transparent; padding: 0; font-size: 11px; border: none; }
+.lg-flash--ruled { margin-top: 7px; margin-bottom: 0; font-size: 12.5px; color: var(--lg-mut); max-width: 620px; line-height: 1.55; border: none; border-left: 3px solid var(--lg-bd); background: transparent; padding: 0 0 0 9px; border-radius: 0; }
+
+/* Lead: the note every screen opens with (ScreenTabs.tsx). Same geometry as the
+   old inline box; 'plain' drops the tint and border. */
+.lg-lead { background: var(--lg-brand-wash); border: 1px solid var(--lg-bd); border-radius: 6px; padding: 9px 12px;
+  font-size: 12.5px; line-height: 1.55; color: var(--lg-ink); margin-bottom: 12px; max-width: 980px; }
+.lg-lead--plain { background: none; border: 0; border-radius: 0; padding: 0; }
+
+/* FloatList: a suggestion list fixed under its box (FloatList.tsx). Its place
+   comes from custom properties set while it runs; two classes and an attribute
+   deep so a screen's own class for the look never moves it. */
+div.lg-float-list[data-floatlist] { position: fixed; box-sizing: border-box; overflow-y: auto; z-index: 10045;
+  left: var(--lg-fl-left); width: var(--lg-fl-width); top: var(--lg-fl-top, auto); bottom: var(--lg-fl-bottom, auto); max-height: var(--lg-fl-max); }
+
+/* A menu icon, a shade softer than the label beside it (App.tsx). */
+.lg-nav-icon--dim { opacity: .92; }
+
+/* ---- Registers (GridChrome.tsx, DataGrid.tsx): 10 November, no inline styles. */
+th.lg-grid-th { user-select: none; position: sticky; top: 0; z-index: 3; }
+th.lg-grid-th--w { width: var(--lg-col-w); }
+th.lg-grid-filter-th { position: sticky; top: var(--lg-head-h, 43px); z-index: 3; }
+table.lg-grid-table { min-width: var(--lg-table-minw, auto); }
+.lg-sortbtn.lg-sortbtn--end { justify-content: flex-end; }
+.lg-sortbtn.lg-sortbtn--center { justify-content: center; }
+.lg-rowopen.lg-rowopen--left { text-align: left; }
+.lg-rowopen.lg-rowopen--right { text-align: right; }
+.lg-rowopen.lg-rowopen--center { text-align: center; }
+/* A column pinned to the right edge (the row's actions). Print hides it
+   (print.css). */
+:is(th, td).lg-sticky-right { position: sticky; right: 0; }
+.lg-gridwrap thead th.lg-sticky-right, thead th.lg-grid-th.lg-sticky-right, thead th.lg-grid-filter-th.lg-sticky-right { z-index: 5; border-left: 1px solid var(--lg-row-rule); }
+/* Something placed where the press was (a menu under its button), from
+   custom properties set while the screen runs. */
+.lg-at { top: var(--lg-at-top); left: var(--lg-at-left); }
+
+/* AuthImg's placeholder while the ticket is fetched, and when the photo is
+   refused twice (AuthImg.tsx). */
+.lg-auth-img__ph { background: var(--lg-page); }
+.lg-auth-img__ph--failed { color: var(--lg-blue-600-2); }
+/* The council's logo (branding.tsx); its height comes from the caller. */
+.lg-council-logo { height: var(--lg-logo-h, 34px); width: auto; max-width: 100%; object-fit: contain; }
+
+/* The environment band is fixed above the page; this puts the page back under
+   it, by the band's measured height (EnvironmentBanner.tsx). */
+body.lg-env-band-pad { padding-top: var(--lg-chrome-top, 0px); }
+
+/* ChoiceList.tsx: the choices of a "select" field, one box per choice. */
+.lg-choice-list { flex-basis: 100%; padding-left: var(--lg-sp-1); }
+.lg-choice-list__head { margin: var(--lg-sp-1) 0; }
+.lg-choice-list__remove { padding: var(--lg-sp-1) var(--lg-sp-2); }
+.lg-choice-list__add { padding: var(--lg-sp-1) var(--lg-sp-3); }
+
+/* CertificatesWorkspace.tsx (11 November): the Certificates module. */
+.lg-certificates__body { padding: var(--lg-sp-4); }
+.lg-certificates__search { position: relative; max-width: 640px; }
+.lg-certificates__hits { background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); box-shadow: var(--lg-shadow-2); }
+.lg-certificates__hit { display: block; width: 100%; text-align: left; background: none; border: 0; padding: var(--lg-sp-2) var(--lg-sp-3); cursor: pointer; color: var(--lg-ink); font: inherit; }
+.lg-certificates__hit:hover, .lg-certificates__hit:focus-visible { background: var(--lg-brand-wash); }
+.lg-certificates__type { width: auto; min-width: 220px; }
+
+/* WasteWorkspace.tsx NextAvailable (11 November): the first day that can still be booked. */
+.lg-waste-next { flex: 1 1 auto; min-width: 0; padding: var(--lg-sp-2) var(--lg-sp-3); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-surface); }
+.lg-waste-next__select { width: auto; min-width: 240px; }
+
+/* OpenTabs.tsx (11 November): the strip scrolls with arrows and ends with "All tabs". */
+.lg-open-tabs__bar { display: flex; align-items: flex-end; background: var(--lg-page); border-bottom: 1px solid var(--lg-grey-100-2); }
+.lg-open-tabs__bar .lg-open-tabs__nav { flex: 1 1 auto; min-width: 0; border-bottom: 0; scrollbar-width: none; padding-left: var(--lg-sp-1); padding-right: var(--lg-sp-1); }
+.lg-open-tabs__bar .lg-open-tabs__nav::-webkit-scrollbar { display: none; }
+.lg-open-tabs__arrow { flex: 0 0 auto; align-self: center; background: none; border: 0; font-size: 20px; line-height: 1; padding: 2px var(--lg-sp-2); color: var(--lg-brand); cursor: pointer; }
+.lg-open-tabs__arrow:disabled { color: var(--lg-grey-300, var(--lg-bd)); cursor: default; }
+.lg-open-tabs__menu-wrap { position: relative; flex: 0 0 auto; align-self: center; margin-right: var(--lg-sp-2); }
+.lg-open-tabs__all { background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); padding: 3px var(--lg-sp-2); font-size: var(--lg-fs-sm); font-weight: 600; color: var(--lg-brand); cursor: pointer; white-space: nowrap; }
+.lg-open-tabs__menu { position: absolute; right: 0; top: calc(100% + 4px); z-index: 10050; min-width: 260px; max-width: 360px; max-height: 60vh; overflow-y: auto; background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); box-shadow: var(--lg-shadow-2); padding: 4px 0; }
+.lg-open-tabs__menu-item { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 7px 12px; font: inherit; font-size: var(--lg-fs-md); color: var(--lg-ink); cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lg-open-tabs__menu-item:hover, .lg-open-tabs__menu-item:focus-visible { background: var(--lg-brand-wash); }
+.lg-open-tabs__menu-item--on { font-weight: 700; color: var(--lg-brand); }
+.lg-open-tabs__menu-item--danger { color: var(--lg-danger); }
+.lg-open-tabs__menu-sep { height: 1px; background: var(--lg-bd); margin: 4px 0; }
+
+/* App.tsx sidebar (11 November): favourites, collapse all, the logo and the copyright line. */
+.lg-nav-row { display: flex; align-items: center; }
+.lg-nav-row > .lg-app__button-i18 { flex: 1 1 auto; min-width: 0; }
+.lg-nav-star { flex: 0 0 auto; background: none; border: 0; color: rgba(255, 255, 255, .7); opacity: 0; padding: 0 10px 0 6px; cursor: pointer; font-size: 14px; line-height: 1; }
+.lg-nav-row:hover .lg-nav-star, .lg-nav-row:focus-within .lg-nav-star, .lg-nav-star--on { opacity: 1; }
+.lg-nav-star--on { color: var(--lg-white); }
+.lg-nav-star:focus-visible { outline: 2px solid var(--lg-white); outline-offset: -2px; }
+.lg-nav-fav-icon { width: 16px; text-align: center; }
+.lg-nav-tools { display: flex; justify-content: flex-end; padding: 2px 10px 4px; }
+.lg-nav-tool { background: none; border: 1px solid rgba(255, 255, 255, .35); border-radius: 999px; color: var(--lg-white); font-size: var(--lg-fs-xs); padding: 2px 10px; cursor: pointer; }
+.lg-nav-tool:hover, .lg-nav-tool:focus-visible { background: rgba(255, 255, 255, .14); }
+.lg-sidebar-logo-slot { display: flex; align-items: center; justify-content: center; width: 100%; height: 64px; padding: 6px 12px; border-radius: var(--lg-r-md); background: var(--lg-white); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18); overflow: hidden; }
+.lg-sidebar-logo-slot--bare { background: transparent; box-shadow: none; padding: 4px 0; }
+.lg-sidebar-logo { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; object-position: center; margin: 0 auto; }
+.lg-nav-copyright { padding: 16px 16px 10px; font-size: var(--lg-fs-xs); line-height: 1.5; color: rgba(255, 255, 255, .78); text-align: center; }
+.lg-nav-copyright__line { max-width: 220px; margin: 0 auto; }
+.lg-nav-powered { margin-top: 12px; display: flex; flex-direction: column; align-items: center; gap: 2px; color: var(--lg-white); }
+.lg-nav-powered__by { font-size: var(--lg-fs-xs); opacity: .85; }
+.lg-nav-powered__mark { font-size: 19px; line-height: 1.1; font-weight: 400; letter-spacing: -.01em; }
+.lg-nav-powered__i { font-weight: 300; }
+.lg-nav-powered__crm { font-weight: 700; }
+.lg-nav-copyright__build { margin-top: 10px; opacity: .8; }
+
+/* MenuLayoutScreen.tsx (11 November): the council's menu layout. */
+.lg-menu-layout { padding: var(--lg-sp-4); max-width: 900px; }
+.lg-menu-layout__section { border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); margin-bottom: var(--lg-sp-2); background: var(--lg-surface); }
+.lg-menu-layout__row { display: flex; align-items: center; gap: var(--lg-sp-3); padding: var(--lg-sp-2) var(--lg-sp-3); flex-wrap: wrap; }
+.lg-menu-layout__row--sub { padding-left: calc(var(--lg-sp-3) + 24px); border-top: 1px dashed var(--lg-bd); }
+.lg-menu-layout__row--hidden { opacity: .6; }
+.lg-menu-layout__name { flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.lg-menu-layout__controls { display: flex; align-items: center; gap: var(--lg-sp-2); }
+
+/* EnvironmentSwitch.tsx (11 November): sign in to test, and the alert on arrival. */
+.lg-env-switch { margin: var(--lg-sp-2) 0 var(--lg-sp-3); }
+.lg-env-switch__panel { margin-top: var(--lg-sp-2); padding: var(--lg-sp-3); border-radius: var(--lg-r-md); border: 2px solid var(--lg-env-band-bg, var(--lg-danger)); background: var(--lg-surface); }
+.lg-env-arrival { position: fixed; inset: 0; z-index: 10100; background: rgba(17, 24, 26, .55); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.lg-env-arrival__box { max-width: 520px; background: var(--lg-surface); border-radius: var(--lg-r-lg); border-top: 8px solid var(--lg-env-band-bg, var(--lg-danger)); padding: var(--lg-sp-5); box-shadow: var(--lg-shadow-3); }
+
+/* ExportMenu.tsx (11 November): Excel, PDF or CSV from any list. */
+.lg-export-menu { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.lg-export-menu__label { font-size: var(--lg-fs-sm); color: var(--lg-mut); margin-right: 2px; }
+.lg-export-menu__btn { padding: 4px 10px; font-size: var(--lg-fs-sm); }
+
+/* ReportChart.tsx (11 November): charts from a list. The eight series colours. */
+.lg-chart-c0 { fill: var(--lg-blue-500-2); } .lg-chart-bg0 { background: var(--lg-blue-500-2); }
+.lg-chart-c1 { fill: var(--lg-orange-550); } .lg-chart-bg1 { background: var(--lg-orange-550); }
+.lg-chart-c2 { fill: var(--lg-green-700-4); } .lg-chart-bg2 { background: var(--lg-green-700-4); }
+.lg-chart-c3 { fill: var(--lg-violet-450); } .lg-chart-bg3 { background: var(--lg-violet-450); }
+.lg-chart-c4 { fill: var(--lg-amber-550-4); } .lg-chart-bg4 { background: var(--lg-amber-550-4); }
+.lg-chart-c5 { fill: var(--lg-teal-750); } .lg-chart-bg5 { background: var(--lg-teal-750); }
+.lg-chart-c6 { fill: var(--lg-danger); } .lg-chart-bg6 { background: var(--lg-danger); }
+.lg-chart-c7 { fill: var(--lg-grey-550); } .lg-chart-bg7 { background: var(--lg-grey-550); }
+.lg-report-chart { margin: 0 0 var(--lg-sp-4); padding: var(--lg-sp-3); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-surface); }
+.lg-report-chart__svg { width: 100%; height: auto; max-height: 520px; display: block; }
+.lg-report-chart__label { font-size: 12px; fill: var(--lg-ink); }
+.lg-report-chart__value { font-size: 11px; fill: var(--lg-mut); }
+.lg-report-chart__axis { stroke: var(--lg-bd); stroke-width: 1; }
+.lg-report-chart__line { fill: none; stroke: var(--lg-blue-500-2); stroke-width: 2.5; }
+.lg-report-chart__slice { stroke: var(--lg-surface); stroke-width: 1.5; }
+.lg-report-chart__total { font-size: 22px; font-weight: 700; fill: var(--lg-ink); }
+.lg-report-chart__pie { display: flex; flex-wrap: wrap; gap: var(--lg-sp-4); align-items: center; }
+.lg-report-chart__pie-svg { width: 260px; height: 260px; flex: 0 0 auto; }
+.lg-report-chart__legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: var(--lg-fs-md); }
+.lg-report-chart__swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+/* (12 November) The open-screen tabs are NOT pinned. Pinning them and pushing
+   the screen header down by their height left a gap above the header and hid
+   the toolbar buttons under it on screens that scroll inside their own box
+   (Customers, Set up your council). The screen header keeps its own pin. */
+
+/* StaffAssistant.tsx (12 November): Ask iConcierge. */
+.lg-assist { position: fixed; left: 316px; bottom: 16px; width: min(400px, calc(100vw - 32px)); height: min(640px, calc(100vh - 32px)); z-index: 10060; display: flex; flex-direction: column; overflow: hidden; background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); box-shadow: var(--lg-shadow-3); }
+@media (max-width: 900px) { .lg-assist { left: 16px; } }
+.lg-assist__head { display: flex; align-items: center; justify-content: space-between; padding: var(--lg-sp-3) var(--lg-sp-4); background: var(--lg-brand); color: var(--lg-white); }
+.lg-assist__close { background: none; border: 0; color: var(--lg-white); font-size: 22px; line-height: 1; cursor: pointer; padding: 0 4px; }
+.lg-assist__log { flex: 1 1 auto; overflow-y: auto; padding: var(--lg-sp-3); display: flex; flex-direction: column; gap: var(--lg-sp-2); }
+.lg-assist__msg { max-width: 92%; padding: var(--lg-sp-2) var(--lg-sp-3); border-radius: var(--lg-r-md); font-size: var(--lg-fs-md); line-height: 1.45; }
+.lg-assist__msg--me { align-self: flex-end; background: var(--lg-brand); color: var(--lg-white); }
+.lg-assist__msg--bot { align-self: flex-start; background: var(--lg-page); border: 1px solid var(--lg-bd); color: var(--lg-ink); }
+.lg-assist__steps { margin: var(--lg-sp-2) 0 0; padding-left: 20px; display: grid; gap: 3px; }
+.lg-assist__caution { margin-top: var(--lg-sp-2); padding: 6px 8px; border-left: 3px solid var(--lg-danger); background: var(--lg-surface); font-weight: 600; }
+.lg-assist__acts { display: flex; gap: var(--lg-sp-2); flex-wrap: wrap; margin-top: var(--lg-sp-2); }
+.lg-assist__act { padding: 5px 10px; font-size: var(--lg-fs-sm); }
+.lg-assist__alts { margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.lg-assist__alt { background: none; border: 1px solid var(--lg-bd); border-radius: 999px; padding: 2px 8px; font-size: var(--lg-fs-sm); cursor: pointer; color: var(--lg-brand); }
+.lg-assist__chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 var(--lg-sp-3) var(--lg-sp-2); }
+.lg-assist__chip { background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: 999px; padding: 3px 10px; font-size: var(--lg-fs-sm); cursor: pointer; color: var(--lg-ink); }
+.lg-assist__form { display: flex; gap: var(--lg-sp-2); align-items: flex-end; padding: var(--lg-sp-3); border-top: 1px solid var(--lg-bd); }
+.lg-assist__input { flex: 1 1 auto; min-width: 0; resize: vertical; }
+.lg-assist-filled { outline: 3px solid var(--lg-amber-550-4) !important; outline-offset: 1px; }
+.lg-nav-assist { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; margin-top: 8px; padding: 7px 10px; border-radius: var(--lg-r-md); border: 1px solid rgba(255, 255, 255, .35); background: rgba(255, 255, 255, .12); color: var(--lg-white); font-weight: 700; cursor: pointer; }
+.lg-nav-assist:hover, .lg-nav-assist:focus-visible { background: rgba(255, 255, 255, .22); }
+
+/* RateNoticeTemplate.tsx (12 November). */
+.lg-rnt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: var(--lg-sp-4); padding: var(--lg-sp-4); }
+.lg-rnt__ta { min-height: 90px; resize: vertical; }
+.lg-rnt__fields { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; margin-bottom: var(--lg-sp-3); }
+.lg-rnt__field { background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: 999px; padding: 2px 8px; font-size: var(--lg-fs-sm); cursor: pointer; color: var(--lg-brand); }
+.lg-rnt__sec { border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); padding: var(--lg-sp-2); margin-bottom: var(--lg-sp-2); }
+.lg-rnt__preview { position: sticky; top: 96px; align-self: start; }
+.lg-rnt__frame { width: 100%; height: calc(100vh - 150px); min-height: 480px; border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-white); }
+@media (max-width: 1100px) { .lg-rnt { grid-template-columns: minmax(0, 1fr); } .lg-rnt__preview { position: static; } }
+
+/* ---- The left menu's three levels (Changes for Claude v3, 12 November) ------
+   Main headings UPPERCASE and bold; sub headings Title Case and bold, indented,
+   with a folder icon; menu items Title Case at normal weight, indented further
+   than the sub heading they sit under, each with its own icon. */
+#lg-sidebar .lg-app__button-i38 { text-transform: uppercase; font-weight: 700; letter-spacing: .04em; font-size: 13px; }
+#lg-sidebar .lg-nav-group { text-transform: none; letter-spacing: 0; font-size: 13.5px; font-weight: 700; }
+#lg-sidebar .lg-app__button-i39.lg-nav-group, #lg-sidebar .lg-app__div-i28.lg-nav-group { padding-left: 38px; }
+.lg-nav-group__in { display: inline-flex; align-items: center; gap: 8px; min-width: 0; }
+.lg-nav-group__icon { opacity: .85; }
+#lg-sidebar .lg-app__button-i18--v1a { padding-left: 46px; font-weight: 400; text-transform: none; }
+#lg-sidebar .lg-app__button-i18--v1a.lg-nav-item--nested { padding-left: 62px; }
+.lg-nav-item__in { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.lg-nav-item__icon { margin-top: 2px; opacity: .75; }
+.lg-nav-item__text { min-width: 0; overflow-wrap: anywhere; }
+
+/* ---- The icon chooser on Menu Layout ------------------------------------- */
+.lg-icon-pick { position: relative; flex: 0 0 auto; }
+.lg-icon-pick__btn { min-width: 40px; display: inline-flex; align-items: center; justify-content: center; }
+.lg-icon-pick__panel { position: absolute; z-index: 40; top: calc(100% + 4px); left: 0; width: 340px; padding: var(--lg-sp-3); background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); box-shadow: var(--lg-shadow-3); }
+.lg-icon-pick__grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; margin-top: var(--lg-sp-2); max-height: 220px; overflow-y: auto; }
+.lg-icon-pick__opt { display: inline-flex; align-items: center; justify-content: center; height: 34px; border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-surface); color: var(--lg-ink); cursor: pointer; }
+.lg-icon-pick__opt:hover, .lg-icon-pick__opt:focus-visible { border-color: var(--lg-brand); color: var(--lg-brand); }
+.lg-icon-pick__opt--on { background: var(--lg-brand-wash); border-color: var(--lg-brand); color: var(--lg-brand); }
+.lg-menu-layout__items { padding: var(--lg-sp-2) 0 var(--lg-sp-1) 40px; }
+.lg-menu-layout__item { display: flex; align-items: center; gap: var(--lg-sp-2); padding: 3px 0; }
+
+/* The environment chip, centred under the council's mark (Changes v3). */
+#lg-sidebar .lg-env-chip__wrap { align-items: center; }
+
+/* ---- The top three bars stay put (Changes for Claude v3, 12 November) -------
+   The open-screen tabs pin to the top of the page; a screen header that scrolls
+   with the page (ScreenChrome adds lg-titlebar--under-tabs) pins directly under
+   them; and the bar under the header (the Home dashboard tabs) under that. A
+   header inside a screen with its own scrolling box keeps its own top, so no
+   gap opens above it (the 11 November fault). */
+.lg-open-tabs--pinned { position: sticky; top: var(--lg-chrome-top, 0px); z-index: 35; }
+.lg-screen-chrome__box-sticky-bg-brand.lg-titlebar--under-tabs { top: calc(var(--lg-chrome-top, 0px) + var(--lg-tabs-h, 0px)); }
+.lg-titlebar--under-tabs ~ .lg-sticky-under-title { position: sticky; top: calc(var(--lg-chrome-top, 0px) + var(--lg-tabs-h, 0px) + var(--lg-titlebar-h, 0px)); z-index: 29; }
+
+/* RatesExtras.tsx (the Lockhart demonstration, 12 November). */
+.lg-rx-panel { padding: var(--lg-sp-2) 0 var(--lg-sp-3); }
+.lg-rx-table { width: 100%; border-collapse: collapse; margin-top: var(--lg-sp-2); font-size: var(--lg-fs-md); }
+.lg-rx-table th, .lg-rx-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--lg-bd); vertical-align: top; }
+.lg-rx-table th { color: var(--lg-mut); font-weight: 600; font-size: var(--lg-fs-sm); }
+.lg-rx-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--lg-sp-2) var(--lg-sp-3); margin-top: var(--lg-sp-2); padding: var(--lg-sp-3); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-page); }
+.lg-rx-form__wide { grid-column: 1 / -1; }
+.lg-rx-found { display: flex; flex-wrap: wrap; gap: 4px; }
+.lg-rx-fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 4px; }
+.lg-linear-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: var(--lg-sp-2) var(--lg-sp-3); margin-top: var(--lg-sp-2); }
+/* Attachments.tsx: a file can be dropped on the upload row (12 November). */
+.lg-attachments__drop { border: 1px dashed transparent; border-radius: var(--lg-r-md); padding: 4px; }
+.lg-attachments__drop--over { border-color: var(--lg-brand); background: var(--lg-brand-wash); }
+.lg-assist__stages { margin: var(--lg-sp-2) 0 0; padding-left: 20px; display: grid; gap: var(--lg-sp-2); }
+.lg-assist__stage { padding-left: 2px; }
+
+/* Production at the foot of the menu (Changes v3, 12 November): one quiet line beside the build. */
+.lg-nav-copyright__build { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+#lg-sidebar .lg-nav-env { align-items: center; }
+
+/* Integrated Planning and Reporting (13c): the plan as an indented tree. */
+.lg-ipr-row { display: flex; align-items: center; gap: var(--lg-sp-2); padding: var(--lg-sp-1) 0; border-bottom: 1px solid var(--lg-row-rule); }
+.lg-ipr-row--d0 { padding-left: 0; font-weight: 600; }
+.lg-ipr-row--d1 { padding-left: var(--lg-sp-4); }
+.lg-ipr-row--d2 { padding-left: calc(var(--lg-sp-4) * 2); }
+.lg-ipr-row--d3 { padding-left: calc(var(--lg-sp-4) * 3); }
+
+/* Field inspections (13c): large touch targets for a phone or tablet in the field. */
+.lg-fieldapp { max-width: 720px; margin: 0 auto; }
+.lg-fieldapp__status { padding: var(--lg-sp-2) var(--lg-sp-3); border-radius: var(--lg-r-md); font-size: var(--lg-fs-md); border: 1px solid var(--lg-bd); }
+.lg-fieldapp__status--on { background: var(--lg-success-wash); color: var(--lg-success); border-color: var(--lg-success); }
+.lg-fieldapp__status--off { background: var(--lg-surface); color: var(--lg-danger); border-color: var(--lg-danger); }
+.lg-fieldapp__item { display: block; width: 100%; text-align: left; min-height: 56px; padding: var(--lg-sp-3); margin-top: var(--lg-sp-2); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-white); color: var(--lg-ink); cursor: pointer; }
+.lg-fieldapp__item:hover, .lg-fieldapp__item:focus-visible { border-color: var(--lg-brand); }
+.lg-fieldapp__cap { padding: var(--lg-sp-2) 0; border-bottom: 1px solid var(--lg-row-rule); }
+.lg-fieldapp__thumbs { display: flex; flex-wrap: wrap; gap: var(--lg-sp-2); }
+.lg-fieldapp__thumb { width: 96px; height: 96px; object-fit: cover; border-radius: var(--lg-r-md); border: 1px solid var(--lg-bd); }
+
+/* State rules (13d): each area beside its own buttons. */
+.lg-state-rules__body { flex: 1 1 320px; min-width: 0; }
+
+/* Venues map without the internet (14 November): a plain plan drawn here. */
+.lg-offline-plan { position: absolute; inset: 0; z-index: 1001; overflow: auto; background: var(--lg-surface); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); padding: var(--lg-sp-3); }
+.lg-offline-plan__note { font-size: var(--lg-fs-md); color: var(--lg-ink); margin-bottom: var(--lg-sp-2); }
+.lg-offline-plan__why { font-size: var(--lg-fs-sm); color: var(--lg-mut); margin-bottom: var(--lg-sp-2); }
+.lg-offline-plan__svg { width: 100%; height: auto; display: block; }
+.lg-offline-plan__ground { fill: var(--lg-page); stroke: var(--lg-bd); }
+.lg-offline-plan__dot { fill: var(--lg-brand); stroke: var(--lg-white); stroke-width: 3; }
+.lg-offline-plan__label { fill: var(--lg-ink); font-size: 18px; font-weight: 600; }
+
+/* Book from the week calendar (14 November): a + in each day, shown on hover or focus. */
+.lg-cal-cell { position: relative; }
+.lg-cal-add { position: absolute; top: 2px; right: 2px; width: 22px; height: 22px; line-height: 18px; padding: 0; border: 1px solid var(--lg-bd); border-radius: var(--lg-r-sm); background: var(--lg-white); color: var(--lg-brand); font-weight: 700; cursor: pointer; opacity: 0; }
+.lg-cal-cell:hover .lg-cal-add, .lg-cal-add:focus-visible { opacity: 1; }
+
+/* A drawer is drawn above everything it was opened from (13 November staff
+   testing: "Refer to another authority" opened BEHIND the service request it
+   came from). The request is a modal on a layer of 200, and every drawer was
+   on 50, so a drawer opened from a modal sat under it. Drawers are portalled
+   to the page, the latest last, so one layer above every in-page modal (200 to
+   500) keeps the most recent on top. Lists that float over a drawer (10045),
+   the environment band (2000) and the hosted payment page (3000) stay above. */
+.lg-overlay.lg-drawer-layer, .lg-overlay-content.lg-drawer-layer { z-index: 1000; }
+
+/* Certificate row buttons wrap in a narrow panel (14 November). */
+.lg-cert-actions { white-space: normal; min-width: 160px; }
+.lg-cert-actions .lg-btn--sm { margin-top: 2px; margin-bottom: 2px; }
+.lg-nav-powered__logo { display: block; height: 30px; width: auto; max-width: 200px; margin: 2px auto 0; }
+
+/* Possible duplicate customers (14 November). */
+.lg-dup-group { border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); padding: var(--lg-sp-3); margin-bottom: var(--lg-sp-3); background: var(--lg-white); }
+.lg-dup-level { font-size: var(--lg-fs-sm); font-weight: 700; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--lg-bd); }
+.lg-dup-level--high { background: var(--lg-danger-wash); color: var(--lg-danger); border-color: var(--lg-danger); }
+.lg-dup-level--medium { background: var(--lg-warning-wash); color: var(--lg-ink); }
+.lg-dup-level--low { background: var(--lg-surface); color: var(--lg-ink); }
+.lg-linklike { background: none; border: 0; padding: 0; color: var(--lg-brand); text-decoration: underline; cursor: pointer; font: inherit; }
+
+/* A plain table (14 November): headings and cells drawn the way the registers draw them. */
+.lg-table--plain > thead > tr > th { text-align: left; padding: 7px 10px; color: var(--lg-mut); font-weight: 700; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.5px; background: var(--lg-head-fill); border-bottom: 1px solid var(--lg-bd); }
+.lg-table--plain > thead > tr > th.lg-text-right { text-align: right; }
+.lg-table--plain > tbody > tr > td, .lg-table--plain > tbody > tr > th { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--lg-row-rule); vertical-align: top; }
+.lg-table--plain > tbody > tr > th { color: var(--lg-mut); font-weight: 600; width: 34%; }
+.lg-table--plain > tbody > tr > td.lg-text-right { text-align: right; }
+
+/* Build 18b: a driver licence or photo identity card laid out to print. */
+.lg-id-card { display: flex; gap: var(--lg-sp-3); width: 340px; min-height: 214px; padding: var(--lg-sp-3); border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-surface); font-size: var(--lg-fs-sm); color: var(--lg-ink); }
+.lg-id-card__photo { width: 90px; height: 116px; flex: none; border: 1px dashed var(--lg-bd); border-radius: var(--lg-r-sm); display: flex; align-items: center; justify-content: center; color: var(--lg-mut); }
+.lg-id-card__kind { font-weight: 700; letter-spacing: 0.06em; color: var(--lg-brand); margin-bottom: var(--lg-sp-1); }
+.lg-id-card__name { font-size: var(--lg-fs-md); font-weight: 700; margin-bottom: var(--lg-sp-1); }
+.lg-id-card__ver { color: var(--lg-mut); margin-top: var(--lg-sp-1); }
+
+/* Build 26: the run plan's 'no street map' notice sits above the map's own layers. */
+.lg-waste-workspace__div-i27 { z-index: 1001; }
+
+/* ---- Registers fit the window, with one scrollbar each way (build 51, Changes v14) ---- */
+.lg-gridwrap.lg-gridwrap--fit { max-height: var(--lg-grid-maxh, calc(100vh - 150px)); }
+#lg-main:has(.lg-gridwrap--fit) { padding-bottom: 24px; }
+.lg-gridpager { position: sticky; bottom: 0; z-index: 6; display: flex; flex-wrap: wrap; align-items: center; gap: var(--lg-sp-3); padding: var(--lg-sp-2) 0; margin-top: var(--lg-sp-2); background: var(--lg-white); border-top: 1px solid var(--lg-line); font-size: var(--lg-fs-md); color: var(--lg-mut); }
+.lg-gridpager__size { display: inline-flex; align-items: center; gap: var(--lg-sp-2); }
+.lg-gridpager__size select { padding: 3px 6px; border: 1px solid var(--lg-line); border-radius: 4px; background: var(--lg-white); }
+.lg-gridpager__nav { display: inline-flex; align-items: center; gap: var(--lg-sp-2); margin-left: auto; margin-right: 128px; }
+.lg-gridpager__page { display: inline-flex; align-items: center; gap: 6px; }
+.lg-gridpager__page input { width: 3.6em; text-align: center; padding: 3px 4px; border: 1px solid var(--lg-line); border-radius: 4px; }
+@media (max-width: 959.98px) { .lg-gridpager__nav { margin-right: 0; } }
+/* Viewing a record from any register (build 51). */
+.lg-recview__scrim { position: fixed; inset: 0; background: rgba(15, 30, 40, .35); z-index: 90; display: flex; justify-content: flex-end; }
+.lg-recview { width: min(560px, 100vw); height: 100vh; overflow-y: auto; background: var(--lg-white); box-shadow: -8px 0 24px rgba(0,0,0,.18); padding: var(--lg-sp-4) var(--lg-sp-5); outline: none; }
+.lg-recview__head { display: flex; justify-content: space-between; align-items: center; gap: var(--lg-sp-3); margin-bottom: var(--lg-sp-3); }
+.lg-recview__title { font-size: var(--lg-fs-xl, 20px); color: var(--lg-brand); margin: 0; }
+.lg-recview__list { margin: 0; }
+.lg-recview__item { display: grid; grid-template-columns: 38% 1fr; gap: var(--lg-sp-3); padding: 8px 0; border-bottom: 1px solid var(--lg-line); }
+.lg-recview__item dt { color: var(--lg-mut); font-weight: 600; font-size: var(--lg-fs-sm); }
+.lg-recview__item dd { margin: 0; overflow-wrap: anywhere; }
+
+/* ---- The left menu, easier to read (build 51, Changes v14) --------------------
+   Three levels that look like three levels. A main heading that is open sits on
+   its own darker band; a SECOND-LEVEL FOLDER (General Ledger, Accounts Payable,
+   Setup, Processing) is the emphasised row: full white, larger, on a lighter
+   band with an accent bar, and a little space above it; the screens inside a
+   folder hang off a guide line, in a lighter weight, so the eye can find the
+   folder first and the screen second. */
+#lg-sidebar .lg-app__button-i38[aria-expanded="true"] { background: rgba(0, 0, 0, .16); border-bottom: 1px solid rgba(255, 255, 255, .10); }
+#lg-sidebar .lg-app__button-i38 + div > .lg-nav-item:first-child { margin-top: 2px; }
+#lg-sidebar .lg-nav-group { font-size: 14.5px; letter-spacing: .01em; color: var(--lg-white) !important; margin-top: 6px; background: rgba(255, 255, 255, .08); border-left: 3px solid rgba(255, 255, 255, .55) !important; border-radius: 0 6px 6px 0; margin-right: 8px; }
+#lg-sidebar .lg-nav-group.lg-app__button-i39--v1a, #lg-sidebar .lg-nav-group.lg-app__div-i28--v1a { background: rgba(255, 255, 255, .16); border-left-color: var(--lg-white) !important; }
+#lg-sidebar .lg-nav-group .lg-nav-group__icon { opacity: 1; }
+#lg-sidebar .lg-nav-item--nested { font-size: 13.5px; color: rgba(255, 255, 255, .86); background-image: linear-gradient(to right, transparent 45px, rgba(255, 255, 255, .22) 45px, rgba(255, 255, 255, .22) 46px, transparent 46px); }
+#lg-sidebar .lg-nav-item--nested .lg-nav-item__icon { opacity: .6; }
+#lg-sidebar .lg-nav-item--nested:last-child { margin-bottom: 4px; }
+.lg-gis-settings__provider { border: 1px solid var(--lg-line); border-radius: 6px; padding: 8px 12px; display: flex; flex-direction: column; gap: 6px; }
+
+/* ---- Controls in a row line up (build 52, Changes v15) -------------------------
+   A row of labelled boxes and buttons sits on one baseline: the boxes' bottoms
+   and the buttons' bottoms meet, whatever the screen. A label that wraps its box
+   carries no bottom margin inside such a row, the box inside it none either,
+   and a button is as tall as a box beside it. A row that says how it aligns
+   (start, centre) keeps its own. */
+.lg-flex:has(> .lg-label, > label > .lg-input, > div > .lg-input):not(.lg-items-start):not(.lg-items-center):not(.lg-flex-col) { align-items: flex-end; }
+.lg-flex.lg-items-end > .lg-label, .lg-flex:has(> .lg-label):not(.lg-items-start):not(.lg-items-center) > .lg-label { margin-bottom: 0; }
+.lg-flex.lg-items-end > .lg-label > .lg-input, .lg-flex.lg-items-end > label > .lg-input, .lg-flex.lg-items-end > div > .lg-input,
+.lg-flex:has(> .lg-label):not(.lg-items-start):not(.lg-items-center) > .lg-label > .lg-input { margin-bottom: 0; }
+.lg-flex.lg-items-end > .lg-btn, .lg-flex.lg-items-end > .lg-btn--ghost, .lg-flex.lg-items-end > .lg-btn--danger, .lg-flex.lg-items-end > a.lg-btn, .lg-flex.lg-items-end > a.lg-btn--ghost,
+.lg-flex:has(> .lg-label):not(.lg-items-start):not(.lg-items-center) > .lg-btn, .lg-flex:has(> .lg-label):not(.lg-items-start):not(.lg-items-center) > .lg-btn--ghost {
+  min-height: 38px; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; white-space: nowrap;
+}
+/* A drop-down is as wide as its choices: never a sliver when its list is
+   empty or short, never wider than the space it is in. */
+select.lg-input { min-width: 11rem; max-width: 100%; }
+.lg-flex > .lg-label > select.lg-input, .lg-flex > label > select.lg-input { width: auto; min-width: 12rem; }
+td > select.lg-input { min-width: 8rem; }
+
+/* ---- Search as you type on long drop-downs (build 52, selectSearch.ts) ---------- */
+.lg-ss { position: fixed; z-index: 9000; left: var(--lg-ss-left); top: var(--lg-ss-top); bottom: var(--lg-ss-bottom); width: var(--lg-ss-width);
+  background: var(--lg-white); border: 1px solid var(--lg-brand); border-radius: 8px; box-shadow: 0 10px 30px rgba(0, 0, 0, .18); display: flex; flex-direction: column; max-height: 340px; }
+.lg-ss__input { border: 0; border-bottom: 1px solid var(--lg-bd); padding: 9px 10px; font: inherit; font-size: 14px; border-radius: 8px 8px 0 0; outline: none; }
+.lg-ss__input:focus-visible { box-shadow: inset 0 0 0 2px var(--lg-brand-wash); }
+.lg-ss__list { list-style: none; margin: 0; padding: 4px 0; overflow-y: auto; }
+.lg-ss__opt { padding: 6px 10px; cursor: pointer; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lg-ss__opt:hover, .lg-ss__opt--on { background: var(--lg-brand-wash); }
+.lg-ss__opt--sel { font-weight: 700; }
+.lg-ss__none { padding: 6px 10px; color: var(--lg-mut); font-size: 13px; }
+/* A box inside its label sits under the label's words, never beside them. */
+.lg-label > .lg-input, .lg-label > select.lg-input { display: block; }
+/* Build 53: a grid's own note after a delete. */
+.lg-ok { background: var(--lg-success-wash); color: var(--lg-success); padding: 10px 14px; border-radius: 6px; font-size: 13px; }

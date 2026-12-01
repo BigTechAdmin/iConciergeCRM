@@ -1,0 +1,21 @@
+{
+  "_what_this_file_is": "Your council's brand for the LGERP STAFF WEBSITE. Edit it in Notepad, save it, then close the WEBSITE window and start LGERP again. Every setting below is optional: leave one empty and LGERP uses its own. Keep the quotes and the commas exactly as they are, or this file will not load (if that happens the WEBSITE window says so and starts with the default brand, so nothing breaks).",
+
+  "_where_the_brand_really_comes_from": "The staff app, under Administration, Council Identity, Brand. That is the one place a brand can be set without opening any files, and it is also what rate notices, certificates and emails are printed in, so it is the one that wins. This file is the fallback used before the server has answered, when it cannot be reached, and during an install before a council has been set up. If you have set a brand in the staff app and this file disagrees, the staff app wins.",
+
+  "_colour": "The ONE colour your council uses, as a six digit hex value such as #003b5c. Everything else (hover states, borders, the readable text colour on top of it) is worked out from this one value. The spelling color is accepted too.",
+  "colour": "",
+
+  "_councilName": "Your council's full published name, for example Riverina Shire Council. It appears on the sign in screen, in the menu and in the browser tab.",
+  "councilName": "",
+
+  "_shortName": "Optional. A short form for the narrow menu, for example Riverina. Left empty, LGERP shortens the full name itself.",
+  "shortName": "",
+
+  "_logo": "Optional. Just the file name, never a path, for example logo.png. Put the image itself in the dist folder beside this one (apps\\web\\dist\\), and use a .png, .svg or .webp. If the file is not there, LGERP says so in the WEBSITE window and carries on with no logo, rather than showing a broken image to every staff member. A logo uploaded in the staff app beats this one.",
+  "logo": "",
+
+  "_the_resident_app_too": "The resident app has its own copy of this file at apps\\mobile\\brand.json, with the same keys. Set both, or set the brand once in the staff app and neither matters.",
+
+  "_upgrading": "This file is yours, not ours. When you move to a new build, copy it into the new folder along with local-config.ps1, local-network.ps1 and local-brand.ps1. See UPDATE-AND-VERIFY.txt."
+}

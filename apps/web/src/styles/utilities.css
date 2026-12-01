@@ -1,0 +1,210 @@
+/* =============================================================================
+ * utilities.css: the short, documented set of utility classes (Design
+ * decision 5). Nothing else belongs here; a pattern used on more than one
+ * screen is a component class in components.css.
+ *
+ *   lg-visually-hidden  present for a screen reader, not on screen
+ *   lg-hide-sm / -md    hidden below 640px / 960px
+ *   lg-only-narrow      hidden at 1240px and wider
+ *   lg-stack-md         a row that stacks into a column below 960px
+ *   lg-noprint          left out when the screen is printed
+ * ===========================================================================*/
+.lg-visually-hidden, .lg-sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+
+/* ---- The documented utility vocabulary (S5) --------------------------------
+ * Every screen was moved off inline styles onto these and the component
+ * classes. The set is fixed and every value is a token, so a change in the
+ * theme editor reaches every screen. Names follow the pattern any web
+ * developer will recognise: lg-<what>-<step>.
+ *   Layout   lg-flex lg-inline-flex lg-block lg-inline-block lg-grid lg-col lg-wrap
+ *            lg-items-{start,center,end,baseline,stretch}
+ *            lg-justify-{start,center,end,between} lg-flex-{1,2,3} lg-shrink-0 lg-w-full
+ *   Space    lg-{gap,m,mt,mb,ml,mr,p,pt,pb,pl,pr}-{0..9} (4px steps), lg-ml-auto
+ *   Text     lg-fs-{xs,sm,md,base,lg,xl,2xl} lg-fw-{400,500,600,700,800}
+ *            lg-text-{muted,ink,brand,white,danger,success,warning}
+ *            lg-text-{left,center,right} lg-uppercase lg-capitalize lg-italic
+ *            lg-nowrap lg-pre-wrap lg-tabular
+ *   Other    lg-pointer lg-collapse
+ * A value that is not on the scale (a column 160px wide, a computed bar
+ * width) stays inline, which is what Design decision 8 allows.
+ * ------------------------------------------------------------------------- */
+.lg-flex { display: flex; }
+.lg-inline-flex { display: inline-flex; }
+.lg-block { display: block; }
+.lg-inline-block { display: inline-block; }
+.lg-grid { display: grid; }
+.lg-col { flex-direction: column; }
+.lg-wrap { flex-wrap: wrap; }
+.lg-items-start { align-items: flex-start; }
+.lg-items-center { align-items: center; }
+.lg-items-end { align-items: flex-end; }
+.lg-items-baseline { align-items: baseline; }
+.lg-items-stretch { align-items: stretch; }
+.lg-justify-start { justify-content: flex-start; }
+.lg-justify-center { justify-content: center; }
+.lg-justify-end { justify-content: flex-end; }
+.lg-justify-between { justify-content: space-between; }
+.lg-flex-1 { flex: 1 1 0%; }
+.lg-flex-2 { flex: 2 1 0%; }
+.lg-flex-3 { flex: 3 1 0%; }
+.lg-shrink-0 { flex-shrink: 0; }
+.lg-w-full { width: 100%; }
+.lg-gap-0 { gap: 0; }
+.lg-m-0 { margin: 0; }
+.lg-mt-0 { margin-top: 0; }
+.lg-mb-0 { margin-bottom: 0; }
+.lg-ml-0 { margin-left: 0; }
+.lg-mr-0 { margin-right: 0; }
+.lg-p-0 { padding: 0; }
+.lg-pt-0 { padding-top: 0; }
+.lg-pb-0 { padding-bottom: 0; }
+.lg-pl-0 { padding-left: 0; }
+.lg-pr-0 { padding-right: 0; }
+.lg-gap-1 { gap: var(--lg-sp-1); }
+.lg-m-1 { margin: var(--lg-sp-1); }
+.lg-mt-1 { margin-top: var(--lg-sp-1); }
+.lg-mb-1 { margin-bottom: var(--lg-sp-1); }
+.lg-ml-1 { margin-left: var(--lg-sp-1); }
+.lg-mr-1 { margin-right: var(--lg-sp-1); }
+.lg-p-1 { padding: var(--lg-sp-1); }
+.lg-pt-1 { padding-top: var(--lg-sp-1); }
+.lg-pb-1 { padding-bottom: var(--lg-sp-1); }
+.lg-pl-1 { padding-left: var(--lg-sp-1); }
+.lg-pr-1 { padding-right: var(--lg-sp-1); }
+.lg-gap-2 { gap: var(--lg-sp-2); }
+.lg-m-2 { margin: var(--lg-sp-2); }
+.lg-mt-2 { margin-top: var(--lg-sp-2); }
+.lg-mb-2 { margin-bottom: var(--lg-sp-2); }
+.lg-ml-2 { margin-left: var(--lg-sp-2); }
+.lg-mr-2 { margin-right: var(--lg-sp-2); }
+.lg-p-2 { padding: var(--lg-sp-2); }
+.lg-pt-2 { padding-top: var(--lg-sp-2); }
+.lg-pb-2 { padding-bottom: var(--lg-sp-2); }
+.lg-pl-2 { padding-left: var(--lg-sp-2); }
+.lg-pr-2 { padding-right: var(--lg-sp-2); }
+.lg-gap-3 { gap: var(--lg-sp-3); }
+.lg-m-3 { margin: var(--lg-sp-3); }
+.lg-mt-3 { margin-top: var(--lg-sp-3); }
+.lg-mb-3 { margin-bottom: var(--lg-sp-3); }
+.lg-ml-3 { margin-left: var(--lg-sp-3); }
+.lg-mr-3 { margin-right: var(--lg-sp-3); }
+.lg-p-3 { padding: var(--lg-sp-3); }
+.lg-pt-3 { padding-top: var(--lg-sp-3); }
+.lg-pb-3 { padding-bottom: var(--lg-sp-3); }
+.lg-pl-3 { padding-left: var(--lg-sp-3); }
+.lg-pr-3 { padding-right: var(--lg-sp-3); }
+.lg-gap-4 { gap: var(--lg-sp-4); }
+.lg-m-4 { margin: var(--lg-sp-4); }
+.lg-mt-4 { margin-top: var(--lg-sp-4); }
+.lg-mb-4 { margin-bottom: var(--lg-sp-4); }
+.lg-ml-4 { margin-left: var(--lg-sp-4); }
+.lg-mr-4 { margin-right: var(--lg-sp-4); }
+.lg-p-4 { padding: var(--lg-sp-4); }
+.lg-pt-4 { padding-top: var(--lg-sp-4); }
+.lg-pb-4 { padding-bottom: var(--lg-sp-4); }
+.lg-pl-4 { padding-left: var(--lg-sp-4); }
+.lg-pr-4 { padding-right: var(--lg-sp-4); }
+.lg-gap-5 { gap: var(--lg-sp-5); }
+.lg-m-5 { margin: var(--lg-sp-5); }
+.lg-mt-5 { margin-top: var(--lg-sp-5); }
+.lg-mb-5 { margin-bottom: var(--lg-sp-5); }
+.lg-ml-5 { margin-left: var(--lg-sp-5); }
+.lg-mr-5 { margin-right: var(--lg-sp-5); }
+.lg-p-5 { padding: var(--lg-sp-5); }
+.lg-pt-5 { padding-top: var(--lg-sp-5); }
+.lg-pb-5 { padding-bottom: var(--lg-sp-5); }
+.lg-pl-5 { padding-left: var(--lg-sp-5); }
+.lg-pr-5 { padding-right: var(--lg-sp-5); }
+.lg-gap-6 { gap: var(--lg-sp-6); }
+.lg-m-6 { margin: var(--lg-sp-6); }
+.lg-mt-6 { margin-top: var(--lg-sp-6); }
+.lg-mb-6 { margin-bottom: var(--lg-sp-6); }
+.lg-ml-6 { margin-left: var(--lg-sp-6); }
+.lg-mr-6 { margin-right: var(--lg-sp-6); }
+.lg-p-6 { padding: var(--lg-sp-6); }
+.lg-pt-6 { padding-top: var(--lg-sp-6); }
+.lg-pb-6 { padding-bottom: var(--lg-sp-6); }
+.lg-pl-6 { padding-left: var(--lg-sp-6); }
+.lg-pr-6 { padding-right: var(--lg-sp-6); }
+.lg-gap-7 { gap: var(--lg-sp-7); }
+.lg-m-7 { margin: var(--lg-sp-7); }
+.lg-mt-7 { margin-top: var(--lg-sp-7); }
+.lg-mb-7 { margin-bottom: var(--lg-sp-7); }
+.lg-ml-7 { margin-left: var(--lg-sp-7); }
+.lg-mr-7 { margin-right: var(--lg-sp-7); }
+.lg-p-7 { padding: var(--lg-sp-7); }
+.lg-pt-7 { padding-top: var(--lg-sp-7); }
+.lg-pb-7 { padding-bottom: var(--lg-sp-7); }
+.lg-pl-7 { padding-left: var(--lg-sp-7); }
+.lg-pr-7 { padding-right: var(--lg-sp-7); }
+.lg-gap-8 { gap: var(--lg-sp-8); }
+.lg-m-8 { margin: var(--lg-sp-8); }
+.lg-mt-8 { margin-top: var(--lg-sp-8); }
+.lg-mb-8 { margin-bottom: var(--lg-sp-8); }
+.lg-ml-8 { margin-left: var(--lg-sp-8); }
+.lg-mr-8 { margin-right: var(--lg-sp-8); }
+.lg-p-8 { padding: var(--lg-sp-8); }
+.lg-pt-8 { padding-top: var(--lg-sp-8); }
+.lg-pb-8 { padding-bottom: var(--lg-sp-8); }
+.lg-pl-8 { padding-left: var(--lg-sp-8); }
+.lg-pr-8 { padding-right: var(--lg-sp-8); }
+.lg-gap-9 { gap: var(--lg-sp-9); }
+.lg-m-9 { margin: var(--lg-sp-9); }
+.lg-mt-9 { margin-top: var(--lg-sp-9); }
+.lg-mb-9 { margin-bottom: var(--lg-sp-9); }
+.lg-ml-9 { margin-left: var(--lg-sp-9); }
+.lg-mr-9 { margin-right: var(--lg-sp-9); }
+.lg-p-9 { padding: var(--lg-sp-9); }
+.lg-pt-9 { padding-top: var(--lg-sp-9); }
+.lg-pb-9 { padding-bottom: var(--lg-sp-9); }
+.lg-pl-9 { padding-left: var(--lg-sp-9); }
+.lg-pr-9 { padding-right: var(--lg-sp-9); }
+.lg-ml-auto { margin-left: auto; }
+.lg-fs-xs { font-size: var(--lg-fs-xs); }
+.lg-fs-sm { font-size: var(--lg-fs-sm); }
+.lg-fs-md { font-size: var(--lg-fs-md); }
+.lg-fs-base { font-size: var(--lg-fs-base); }
+.lg-fs-lg { font-size: var(--lg-fs-lg); }
+.lg-fs-xl { font-size: var(--lg-fs-xl); }
+.lg-fs-2xl { font-size: var(--lg-fs-2xl); }
+.lg-fw-400 { font-weight: 400; }
+.lg-fw-500 { font-weight: 500; }
+.lg-fw-600 { font-weight: 600; }
+.lg-fw-700 { font-weight: 700; }
+.lg-fw-800 { font-weight: 800; }
+.lg-text-muted { color: var(--lg-mut); }
+.lg-text-ink { color: var(--lg-ink); }
+.lg-text-brand { color: var(--lg-brand); }
+.lg-text-white { color: var(--lg-white); }
+.lg-text-danger { color: var(--lg-danger-text); }
+.lg-text-success { color: var(--lg-success); }
+.lg-text-warning { color: var(--lg-warning-text); }
+.lg-text-left { text-align: left; }
+.lg-text-center { text-align: center; }
+.lg-text-right { text-align: right; }
+/* A table cell that asks to be right-aligned or centred is, even when a
+   screen's own class for that cell sets text-align: left. Before the styling
+   migration an inline style quietly won here, so 50-odd number columns had
+   their heading on the left and their figures on the right. */
+:is(th, td).lg-text-right { text-align: right; }
+:is(th, td).lg-text-center { text-align: center; }
+.lg-uppercase { text-transform: uppercase; }
+.lg-capitalize { text-transform: capitalize; }
+.lg-italic { font-style: italic; }
+.lg-nowrap { white-space: nowrap; }
+.lg-pre-wrap { white-space: pre-wrap; }
+.lg-tabular { font-variant-numeric: tabular-nums; }
+.lg-pointer { cursor: pointer; }
+.lg-collapse { border-collapse: collapse; }
+
+/* ---- The three breakpoints: 640, 960 and 1240px ------------------------------- */
+@media (max-width: 639.98px) { .lg-hide-sm { display: none !important; } }
+@media (max-width: 959.98px) {
+  .lg-hide-md { display: none !important; }
+  .lg-stack-md { flex-direction: column !important; align-items: stretch !important; }
+}
+@media (min-width: 1240px) { .lg-only-narrow { display: none !important; } }

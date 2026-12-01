@@ -1,0 +1,1200 @@
+{
+  "format": "lgerp-award-pack/1",
+  "family": "Local Government (State) Award",
+  "packVersion": "2026.2",
+  "issuedOn": "2026-11-02",
+  "issuedBy": "Big Technology Consulting Pty Ltd",
+  "awards": [
+    {
+      "award": "Local Government (State) Award 2023",
+      "serial": "C9651",
+      "operativeFrom": "2023-07-01",
+      "nominalExpiry": "2026-06-30",
+      "supersededBy": "Local Government (State) Award 2026",
+      "summary": "Replaced by the Local Government (State) Award 2026 from the first full pay period on or after 1 July 2026.",
+      "increases": [],
+      "minimums": []
+    },
+    {
+      "award": "Local Government (State) Award 2026",
+      "serial": "C10167",
+      "gazetteRef": "NSW Industrial Gazette Vol. 399 Part 6, 6 July 2026, page 1410 (C10167); award reprint Vol. 399 Part 7, 24 July 2026, page 1711 (AR C10180), with correction C10181 (clause 25)",
+      "madeOn": "2026-06-16",
+      "operativeFrom": "2026-07-01",
+      "nominalExpiry": "2029-06-30",
+      "source": "NSW Industrial Relations Commission, consent award made by Commissioner Howell on 16 June 2026",
+      "summary": "Rescinds and replaces the Local Government (State) Award 2023 (cl. 47(iv)). Operates from the first pay period on or after 1 July 2026 for three years (cl. 47(v)). Increases of 4.0% from the first full pay period on or after 1 July 2026, 2027 and 2028, applied to the rates in the council's salary system (cl. 47(vi) to (ix)). Sick leave of 2 weeks a year for most employees from the first anniversary after the award was made (cl. 23A), and 1 week of MyLeave a year for any purpose, which does not accumulate and can be converted to sick leave in writing at least a month before the anniversary (cl. 23L). Paid parental leave of 14 weeks, or 28 weeks at half pay (cl. 23G). Casual loading 25% (cl. 27(vii)).",
+      "increases": [
+        {
+          "appliesFrom": "2026-07-01",
+          "percent": 4,
+          "basis": "first_full_pay_period",
+          "note": "First full pay period on or after 1 July 2026"
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "percent": 4,
+          "basis": "first_full_pay_period",
+          "note": "First full pay period on or after 1 July 2027"
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "percent": 4,
+          "basis": "first_full_pay_period",
+          "note": "First full pay period on or after 1 July 2028"
+        }
+      ],
+      "minimums": [
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T1",
+          "weeklyRate": 501.3,
+          "description": "Junior or trainee at 15 years of age"
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T1",
+          "weeklyRate": 521.4,
+          "description": "Junior or trainee at 15 years of age"
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T1",
+          "weeklyRate": 542.3,
+          "description": "Junior or trainee at 15 years of age"
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T2",
+          "weeklyRate": 625.8,
+          "description": "Junior or trainee at 16 years of age"
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T2",
+          "weeklyRate": 650.8,
+          "description": "Junior or trainee at 16 years of age"
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T2",
+          "weeklyRate": 676.8,
+          "description": "Junior or trainee at 16 years of age"
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T3",
+          "weeklyRate": 736,
+          "description": "Junior or trainee at 17 years of age"
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T3",
+          "weeklyRate": 765.4,
+          "description": "Junior or trainee at 17 years of age"
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T3",
+          "weeklyRate": 796,
+          "description": "Junior or trainee at 17 years of age"
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T4",
+          "weeklyRate": 860.5,
+          "description": "At 18 years of age or over, or HSC"
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T4",
+          "weeklyRate": 894.9,
+          "description": "At 18 years of age or over, or HSC"
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T4",
+          "weeklyRate": 930.7,
+          "description": "At 18 years of age or over, or HSC"
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T5",
+          "weeklyRate": 985.6,
+          "description": "At 21 years or over"
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T5",
+          "weeklyRate": 1025,
+          "description": "At 21 years or over"
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T5",
+          "weeklyRate": 1066,
+          "description": "At 21 years or over"
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T6",
+          "weeklyRate": 1063.9
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T6",
+          "weeklyRate": 1106.5
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T6",
+          "weeklyRate": 1150.8
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T7",
+          "weeklyRate": 1116.3
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T7",
+          "weeklyRate": 1161
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T7",
+          "weeklyRate": 1207.4
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T8",
+          "weeklyRate": 1169.9
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T8",
+          "weeklyRate": 1216.7
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T8",
+          "weeklyRate": 1265.4
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T9",
+          "weeklyRate": 1223.9
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T9",
+          "weeklyRate": 1272.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T9",
+          "weeklyRate": 1323.8
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T10",
+          "weeklyRate": 1279.6
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T10",
+          "weeklyRate": 1330.8
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 1 T10",
+          "weeklyRate": 1384
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 2",
+          "weeklyRate": 1050
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 2",
+          "weeklyRate": 1092
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 2",
+          "weeklyRate": 1135.7
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 3",
+          "weeklyRate": 1118.3
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 3",
+          "weeklyRate": 1163
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 3",
+          "weeklyRate": 1209.5
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 4",
+          "weeklyRate": 1237.7
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 4",
+          "weeklyRate": 1287.2
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Operational Band 1",
+          "level": "Level 4",
+          "weeklyRate": 1338.7
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 1",
+          "weeklyRate": 1223.9
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 1",
+          "weeklyRate": 1272.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 1",
+          "weeklyRate": 1323.8
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 2",
+          "weeklyRate": 1403.6
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 2",
+          "weeklyRate": 1459.7
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 2",
+          "weeklyRate": 1518.1
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 3",
+          "weeklyRate": 1679.7
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 3",
+          "weeklyRate": 1746.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Administrative/Technical/Trades Band 2",
+          "level": "Level 3",
+          "weeklyRate": 1816.8
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 1",
+          "weeklyRate": 1403.6
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 1",
+          "weeklyRate": 1459.7
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 1",
+          "weeklyRate": 1518.1
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 2",
+          "weeklyRate": 1679.7
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 2",
+          "weeklyRate": 1746.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 2",
+          "weeklyRate": 1816.8
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 3",
+          "weeklyRate": 1956.1
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 3",
+          "weeklyRate": 2034.3
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 3",
+          "weeklyRate": 2115.7
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 4",
+          "weeklyRate": 2371.4
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 4",
+          "weeklyRate": 2466.3
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Professional/Specialist Band 3",
+          "level": "Level 4",
+          "weeklyRate": 2565
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 1",
+          "weeklyRate": 2232.6
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 1",
+          "weeklyRate": 2321.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 1",
+          "weeklyRate": 2414.8
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 2",
+          "weeklyRate": 2786.1
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 2",
+          "weeklyRate": 2897.5
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 2",
+          "weeklyRate": 3013.4
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 3",
+          "weeklyRate": 3476.8
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 3",
+          "weeklyRate": 3615.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 3",
+          "weeklyRate": 3760.5
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 4",
+          "weeklyRate": 4167.7
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 4",
+          "weeklyRate": 4334.4
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "band": "Executive Band 4",
+          "level": "Level 4",
+          "weeklyRate": 4507.8
+        }
+      ],
+      "allowances": [
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(i)",
+          "item": "Level 1 adverse working conditions, per hour",
+          "unit": "per hour",
+          "amount": 0.534
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(i)",
+          "item": "Level 1 adverse working conditions, per hour",
+          "unit": "per hour",
+          "amount": 0.555
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(i)",
+          "item": "Level 1 adverse working conditions, per hour",
+          "unit": "per hour",
+          "amount": 0.577
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(i)",
+          "item": "Level 1 adverse working conditions, per week",
+          "unit": "per week",
+          "amount": 20.29
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(i)",
+          "item": "Level 1 adverse working conditions, per week",
+          "unit": "per week",
+          "amount": 21.09
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(i)",
+          "item": "Level 1 adverse working conditions, per week",
+          "unit": "per week",
+          "amount": 21.93
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(ii)",
+          "item": "Level 2 adverse working conditions, per hour",
+          "unit": "per hour",
+          "amount": 1.38
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(ii)",
+          "item": "Level 2 adverse working conditions, per hour",
+          "unit": "per hour",
+          "amount": 1.435
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(ii)",
+          "item": "Level 2 adverse working conditions, per hour",
+          "unit": "per hour",
+          "amount": 1.492
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(ii)",
+          "item": "Level 2 adverse working conditions, per week",
+          "unit": "per week",
+          "amount": 52.44
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(ii)",
+          "item": "Level 2 adverse working conditions, per week",
+          "unit": "per week",
+          "amount": 54.53
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(ii)",
+          "item": "Level 2 adverse working conditions, per week",
+          "unit": "per week",
+          "amount": 56.7
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(iii)",
+          "item": "Sewer chokes",
+          "unit": "per shift",
+          "amount": 11.28
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(iii)",
+          "item": "Sewer chokes",
+          "unit": "per shift",
+          "amount": 11.74
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(iii)",
+          "item": "Sewer chokes",
+          "unit": "per shift",
+          "amount": 12.2
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Bricklayer",
+          "unit": "per week",
+          "amount": 28.1
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Bricklayer",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Bricklayer",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Carpenter and plumber",
+          "unit": "per week",
+          "amount": 39.4
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Carpenter and plumber",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Carpenter and plumber",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Metal and mechanical trades",
+          "unit": "per week",
+          "amount": 39.4
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Metal and mechanical trades",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Metal and mechanical trades",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Painter and signwriter",
+          "unit": "per week",
+          "amount": 9.7
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Painter and signwriter",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Painter and signwriter",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Plasterer",
+          "unit": "per week",
+          "amount": 39.4
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Plasterer",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(vi)(a)",
+          "item": "Tool allowance: Plasterer",
+          "unit": "per week",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(vi)(d)",
+          "item": "Tool insurance value",
+          "unit": "per year",
+          "amount": 2283
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(vi)(d)",
+          "item": "Tool insurance value",
+          "unit": "per year",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(vi)(d)",
+          "item": "Tool insurance value",
+          "unit": "per year",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 3 to 10 km",
+          "unit": "per journey",
+          "amount": 6.35
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 3 to 10 km",
+          "unit": "per journey",
+          "amount": 6.6
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 3 to 10 km",
+          "unit": "per journey",
+          "amount": 6.86
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 11 to 20 km",
+          "unit": "per journey",
+          "amount": 10.04
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 11 to 20 km",
+          "unit": "per journey",
+          "amount": 10.44
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 11 to 20 km",
+          "unit": "per journey",
+          "amount": 10.86
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 21 to 33 km",
+          "unit": "per journey",
+          "amount": 14.53
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 21 to 33 km",
+          "unit": "per journey",
+          "amount": 15.11
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 21 to 33 km",
+          "unit": "per journey",
+          "amount": 15.71
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 34 to 50 km",
+          "unit": "per journey",
+          "amount": 22.21
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 34 to 50 km",
+          "unit": "per journey",
+          "amount": 23.1
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: 34 to 50 km",
+          "unit": "per journey",
+          "amount": 24.02
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: Each additional 10 km",
+          "unit": "per journey",
+          "amount": 5.98
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: Each additional 10 km",
+          "unit": "per journey",
+          "amount": 6.22
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(f)",
+          "item": "Travelling allowance: Each additional 10 km",
+          "unit": "per journey",
+          "amount": 6.47
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Internal combustion, 2.5 litres and over",
+          "unit": "per km",
+          "amount": 0.98
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Internal combustion, 2.5 litres and over",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Internal combustion, 2.5 litres and over",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Internal combustion, under 2.5 litres",
+          "unit": "per km",
+          "amount": 0.83
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Internal combustion, under 2.5 litres",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Internal combustion, under 2.5 litres",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Hybrid vehicle",
+          "unit": "per km",
+          "amount": 0.64
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Hybrid vehicle",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Hybrid vehicle",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Electric vehicle",
+          "unit": "per km",
+          "amount": 0.44
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Electric vehicle",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(x)(j) and 18A(i)",
+          "item": "Vehicle allowance: Electric vehicle",
+          "unit": "per km",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(xi)(a)",
+          "item": "Camping allowance",
+          "unit": "per night",
+          "amount": 82.64
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(xi)(a)",
+          "item": "Camping allowance",
+          "unit": "per night",
+          "amount": 85.95
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(xi)(a)",
+          "item": "Camping allowance",
+          "unit": "per night",
+          "amount": 89.39
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(xii)(a)",
+          "item": "Community language allowance",
+          "unit": "per week",
+          "amount": 28.1
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(xii)(a)",
+          "item": "Community language allowance",
+          "unit": "per week",
+          "amount": 29.2
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(xii)(a)",
+          "item": "Community language allowance",
+          "unit": "per week",
+          "amount": 30.4
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(xiii)(a)",
+          "item": "First aid allowance",
+          "unit": "per week",
+          "amount": 18.8
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(xiii)(a)",
+          "item": "First aid allowance",
+          "unit": "per week",
+          "amount": 19.6
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(xiii)(a)",
+          "item": "First aid allowance",
+          "unit": "per week",
+          "amount": 20.4
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(xiv)",
+          "item": "Meal allowance",
+          "unit": "per occasion",
+          "amount": 19.93
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(xiv)",
+          "item": "Meal allowance",
+          "unit": "per occasion",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(xiv)",
+          "item": "Meal allowance",
+          "unit": "per occasion",
+          "pending": true
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "17(xv)",
+          "item": "Civil liability allowance",
+          "unit": "percent",
+          "amount": 3.5
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "17(xv)",
+          "item": "Civil liability allowance",
+          "unit": "percent",
+          "amount": 3.5
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "17(xv)",
+          "item": "Civil liability allowance",
+          "unit": "percent",
+          "amount": 3.5
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "18A(iii)",
+          "item": "Vehicle minimum quarterly payment",
+          "unit": "per quarter",
+          "amount": 2695
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "18A(iii)",
+          "item": "Vehicle minimum quarterly payment",
+          "unit": "per quarter",
+          "amount": 2695
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "18A(iii)",
+          "item": "Vehicle minimum quarterly payment",
+          "unit": "per quarter",
+          "amount": 2695
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "21C(ii)",
+          "item": "On call, ordinary working days",
+          "unit": "per day",
+          "amount": 25
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "21C(ii)",
+          "item": "On call, ordinary working days",
+          "unit": "per day",
+          "amount": 25
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "21C(ii)",
+          "item": "On call, ordinary working days",
+          "unit": "per day",
+          "amount": 25
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "21C(iii)",
+          "item": "On call, other days",
+          "unit": "per day",
+          "amount": 50
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "21C(iii)",
+          "item": "On call, other days",
+          "unit": "per day",
+          "amount": 50
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "21C(iii)",
+          "item": "On call, other days",
+          "unit": "per day",
+          "amount": 50
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "21C(iv)",
+          "item": "On call, maximum a week",
+          "unit": "per week",
+          "amount": 225
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "21C(iv)",
+          "item": "On call, maximum a week",
+          "unit": "per week",
+          "amount": 225
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "21C(iv)",
+          "item": "On call, maximum a week",
+          "unit": "per week",
+          "amount": 225
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "43(vi)",
+          "item": "Job search allowance",
+          "unit": "once",
+          "amount": 3289.2
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "43(vi)",
+          "item": "Job search allowance",
+          "unit": "once",
+          "amount": 3420.8
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "43(vi)",
+          "item": "Job search allowance",
+          "unit": "once",
+          "amount": 3557.6
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "45(iv)(a)",
+          "item": "West of the line allowance",
+          "unit": "per week",
+          "amount": 3.9
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "45(iv)(a)",
+          "item": "West of the line allowance",
+          "unit": "per week",
+          "amount": 3.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "45(iv)(a)",
+          "item": "West of the line allowance",
+          "unit": "per week",
+          "amount": 3.9
+        },
+        {
+          "appliesFrom": "2026-07-01",
+          "clause": "45(iv)(b)",
+          "item": "Climatic allowance",
+          "unit": "per week",
+          "amount": 3.9
+        },
+        {
+          "appliesFrom": "2027-07-01",
+          "clause": "45(iv)(b)",
+          "item": "Climatic allowance",
+          "unit": "per week",
+          "amount": 3.9
+        },
+        {
+          "appliesFrom": "2028-07-01",
+          "clause": "45(iv)(b)",
+          "item": "Climatic allowance",
+          "unit": "per week",
+          "amount": 3.9
+        }
+      ],
+      "ruleCorrections": [
+        {
+          "effectiveFrom": "2026-07-01",
+          "code": "first_aid_allowance",
+          "value": 18.8,
+          "clause": "cl. 17(xiii)(a)",
+          "note": "Table 2, Local Government (State) Award 2026"
+        },
+        {
+          "effectiveFrom": "2026-07-01",
+          "code": "meal_allowance",
+          "value": 19.93,
+          "clause": "cl. 17(xiv)",
+          "note": "Table 2, Local Government (State) Award 2026"
+        },
+        {
+          "effectiveFrom": "2026-07-01",
+          "code": "casual_loading",
+          "value": 0.25,
+          "clause": "cl. 27(vii)",
+          "note": "Local Government (State) Award 2026"
+        }
+      ]
+    }
+  ],
+  "signature": {
+    "keyId": "2203c05c6467d72a",
+    "alg": "Ed25519",
+    "value": "yOUSiPzvU893jG45oRIn5t3bZVPPGDkpe5EYUR1e5+fIMMgeRrplZZNS3BGjs47+6MD44K90LtJkQAa6cy14Bg=="
+  }
+}

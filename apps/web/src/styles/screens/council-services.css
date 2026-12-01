@@ -1,0 +1,20 @@
+/* Build 29: Utilities, Registry & Enterprises. The "How to apply" cards at the
+   top of each group, so the way to lodge a service is the first thing seen.
+   Colours are the council theme's tokens. */
+.lg-csvc-hub { margin-bottom: var(--lg-sp-5); }
+.lg-csvc-hub__head { display: flex; align-items: baseline; gap: var(--lg-sp-3); flex-wrap: wrap; margin-bottom: var(--lg-sp-2); }
+.lg-csvc-hub__title { margin: 0; font-size: var(--lg-fs-lg); }
+.lg-csvc-hub__lede { margin: 0 0 var(--lg-sp-3); color: var(--lg-mut); font-size: var(--lg-fs-md); }
+.lg-csvc-hub__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--lg-sp-3); }
+.lg-csvc-card { display: flex; flex-direction: column; gap: var(--lg-sp-2); border: 1px solid var(--lg-grey-100); border-radius: var(--lg-r-md); background: var(--lg-white); padding: var(--lg-sp-3) var(--lg-sp-4); }
+.lg-csvc-card--register { background: var(--lg-page); }
+.lg-csvc-card__top { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--lg-sp-2); }
+.lg-csvc-card__name { font-weight: 700; line-height: 1.3; }
+.lg-csvc-card__kind { font-size: var(--lg-fs-sm); color: var(--lg-mut); margin-top: 2px; }
+.lg-csvc-card__desc { font-size: var(--lg-fs-sm); color: var(--lg-ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.lg-csvc-card__price { font-size: var(--lg-fs-sm); color: var(--lg-brand); font-weight: 600; }
+.lg-csvc-card__foot { margin-top: auto; display: flex; gap: var(--lg-sp-2); flex-wrap: wrap; align-items: center; }
+.lg-csvc-section { margin: var(--lg-sp-4) 0 var(--lg-sp-2); font-size: var(--lg-fs-md); font-weight: 700; }
+.lg-csvc-steps { margin: 0 0 var(--lg-sp-4); padding-left: var(--lg-sp-5); font-size: var(--lg-fs-md); }
+.lg-csvc-steps li { margin-bottom: var(--lg-sp-1); }
+.lg-csvc-answers th { width: 40%; }

@@ -1,0 +1,15 @@
+/* Build 36: bulk update of property data (PropertyBulk.tsx) and the property's kerbside panel (PropertyKerbside.tsx). */
+.lg-property-bulk__section { border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); padding: var(--lg-space-3, 12px); margin-bottom: var(--lg-space-3, 12px); }
+.lg-property-bulk__h { margin: 0 0 var(--lg-space-2, 8px); font-size: var(--lg-fs-md); }
+.lg-property-bulk__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--lg-space-2, 8px); align-items: end; margin-bottom: var(--lg-space-2, 8px); }
+.lg-property-bulk__place { grid-column: span 2; min-width: 0; }
+.lg-property-bulk__map { height: 360px; border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); }
+.lg-property-bulk__sample { margin-top: var(--lg-space-2, 8px); font-size: var(--lg-fs-sm); color: var(--lg-mut); max-height: 90px; overflow: auto; }
+.lg-property-bulk__change { border-top: 1px solid var(--lg-line); padding: var(--lg-space-2, 8px) 0; display: flex; flex-direction: column; gap: var(--lg-space-2, 8px); }
+.lg-property-bulk__dates { display: flex; flex-wrap: wrap; gap: var(--lg-space-2, 8px); align-items: center; }
+.lg-property-bulk__done { margin: 6px 0 0; padding-left: 20px; }
+.lg-property-kerbside { display: flex; flex-direction: column; gap: var(--lg-space-2, 8px); margin-top: var(--lg-space-2, 8px); }
+.lg-property-kerbside__table { margin-top: var(--lg-space-2, 8px); }
+.lg-property-kerbside__lid { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: middle; background: var(--lg-property-kerbside-lid, var(--lg-line)); border: 1px solid var(--lg-line); }
+@media (max-width: 760px) { .lg-property-bulk__place { grid-column: auto; } }
+.lg-property-kerbside__grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }

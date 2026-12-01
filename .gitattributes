@@ -1,2 +1,21 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Byte-exact: git must never convert line endings in this repository.
+#
+# Why: the packaging gate hashes every shipped file (build-manifest.txt, build-id.json,
+# apps/api/src/version.ts verifies them), deploy/release.sh runs under bash on the
+# server and must stay LF (package.sh refuses CRLF), and released migrations must not
+# change by a single byte. Git for Windows converts LF to CRLF on checkout by default
+# (core.autocrlf=true), which would break all three. `-text` switches that off for
+# every file, whatever anyone's local git setting is.
+* -text
+
+# Binary assets (explicit, so diffs and merges never try to treat them as text)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.zip  binary
+*.ttf  binary
+*.woff binary
+*.woff2 binary
+*.pdf  binary

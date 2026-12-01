@@ -1,0 +1,60 @@
+/* Build 50: the four-part account number, Cost Centre-Natural Account-Project-Sub Project. */
+.lg-acct4 { display: inline-flex; flex-direction: column; gap: 4px; min-width: 0; }
+/* Build 55: one grid for the names and the boxes. Columns: box, hyphen, box,
+   hyphen, box, hyphen, box. Each name sits over its own box at the box's width,
+   left aligned and on one line; the hyphen column leaves room either side. */
+.lg-acct4__grid { --lg-acct4-w: 104px; display: inline-grid; grid-template-columns: var(--lg-acct4-w) 14px var(--lg-acct4-w) 14px var(--lg-acct4-w) 14px var(--lg-acct4-w); row-gap: 4px; align-items: center; }
+.lg-acct4__name { grid-row: 1; font-size: var(--lg-fs-sm); font-weight: 600; color: var(--lg-mut); text-align: left; white-space: nowrap; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.lg-acct4__c1 { grid-column: 1; } .lg-acct4__c3 { grid-column: 3; } .lg-acct4__c5 { grid-column: 5; } .lg-acct4__c7 { grid-column: 7; }
+.lg-acct4__grid--legend { row-gap: 0; }
+.lg-acct4__part { width: 100%; box-sizing: border-box; height: var(--lg-control-h); font-family: var(--lg-font); font-variant-numeric: tabular-nums; text-align: left; padding: 0 10px; border: 1px solid var(--lg-bd); border-radius: 6px; background: var(--lg-white); color: var(--lg-ink); font-size: var(--lg-fs-base, 14px); }
+.lg-acct4__grid:not(.lg-acct4__grid--bare) .lg-acct4__part, .lg-acct4__grid:not(.lg-acct4__grid--bare) .lg-acct4__dash { grid-row: 2; }
+.lg-acct4__part:focus { outline: 2px solid var(--lg-brand); outline-offset: 0; }
+.lg-acct4__part--req { border-color: var(--lg-bd); }
+.lg-acct4__dash { color: var(--lg-mut); font-weight: 700; text-align: center; }
+.lg-acct4__names { font-size: var(--lg-fs-xs, 12px); color: var(--lg-mut); line-height: 1.3; max-width: 34em; }
+.lg-acct4__err { font-size: var(--lg-fs-xs, 12px); color: var(--lg-danger-text); line-height: 1.3; max-width: 34em; }
+/* Budgets, build 50 */
+.lg-bud50__months { display: grid; grid-template-columns: repeat(6, minmax(90px, 1fr)); gap: 6px; margin-top: 8px; }
+.lg-bud50__months label { font-size: var(--lg-fs-xs, 12px); color: var(--lg-mut); display: flex; flex-direction: column; gap: 2px; }
+.lg-bud50__report { overflow-x: auto; margin-top: 8px; }
+.lg-bud50__report table { border-collapse: collapse; font-size: 12px; }
+.lg-bud50__report th, .lg-bud50__report td { padding: 3px 6px; border-bottom: 1px solid var(--lg-line); text-align: right; white-space: nowrap; }
+.lg-bud50__report th { background: var(--lg-brand); color: var(--lg-white); }
+.lg-bud50__report .lg-bud50__l { text-align: left; }
+.lg-bud50__cc td { background: var(--lg-brand-wash, #e6f2f2); font-weight: 700; color: var(--lg-brand); text-align: left; }
+.lg-bud50__sub td { font-weight: 700; border-top: 1px solid var(--lg-brand); }
+.lg-bud50__mono { font-family: Consolas, 'Courier New', monospace; }
+
+/* ---- The order and requisition line grid (build 55, styling fixes) ----------
+   Description takes the spare space; Qty, Unit price, the account block (as
+   wide as the four boxes), Net and the remove button have set widths. Every
+   cell is top aligned, so the first boxes on a line are level. */
+.lg-lines { --lg-lines-acct: calc(4 * 104px + 3 * 14px); }
+.lg-lines__row { display: grid; grid-template-columns: minmax(180px, 1fr) 76px 120px var(--lg-lines-acct) 112px 36px; column-gap: var(--lg-sp-3); align-items: start; margin-bottom: var(--lg-sp-3); }
+.lg-lines__head { align-items: end; margin-bottom: var(--lg-sp-1); font-size: var(--lg-fs-xs); font-weight: 700; color: var(--lg-mut); text-transform: uppercase; letter-spacing: .02em; }
+.lg-lines__head .lg-lines__legend { margin-top: 4px; text-transform: none; letter-spacing: 0; }
+.lg-lines__input { width: 100%; box-sizing: border-box; height: var(--lg-control-h); padding: 0 10px; border: 1px solid var(--lg-bd); border-radius: 6px; background: var(--lg-white); color: var(--lg-ink); font-size: var(--lg-fs-base, 14px); }
+.lg-lines__acct { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.lg-lines__acct .lg-acct4 { width: 100%; }
+/* Fund / Reserve and Work type: equal width, spanning the four boxes, labelled
+   in the same style as the segment names. */
+.lg-lines__acct .lg-trk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--lg-sp-3); width: 100%; margin-top: 0; }
+.lg-lines__acct .lg-trk__field { min-width: 0; gap: 4px; }
+.lg-lines__acct .lg-trk__label, .lg-lines__acct .lg-trk--compact .lg-trk__label { font-size: var(--lg-fs-sm); font-weight: 600; color: var(--lg-mut); }
+.lg-lines__acct .lg-trk__select { width: 100%; min-width: 0; height: var(--lg-control-h); padding-top: 0; padding-bottom: 0; margin: 0; }
+.lg-lines__net { line-height: var(--lg-control-h); font-size: var(--lg-fs-base, 14px); }
+.lg-lines__remove { width: 36px; height: var(--lg-control-h); border: 1px solid var(--lg-brand-edge); background: var(--lg-white); border-radius: 6px; color: var(--lg-danger); }
+@media (max-width: 1100px) {
+  .lg-lines__row { grid-template-columns: minmax(160px, 1fr) 70px 110px 100px 36px; }
+  .lg-lines__acct { grid-column: 1 / -1; grid-row: 2; }
+  .lg-lines__head > div:nth-child(4) { display: none; }
+}
+
+/* Build 59 (Changes v19): the line headings are left aligned, and the account
+   heading stacks its title over the four segment names inside its own column,
+   so the segment names no longer run into Unit price and Net. */
+.lg-lines__head > div { text-align: left; min-width: 0; }
+.lg-lines__acct-head { display: flex; flex-direction: column; gap: 4px; overflow: hidden; }
+.lg-lines__acct-head .lg-lines__legend { display: grid; width: 100%; white-space: nowrap; }
+.lg-lines__acct-head .lg-acct4__name { overflow: hidden; text-overflow: ellipsis; text-align: left; }

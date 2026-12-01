@@ -1,0 +1,47 @@
+{
+  "code": "BIGTECH",
+  "distribution": "store",
+  "notes": "FICTIONAL council, used to exercise the per-council build end to end. Big Technology Consulting holds the Apple and Google developer accounts and submits on the council's behalf, which is how BTC already ships iConciergeCRM council apps. See App Store Review Guideline 4.2.6: this is the arrangement that guideline addresses, and the answer BTC gives if a reviewer raises it needs to be ready before the first submission. Every address below is a placeholder and MUST be real before a store build, because api.url is compiled into the binary and changing it costs a store review.",
+
+  "council": {
+    "name": "BigTech City Council",
+    "shortName": "BigTech City",
+    "state": "NSW"
+  },
+
+  "app": {
+    "displayName": "BigTech City",
+    "storeName": "BigTech City Council",
+    "slug": "bigtechcity-resident",
+    "scheme": "bigtechcity",
+    "version": "1.0.0",
+    "iosBundleIdentifier": "au.com.bigtechnology.bigtechcity.resident",
+    "androidPackage": "au.com.bigtechnology.bigtechcity.resident"
+  },
+
+  "api": {
+    "url": "https://bigtechcity.resident.bigtechnology.com.au",
+    "configUrl": "https://www.bigtechnology.com.au/.well-known/lgerp-resident-bigtechcity.json",
+    "councilCode": "BIGTECH"
+  },
+
+  "brand": {
+    "colour": "#241F5E",
+    "logo": "logos/bigtechcity.png"
+  },
+
+  "support": {
+    "phone": "+61 2 7255 0488",
+    "url": null,
+    "email": "support@bigtechnology.com.au"
+  },
+
+  "store": {
+    "expoOwner": null,
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": "https://www.bigtechnology.com.au/privacy-policy/"
+  }
+}

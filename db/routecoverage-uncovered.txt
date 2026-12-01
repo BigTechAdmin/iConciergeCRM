@@ -1,0 +1,29 @@
+# ============================================================================
+# THE ROUTES NOTHING IN db/ NAMES.  Data file for db/routecoveragetest.js.
+#
+# One line per uncovered route, "METHOD /path", sorted.  This is not a second
+# budget — the budgets are UNCOVERED_BUDGET and UNCOVERED_MUTATING_BUDGET at the
+# top of db/routecoveragetest.js.  This file exists so that when the count moves,
+# the suite can tell you WHICH route moved instead of printing "264 > 263" and
+# leaving you to re-run the audit by hand.
+#
+# "Uncovered" means no file in db/ contains a path that matches this route.  It
+# does NOT mean the route is broken, and a route absent from this list is NOT
+# thereby tested — read the header of db/routecoveragetest.js before quoting
+# anything from here.
+#
+# WHEN YOU COVER ONE:  delete its line, and lower the budget(s) in
+# db/routecoveragetest.js by what you fixed.  The suite fails until you do, on
+# purpose.
+# WHEN A NEW ONE APPEARS:  write something in db/ that addresses it.  Adding the
+# line here is the fallback, and it never comes with a raised budget.
+#
+# 263 routes, 141 of them writes (POST / PUT / PATCH / DELETE).
+# Generated 2026-09-29 from build ai-nlu-2026-08-27e.
+#
+# EMPTY, as of 2026-10-24 (build setup-2026-10-24e). Every route this product
+# registers is named by at least one suite in db/. The last forty-seven went in
+# one pass; the five defects it found are listed in the header of
+# db/routecoveragetest.js. An empty list is the only state this file should be
+# in from here: a route arrives with its test, or it does not arrive.
+# ============================================================================

@@ -1,0 +1,41 @@
+{
+  "code": "DEMO",
+  "distribution": "internal",
+  "notes": "The product's own default build — not a council. This is the manifest `expo export --platform web` resolves against when nothing selects a council, so every value in it is exactly what the shipped PWA has always had. council.name is deliberately EMPTY: a name here would be one council's name compiled into every other council's build, which is the defect src/config.ts's COUNCIL_NAME comment describes. Change nothing here without reading db/nativeapptest.js, which pins it.",
+  "council": {
+    "name": "",
+    "shortName": "",
+    "state": "NSW"
+  },
+  "app": {
+    "displayName": "iConciergeCRM",
+    "storeName": "iConciergeCRM Resident",
+    "slug": "lgerp-resident",
+    "scheme": "lgerp",
+    "version": "0.1.0",
+    "iosBundleIdentifier": "au.gov.lgerp.resident",
+    "androidPackage": "au.gov.lgerp.resident"
+  },
+  "api": {
+    "url": "http://localhost:3000",
+    "configUrl": null,
+    "councilCode": "DEMO"
+  },
+  "brand": {
+    "colour": "#0b5e56",
+    "logo": null
+  },
+  "support": {
+    "phone": null,
+    "url": null,
+    "email": null
+  },
+  "store": {
+    "expoOwner": null,
+    "easProjectId": null,
+    "appleTeamId": null,
+    "appStoreConnectAppId": null,
+    "googlePlayServiceAccountKeyPath": null,
+    "privacyPolicyUrl": null
+  }
+}

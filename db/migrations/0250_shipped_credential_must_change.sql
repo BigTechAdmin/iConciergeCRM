@@ -1,0 +1,88 @@
+-- =============================================================================
+-- 0250_shipped_credential_must_change.sql
+--
+-- THE PUBLISHED PASSWORD STOPS BEING A WAY IN.
+--
+-- -----------------------------------------------------------------------------
+-- WHAT IS WRONG TODAY
+-- -----------------------------------------------------------------------------
+-- Every delivered zip seeds one staff account that can sign in: `gloria`, with
+-- the password `lgerp`, holding the administrator role, which is ARRAY['*'].
+-- That password is printed in README.md, in the installation guide and in the
+-- test plan, so it should be treated as public knowledge.
+--
+-- For an evaluation that is exactly right. Somebody unzips the product, types
+-- the two words off the page, and every screen has something in it.
+--
+-- For a council that went live and did not get round to it, it is a fully
+-- privileged account on the rates register, the customer register, the HR
+-- records and the document store, whose password anybody can read. The staff app
+-- shows a yellow warning and the go-live readiness screen reports it as a
+-- failure, but both of those are things a person has to look at.
+--
+-- -----------------------------------------------------------------------------
+-- WHAT THIS DOES, AND WHY IT IS ENOUGH ON ITS OWN
+-- -----------------------------------------------------------------------------
+-- It sets `must_change_password` on that one account, and only while the
+-- password is still the published one.
+--
+-- That flag is not decoration any more. Since the AuthGuard change described in
+-- seed 0082, a session belonging to an account with the flag set reaches exactly
+-- three endpoints: POST /api/auth/change-password, GET /api/auth/me and
+-- POST /api/auth/logout. Everything else answers 403 with a sentence saying what
+-- to do. It is a SERVER rule, so curl gets the same answer the web app does, and
+-- an installer cannot skip it by not opening a screen.
+--
+-- The password policy then closes the loop from the other end: `lgerp` is five
+-- characters against a floor of eight, and 'lgerp' is one of the organisation
+-- words apps/api/src/identity/password-policy.ts refuses outright. So the
+-- published password cannot be chosen again on the way out.
+--
+-- -----------------------------------------------------------------------------
+-- WHY IT IS CONDITIONAL ON THE PASSWORD RATHER THAN ON THE ENVIRONMENT
+-- -----------------------------------------------------------------------------
+-- A council that has already changed the password is not the problem and must
+-- not be interrupted: the flag would sign the administrator out of their own
+-- system at the next request for no reason at all. So the condition is the
+-- password itself, which is the only thing that actually distinguishes an
+-- account anybody can sign into from one only the council can.
+--
+-- It is deliberately not conditional on LGERP_ENVIRONMENT either. An evaluation
+-- install carries no LGERP_ENVIRONMENT (see apps/api/src/config/environment.ts:
+-- absent means production, on purpose), so the environment cannot tell an
+-- evaluation from a council. What CAN tell them apart is which seed profile was
+-- loaded, and that is handled where it belongs: seed 0082 clears this flag again
+-- inside a `-- @demo-begin` fence, so a DEMONSTRATION install keeps its
+-- published sign-in and a CLEAN install, the one a real council chooses, does
+-- not.
+--
+-- The one population this reaches that the fence does not is the important one:
+-- an install that is ALREADY on a council's PC. Seeds that have run are never
+-- re-run, so 0082 cannot revisit them, and a migration is the only thing that
+-- can. It includes evaluation installs that are being upgraded, which is right:
+-- a council that liked the evaluation and started using it for real is exactly
+-- the case that ends up in production on a published password.
+--
+-- -----------------------------------------------------------------------------
+-- SAFETY
+-- -----------------------------------------------------------------------------
+-- Nothing is deleted, nothing is renamed and no password is changed. The
+-- account still signs in with the same password; it simply cannot do anything
+-- else until a new one is chosen. If a council needs the old behaviour back for
+-- an hour, one UPDATE reverses it and the go-live check will go on saying so.
+--
+-- Idempotent: re-running it matches no rows, because the first run does not
+-- change the password and the WHERE clause excludes rows that already have the
+-- flag. Scoped to the one seeded username, so a council's own accounts and any
+-- account named by an administrator are never touched.
+-- =============================================================================
+
+UPDATE platform.app_user
+   SET must_change_password = true
+ WHERE username = 'gloria'
+   AND NOT must_change_password
+   -- Still the password printed in the documentation. crypt() with the stored
+   -- hash as the salt is the same comparison the sign-in path and the go-live
+   -- readiness check both make, so all three agree about what "unchanged" means.
+   AND password_hash IS NOT NULL
+   AND password_hash = crypt('lgerp', password_hash);

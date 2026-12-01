@@ -1,0 +1,864 @@
+# =============================================================================
+# LGERP - REFERENCE LIST OF EVERY SETTING.
+#
+# THIS FILE IS A REFERENCE. IT IS NOT READ BY ANYTHING.
+#
+# It used to be called .env.example, and that name told a council something that
+# was not true. LGERP has no .env loader: there is no dotenv and no
+# @nestjs/config anywhere in the server, and apps/api/src/main.ts reads
+# process.env directly. A .env file placed beside the server is read by nothing,
+# reports no error, and changes no behaviour - so a council that followed it and
+# set ATTACHMENT_STORAGE would believe their documents had been moved out of the
+# database while every byte was still in it, and would find out at a restore.
+#
+# -----------------------------------------------------------------------------
+# HOW A SETTING IS ACTUALLY SET, ON WINDOWS
+# -----------------------------------------------------------------------------
+# Every name below is an ENVIRONMENT VARIABLE. On a council PC the environment
+# comes from one place: the PowerShell window that dot-sourced local-config.ps1
+# before starting the server. So a setting is turned on by adding a line to
+# local-config.ps1 (local-config-test.ps1 for the test environment) and
+# restarting, and it takes the PowerShell form:
+#
+#     NAME=value          as written below
+#     $env:NAME = 'value' as written in local-config.ps1
+#
+# For example, PORT=3000 below is written in local-config.ps1 as:
+#
+#     $env:PORT = '3000'
+#
+# -----------------------------------------------------------------------------
+# THE WARNING THAT COMES WITH THAT, AND IT IS A REAL ONE
+# -----------------------------------------------------------------------------
+# Setup.bat and Setup-Test.bat REWRITE local-config.ps1 FROM SCRATCH every time
+# they run. That used to mean anything you added by hand was gone, with no
+# message about it, and the consequence usually showed up somewhere else
+# entirely: a nightly backup that started failing because ATTACHMENT_DIR was no
+# longer set, a test environment that started blocking a server it had been told
+# to allow.
+#
+# Setup now CARRIES your own lines across instead of deleting them, and reports
+# three things at the end of the run: what it carried, what it has just set back
+# to its own value (which is how you find out your hand-edited DEFAULT_COUNCIL is
+# DEMO again), and any line it did not recognise, printed in full so you can
+# paste it back. What it carries is narrow on purpose. Only a whole-line
+# `$env:NAME = 'value'` assignment is carried, and carried verbatim; a setting
+# Setup itself writes is never carried, because carrying the previous
+# DATABASE_URL or TENANT_REGISTRY over the answers you just gave would point the
+# new install at the old database; and a commented-out line stays commented out,
+# because it is an example rather than a setting.
+#
+# So: still keep a copy of the lines you add, somewhere that is not this install
+# folder, and still read what Setup prints at the end of a re-run. Setup writes
+# these out for you, commented out, with the same warning beside them:
+# EDRMS_DROP_ROOTS, ATTACHMENT_STORAGE / ATTACHMENT_DIR, ATTACHMENT_ENCRYPTION,
+# LGERP_KEYRING_BACKUP_LOCATION, and (on a test install) LGERP_TEST_ALLOW_HOSTS.
+#
+# Network and certificate settings are the exception: Configure-Network.bat puts
+# them in local-network.ps1, which Setup does NOT rewrite, and local-config.ps1
+# pulls that file in.
+#
+# -----------------------------------------------------------------------------
+# Everything below has a safe default: an unset variable keeps the behaviour a
+# single-machine pilot already has. You start setting these when LGERP goes
+# behind real infrastructure - SCALING.md says what to turn on and in what
+# order, RUNBOOK.md says how to operate it.
+# =============================================================================
+
+# --- API ---
+PORT=3000
+
+# DEFAULT_COUNCIL is NOT optional, whichever strategy you choose below.
+#
+# It is what a request with no X-Council-Code header falls back to — and it is
+# also the list the BACKGROUND work iterates: the job worker, the maintenance
+# and retention sweeps, notification sending. With no council named that list is
+# EMPTY and none of it runs. Migration loads sit at "queued" for ever, no
+# notification is ever sent, nothing is ever swept — while the API answers
+# normally and reports healthy, which is what made this so easy to miss.
+#
+# The API no longer stays quiet about it: in single-database mode it derives the
+# code from platform.council and logs that it had to, and otherwise it logs an
+# error every five minutes saying background work is not running. Set this, and
+# neither happens.
+DEFAULT_COUNCIL=DEMO
+
+# One database per council. Choose ONE resolution strategy:
+
+# 1) Explicit registry (recommended for a few councils)
+#    The only strategy that enumerates its own councils: background work covers
+#    every code listed here, with or without DEFAULT_COUNCIL.
+TENANT_REGISTRY=[{"code":"DEMO","connectionString":"postgres://lgerp:lgerp@localhost:5432/LGERP"}]
+
+# 2) Template (recommended for many councils; {council} -> lower-cased code)
+#    Open-ended by design — nothing can enumerate the councils it could reach —
+#    so background work runs ONLY for DEFAULT_COUNCIL. For more than one council
+#    run a worker process per council, each with its own DEFAULT_COUNCIL.
+# DATABASE_URL_TEMPLATE=postgres://lgerp:lgerp@localhost:5432/council_{council}
+
+# 3) Single database (dev, and a single-council pilot)
+#    Set DEFAULT_COUNCIL as well. Without it the API reads the code out of
+#    platform.council so background work still runs, but it warns on every boot
+#    and it cannot do that at all until the database has been migrated.
+# DATABASE_URL=postgres://lgerp:lgerp@localhost:5432/LGERP
+
+# --- Database connections -----------------------------------------------------
+# Per-instance pool size. Keep this SMALL once several API instances run behind
+# PgBouncer — the pooler multiplexes, and each instance holding 20 real
+# connections is how you exhaust PostgreSQL's max_connections with three nodes.
+PG_POOL_MAX=20
+# PG_STATEMENT_TIMEOUT_MS=30000     # kill any single statement over this
+# PG_QUERY_TIMEOUT_MS=30000         # client-side query timeout
+# PG_IDLE_TX_MS=30000               # kill idle-in-transaction sessions
+# PG_IDLE_MS=30000                  # close idle pooled connections
+# PG_CONNECT_MS=10000               # give up waiting for a connection
+
+# --- Running more than one instance -------------------------------------------
+# REQUIRED once there is more than one API instance. Download, print and export
+# links are signed with this; if each process invents its own secret, a link
+# minted by one node fails on every other, so roughly (N-1)/N of them break with
+# no error that points at the cause. Set the SAME value on every instance.
+# DOWNLOAD_TICKET_SECRET=change-me-to-a-long-random-string
+# Signs the resident app's short-lived photo links. Falls back to
+# DOWNLOAD_TICKET_SECRET when unset, which is usually what you want.
+# PORTAL_PHOTO_TICKET_SECRET=
+# INSTANCE_ID=api-1                 # shown in job locks and /metrics.json
+
+# --- Background work ----------------------------------------------------------
+# The job queue lives in PostgreSQL (platform.job) — no Redis required. Every
+# instance runs a worker and they cooperate through SELECT ... FOR UPDATE SKIP
+# LOCKED. Set JOB_WORKER=false on request-serving nodes if you would rather run
+# a dedicated worker process.
+# JOB_WORKER=true
+# JOB_POLL_MS=2000                  # how often a worker looks for due work
+# JOB_BATCH=5                       # max jobs claimed per tick per instance
+# JOB_STALE_MS=300000               # reclaim work whose instance died
+# JOB_RETENTION_DAYS=14             # keep completed jobs this long
+# EMAIL_MAX_ATTEMPTS=4
+
+# Periodic housekeeping: expired sessions, spent idempotency keys, old login
+# events, stale and finished jobs. Guarded by a PostgreSQL advisory lock so it
+# runs once per tick across the whole fleet, not once per instance.
+# MAINTENANCE=true
+# MAINTENANCE_INTERVAL_MS=60000
+# SESSION_RETENTION_DAYS=7          # grace period after a session expires
+# LOGIN_EVENT_RETENTION_DAYS=365
+
+# Retention for the two tables that otherwise hold personal information
+# indefinitely. Both default to a period a council can defend to its auditors;
+# set them to whatever your own records-retention schedule says, or to 0 to keep
+# everything.
+#
+# AUDIT_RETENTION_DAYS covers audit.audit_log — a full before/after copy of
+# every change to every audited row. Kept forever it becomes a second copy of
+# every version of every resident record the council has ever held.
+# 2557 days is about seven years.
+#
+# NOTIFICATION_RETENTION_DAYS covers property.notification_delivery — one row
+# per resident per message per channel, where `sent_to` records the email
+# address or mobile number used at the time. Kept forever it is a permanent
+# archive of how to contact every resident, including addresses they have since
+# changed. 730 days is two years.
+#
+# Both are removed in bounded batches, so the first sweep on a large existing
+# database cannot become one enormous locking DELETE.
+# AUDIT_RETENTION_DAYS is NOT applied to every table. The audit trail of a
+# record the council must keep permanently — minutes, resolutions, council
+# reports and their approvals, declared pecuniary interests, and every
+# access-control change — is exempt by name, because an audit trail that expires
+# before the record it is about is not an audit trail. The exempt list and the
+# reason for each entry are in MaintenanceService.AUDIT_RETENTION_EXEMPT.
+#
+# Both are removed in bounded batches, so the first sweep on a large existing
+# database cannot become one enormous locking DELETE.
+# AUDIT_RETENTION_DAYS=2557
+# NOTIFICATION_RETENTION_DAYS=730
+# RETENTION_BATCH=20000             # rows removed per table, per council, per tick
+
+# --- The sent copies of emails ------------------------------------------------
+# SENT_MESSAGE_RETENTION_DAYS covers property.sent_message and the bodies behind
+# it: the actual message each resident received, kept so that "what did you send
+# me" can be answered exactly rather than from a transcript of it. It is the
+# council's outgoing correspondence, in full, with names and addresses in it.
+#
+# 2557 days (about seven years) is the SAME horizon AUDIT_RETENTION_DAYS uses,
+# and it is a DEFAULT rather than a records decision. Your own disposal authority
+# is what should set it. 0 keeps everything, which is a legitimate answer for a
+# council whose schedule says so, and a deliberate one, which is the point of the
+# setting existing at all.
+#
+# Past the horizon a message is DISPOSED OF rather than deleted: the subject, the
+# recipient address, the sender, the body and any attachment bytes go, and a stub
+# saying that a message was sent and when it was disposed of stays. That is what
+# lets the screen say "the sent copy was disposed of on 14 March 2034" instead of
+# showing nothing, which would be indistinguishable from an email sent by a build
+# that never kept one. Bounded batches on the ordinary maintenance tick, like the
+# two settings above.
+#
+# SENT_MESSAGE_ATTACHMENT_MAX_BYTES is the ceiling on attachment bytes kept per
+# message. Over it the attachment's name, type, size and checksum are kept, the
+# file is not, and the screen says so. Nothing this product sends today comes
+# close: the largest measured is an accounts-receivable statement of account at
+# about 60 kB.
+# SENT_MESSAGE_RETENTION_DAYS=2557
+# SENT_MESSAGE_ATTACHMENT_MAX_BYTES=2000000
+
+# --- The migration ledger -----------------------------------------------------
+# imports.import_row.raw is every row of every file this council has ever
+# loaded, as JSON. After a cutover that is a complete second copy of the
+# resident register, the employee register and the staff-account file, held
+# outside every access control that protects the real tables.
+#
+# The ledger earns its keep for re-run, revert and per-row error review — all of
+# which a council does in the DAYS after a load, not the years. After the window
+# the row keeps its natural key, its verdict, its action and the record it
+# produced (everything a re-run needs) and loses the copy of the register. A
+# batch past this point can no longer be REVERTED, because the prior values a
+# revert would restore go with it; the screen stops offering revert and says why.
+#
+# An ERROR row keeps its text on the longer window: it is the one verdict a
+# person still has to read, and fixing three hundred rejected rows out of eighty
+# thousand is weeks of work, not days.
+#
+# Set either to 0 to keep everything — an explicit decision, which is the point.
+# MIGRATION_LEDGER_RETENTION_DAYS=30
+# MIGRATION_ERROR_RETENTION_DAYS=90
+# ABANDONED_UPLOAD_DAYS=7           # raw uploaded file slices nobody ever loaded
+#
+# Note also that Backup.bat dumps imports.import_credential and
+# imports.import_chunk WITHOUT their data. A backup outlives the database, so a
+# one-hour temporary password and the raw text of a customer extract would
+# otherwise be kept for the full fourteen-dump rotation no matter what these
+# settings say.
+
+# --- Bulk document import: WHERE THE COUNCIL'S SCANS MAY BE READ FROM ---------
+# Every other dataset is uploaded through the browser. A council's scanned
+# material — s10.7 certificates, DA files, correspondence, property photographs,
+# decades of rate-notice copies — is tens to hundreds of gigabytes, so the INDEX
+# is uploaded and the FILES are read from a folder on this server. Usually that
+# is the records share, mounted READ-ONLY.
+#
+# READ THIS BEFORE SETTING IT. What you name here is what a cutover officer
+# holding `migration.run` can read into the attachment store. The wizard cannot
+# add to this list and no screen can; it lives here, beside the database
+# password, on purpose. Name the export folder and nothing above it:
+#
+#   RIGHT   /srv/lgerp-import/records-export
+#   WRONG   /srv            (everything any other service keeps under it)
+#   WRONG   /               (refused, as are /etc, /root, /proc, /sys, /dev,
+#                            /boot, /run and the PostgreSQL data directory)
+#
+# Separate several with ';'. Symlinks are resolved before a folder is accepted
+# and again for every file in the index, so a link leading out of the folder is
+# refused rather than followed. Index paths are relative and may not contain
+# '..'; anything absolute is refused. Only document file types are imported
+# (.pdf .tif .tiff .jpg .jpeg .png .gif .bmp .heic .webp .doc .docx .xls .xlsx
+# .rtf .txt .csv .msg .eml), so even a mis-declared folder cannot pull in a
+# private key or a .env.
+#
+# With nothing set, the documents step of the wizard says so and refuses to load.
+# MIGRATION_DOCUMENT_ROOTS=/srv/lgerp-import/records-export
+# MIGRATION_DOCUMENT_MAX_BYTES=67108864          # 64 MB — one scanned DA, generously
+# MIGRATION_DOCUMENT_CONCURRENCY=6               # files read/encrypted/stored at once
+# MIGRATION_DOCUMENT_BYTES_IN_FLIGHT=100663296   # 96 MB of live buffers, capped
+# MIGRATION_DOCUMENT_CHUNK=100                   # files per transaction (progress bar)
+#
+# ---------------------------------------------------------------------------
+# WHERE AN EDRMS EXPORT MAY BE WRITTEN (RECORDS_EXPORT_ROOTS)
+# ---------------------------------------------------------------------------
+# The mirror image of MIGRATION_DOCUMENT_ROOTS, and the more dangerous of the
+# two: importing reads a path the request names, exporting WRITES one. So the
+# same rule, enforced the same way — the folders are declared HERE, by whoever
+# installs the system, and chosen by id on screen. There is no text box, and a
+# folder that is not on this list cannot be named into existence.
+#
+# Colon-separated (semicolon on Windows). The same deny-list applies: '/', /etc,
+# /root, /proc, /sys, /dev, /boot and the PostgreSQL data directory are refused
+# even if declared. A destination that already holds files LGERP did not write
+# is refused too, so a root declared one level too high cannot scatter documents
+# through a live records share.
+#
+# WHAT LANDS THERE IS PLAINTEXT. The whole point of the export is that another
+# system can read it, so encryption at rest is removed on the way out. The
+# export folder is therefore a STAGING AREA, not a repository: restrict it to
+# the records team, load it into the EDRMS, verify it, delete it. index.csv is
+# itself personal information — it carries document titles and authors.
+#
+# With nothing set, the export screen says so and refuses to run. See EDRMS.md.
+# RECORDS_EXPORT_ROOTS=/srv/lgerp-export
+#
+# -----------------------------------------------------------------------------
+# THE LIVE CONTENT MANAGER CONNECTOR (CM_SERVICEAPI_URL)
+# -----------------------------------------------------------------------------
+# The base address of the council's OpenText Content Manager Service API. Set
+# here, by whoever installs iConciergeCRM, and NOT typed on a screen: the
+# connector calls it unattended with a stored credential, and an address typed
+# in a browser would be a way into the council's network. The credential IS
+# typed on the screen (Administration, EDRMS, Content Manager (live)) and is
+# stored sealed. With nothing set, the screen says so and the connector cannot
+# be switched on. See CONTENT-MANAGER.md.
+# CM_SERVICEAPI_URL=https://cm01.council.nsw.gov.au/ContentManager/ServiceAPI
+#
+# https:// is required, because every call carries the credential. Only a test
+# rig on plain http sets this:
+# CM_SERVICEAPI_ALLOW_HTTP=true
+#
+# On a TEST install the outbound guard allows hosts on the council's own network
+# already. A Content Manager test server with a public name needs adding to
+# LGERP_TEST_ALLOW_HOSTS in local-config-test.ps1.
+#
+# A council Content Manager whose certificate is issued by the council's own
+# certificate authority needs that authority trusted. Node reads it from
+# NODE_EXTRA_CA_CERTS, the path of the authority's certificate (a .pem file):
+# NODE_EXTRA_CA_CERTS=C:\LGERP\certs\council-root-ca.pem
+#
+# Set ATTACHMENT_STORAGE (below) BEFORE a document load, not after. Landing a
+# terabyte of scans in the database and relocating them afterwards means one
+# enormous UPDATE, the whole lot written to the WAL a second time, and fourteen
+# nightly dumps that each contain the entire document history.
+
+# --- Council meeting transcripts ----------------------------------------------
+# A transcript is the verbatim record of everything said in the chamber,
+# including the closed session — a named officer's personnel matter, a named
+# ratepayer's hardship, privileged legal advice. It is NOT the statutory record:
+# the minutes are, and they are kept permanently.
+#
+# The clock runs from the CONFIRMATION of the minutes, because a transcript
+# exists to draft them and to defend their wording, and neither is finished
+# until the council has confirmed them. A meeting whose minutes were never
+# confirmed keeps its transcript. Afterwards the words are destroyed and the
+# transcript row survives, recording that a transcript was held and disposed of.
+# 0 keeps every transcript for ever.
+# GOV_TRANSCRIPT_RETENTION_DAYS=730
+
+# --- Caching ------------------------------------------------------------------
+# In-process, per instance, with cross-instance invalidation through
+# platform.cache_signal — again, no Redis. These are the rarely-changing reads
+# that every request used to pay for.
+# CACHE_ROLE_MS=30000
+# CACHE_GRID_META_MS=60000
+# CACHE_COUNCIL_MS=30000
+# CACHE_AI_CONFIG_MS=30000
+# CACHE_SR_TYPES_MS=60000
+# CACHE_SIGNAL_POLL_MS=5000         # how fast one instance notices another's change
+# GRID_COUNT_CACHE_MS=15000         # reuse a grid's row count while paging
+#
+# Session-validation caching. DEFAULT 0 = OFF, deliberately: with it on, a
+# signed-out token keeps working for up to this long on instances that did not
+# handle the sign-out. Turn it on only once you have scaled out and measured
+# that you need the auth read off the database.
+# AUTH_SESSION_CACHE_MS=0
+# SESSION_TOUCH_MS=60000            # how often last_seen_at is actually written
+
+# --- Rate limiting ------------------------------------------------------------
+# Per-instance backstops. The authoritative limits for an internet-facing
+# deployment belong at the gateway/WAF, which can see every instance at once.
+# AUTH_LOGIN_RATE_LIMIT=100         # staff sign-in, per IP per minute
+# PORTAL_LOGIN_RATE_LIMIT=60        # resident sign-in, per IP per minute
+# PORTAL_REGISTER_RATE_LIMIT=20     # resident registration, per IP per minute
+# PORTAL_AI_RATE_LIMIT=20           # AI intake, per resident session per minute
+
+# --- AI intake ----------------------------------------------------------------
+# Provider and key are per-council configuration (Administration → AI Intake
+# Settings), not environment. These are the resilience dials.
+# AI_TIMEOUT_MS=12000
+# AI_MAX_CONCURRENT=8               # per instance; total spend is instances × this
+# AI_BREAKER_THRESHOLD=5            # consecutive failures before short-circuiting
+# AI_BREAKER_COOLOFF_MS=30000       # how long to skip the provider once open
+
+# --- Limits -------------------------------------------------------------------
+# PORTAL_MAX_IMAGE_BYTES=8388608    # resident photo upload cap
+# PORTAL_THUMB_INLINE_MAX_BYTES=131072   # inline images below this in list responses
+# PORTAL_PHOTO_TICKET_SECONDS=900   # life of a signed photo link
+# VENUE_MAX_DOC_BYTES=10485760      # insurance certificate cap
+# GRID_EXPORT_MAX=10000             # rows in one CSV export before it refuses
+
+# --- Attachment storage -------------------------------------------------------
+# Where uploaded file BYTES live. Default 'database' — unchanged behaviour, and
+# the right choice for a single machine. Reads always follow what each ROW
+# records, so switching needs no migration and never strands an existing file.
+#
+#   database      bytea, exactly as today
+#   filesystem    a directory — MUST be shared storage (NFS, mounted volume) if
+#                 more than one API instance runs
+#   object_store  any S3-compatible service: AWS S3, MinIO on your own hardware,
+#                 Cloudflare R2, Wasabi
+# ATTACHMENT_STORAGE=database
+# ATTACHMENT_DIR=/var/lib/lgerp/attachments      # filesystem driver only
+# S3_ENDPOINT=https://s3.ap-southeast-2.amazonaws.com
+# S3_REGION=ap-southeast-2
+# S3_BUCKET=lgerp-attachments
+# S3_ACCESS_KEY_ID=
+# S3_SECRET_ACCESS_KEY=
+#
+# READ RUNBOOK SECTION 7.3 BEFORE SETTING THIS. The reason to do it is the
+# BACKUP, not read speed: 200 GB of scanned documents turns a nightly pg_dump
+# from minutes into hours and a 14-day rotation into nearly 3 TB. Decide before a
+# bulk document import, not after.
+#
+# What you take on the moment you set it: TWO THINGS TO BACK UP INSTEAD OF ONE,
+# and nothing in PostgreSQL notices when they disagree. Restore the database to
+# Tuesday with the share at Thursday and you get rows pointing at files that do
+# not exist. Backup.bat mirrors a reachable attachment folder and FAILS WITH EXIT
+# CODE 2 when it cannot; Restore.bat exits 2 when the files are still missing;
+# /ready and Administration - System Health report an unreachable store by name;
+# and POST /api/admin/attachments/storage/check finds missing files, orphans and
+# size mismatches.
+#
+# Setting this only redirects NEW uploads. Move what is already there from
+# POST /api/admin/attachments/relocate (bounded, resumable, verified, and safe to
+# stop at any instant). It moves back just as safely.
+#
+# KEEP ATTACHMENT_DIR SET after switching to object storage. Reads follow the
+# ROW, so files left on the old share are still reached through it. Remove it and
+# those rows become unreadable with the files perfectly intact on disk.
+#
+# ATTACHMENT_DIR must be SHARED storage (NFS, a mounted volume) if you run more
+# than one API instance, or one will not find what another wrote.
+#
+# READY_REQUIRE_ATTACHMENT_STORE=false
+#   Whether an unreachable attachment store makes /ready answer 503. Off by
+#   default: every instance shares the store, so failing readiness would take
+#   them all out at once and turn "photographs are unavailable" into "the council
+#   has no system". Either way the watchdog reports it and emails.
+
+# --- Encryption at rest for attachment BYTES ----------------------------------
+# OFF by default, and read the whole of this before turning it on.
+#
+# WHAT IT DOES. Every uploaded file — resident photos, certificates of currency,
+# HR and WHS documents, hardship paperwork, list thumbnails — is encrypted with
+# AES-256-GCM before it is stored, whichever ATTACHMENT_STORAGE driver is in use.
+# The key is NOT in the database: it is the same keyring the stored secrets use,
+# a file under %PROGRAMDATA%\LGERP (or ~/.lgerp), which pg_dump cannot see and
+# Backup.bat does not copy. So a stolen backup file, a copied .\backups folder or
+# a restored dump on somebody's laptop is ciphertext.
+#
+# WHAT IT DOES NOT DO. It does not defend against someone who has the running
+# server — the application decrypts files for whoever it is answering. It does
+# not defend against a stolen SERVER or a disk image, because the keyring is on
+# the same machine: that is what full-disk encryption is for, and that is the
+# council's job. See ISO27001.md A.8.24 and RUNBOOK section 8.
+#
+# THE RISK YOU ARE ACCEPTING. Lose the keyring file and EVERY ENCRYPTED
+# ATTACHMENT IS GONE. Not locked — gone. Nobody, including us, can reverse it.
+# Losing the keyring today costs you the mail password and everyone's second
+# factor, both of which can be re-entered; after this it also costs you the
+# council's photographs and documents, which cannot. Back the keyring up, keep
+# the copy somewhere OTHER than your database backups, and prove you can find it
+# again — RUNBOOK section 7.1 — BEFORE you set this.
+#
+# EXISTING FILES are not touched by turning this on: nothing is rewritten during
+# an upgrade and every file stays readable throughout. New uploads are encrypted
+# immediately; convert the history afterwards, at your own pace, with
+# POST /api/admin/attachments/encrypt (repeat until it reports nothing left).
+# GET /api/admin/attachments/encryption shows how far it has got.
+# ATTACHMENT_ENCRYPTION=off
+# S3_FORCE_PATH_STYLE=false          # true for MinIO and most self-hosted gateways
+# S3_TIMEOUT_MS=30000
+
+# --- Where the off-machine copy of the encryption keyring is ------------------
+# Free text, in your own words, and the only setting in this file that is a
+# STATEMENT BY THE COUNCIL rather than an instruction to the software. Nothing
+# changes behaviour when you set it. Nothing validates it. No code path reads it
+# except the go-live readiness check, which prints it back.
+#
+# WHY IT EXISTS. The keyring under %PROGRAMDATA%\LGERP is not in the database,
+# not in a pg_dump and not in the backup folder, and that separation is the whole
+# reason a stolen backup is unreadable. The other half of the same fact is that a
+# database restored onto a new machine WITHOUT the keyring cannot open anything
+# sealed with it: the five stored credentials on every install (mail password,
+# single sign-on client secret, AI provider key, Web Push private key, every
+# staff second-factor seed), and every encrypted attachment where
+# ATTACHMENT_ENCRYPTION has ever been on. Credentials can be re-entered and
+# second factors re-enrolled. A photograph cannot.
+#
+# WHAT THE READINESS CHECK DOES WITH IT. The item "Where the off-machine copy of
+# the encryption keyring is" is always present, and the SEVERITY is what varies:
+#   set                                  ok, quoting your words back, and saying
+#                                        plainly that nothing has checked them
+#   unset, nothing ever sealed           warn (credentials only, recoverable)
+#   unset, and documents are sealed      fail (ATTACHMENT_ENCRYPTION on, or the
+#                                        sweep counter says files were sealed
+#                                        while it was)
+# It reports either way; it never blocks anything.
+#
+# IT IS AN ATTESTATION AND IT SAYS SO. LGERP cannot see a safe, a USB stick or a
+# share it was never told about, so it cannot confirm the copy exists or that it
+# is still current. A green tick that means "somebody typed a sentence" must not
+# read as "we looked", so the item itself says which of the two it is.
+#
+# HOW TO SATISFY IT: copy the keyring somewhere that is NOT the backups folder
+# and NOT the same machine, then set this line and restart. Do it in that order.
+# Setup writes a commented example of the line; once you uncomment it and fill it
+# in, a re-run of Setup carries your line across rather than deleting it, because
+# Setup does not own it. Compare fingerprints before you rely on a copy:
+# Backup.bat prints them every run and writes them into last-backup.json, and
+# Administration ->
+# Encryption & Storage prints the same twelve characters. RUNBOOK 7.1 and 7.2.
+# LGERP_KEYRING_BACKUP_LOCATION=USB in the Records office safe, labelled LGERP-KEY
+
+# --- Operations ---------------------------------------------------------------
+# /health is liveness (static). /ready is readiness (touches the database) —
+# point the LOAD BALANCER at /ready and the orchestrator's liveness probe at
+# /health, or a node whose database has died stays in rotation serving errors.
+# READY_TIMEOUT_MS=2000
+# READY_CACHE_MS=1000
+# Protects /metrics and /metrics.json. Set this before the API is reachable from
+# anywhere but localhost.
+# METRICS_TOKEN=
+
+# --- Bind address (API and both static servers) -------------------------------
+# Which network interfaces to listen on. Unset means every interface, which is
+# what a single-machine pilot needs. Start-Secure.bat sets 127.0.0.1 so the only
+# way in is through the secure front door — and that is exactly what makes
+# TRUST_PROXY safe to set, because a client that could forge X-Forwarded-For
+# cannot reach the listener at all. The two belong together; set neither by hand.
+# HOST=127.0.0.1
+
+# --- Security -----------------------------------------------------------------
+# CORS_ORIGINS=https://staff.council.nsw.gov.au,https://my.council.nsw.gov.au
+# TLS_CERT=/path/to/fullchain.pem   # or terminate TLS at the load balancer
+# TLS_KEY=/path/to/privkey.pem
+# TRUST_PROXY=true                  # ONLY when actually behind a trusted proxy
+#
+# Lets "generate a knowledge-base article from this URL" fetch addresses inside
+# your own network (an intranet policy library, say). OFF by default: otherwise
+# a staff-supplied URL can reach internal consoles and the cloud metadata
+# endpoint from the API's own network.
+# ALLOW_PRIVATE_URL_FETCH=false
+
+# --- Email --------------------------------------------------------------------
+# Provider and credentials are per-council configuration (Administration → GIS
+# Integration → Email). These bound how long a send may take.
+# EMAIL_SMTP_TIMEOUT_MS=15000
+# EMAIL_GRAPH_TIMEOUT_MS=15000
+
+# --- Migration runner (db/run.js) ---
+# DATABASE_URL=postgres://lgerp:lgerp@localhost:5432/LGERP
+
+# --- Where the apps look for the API (read by the two static servers) ---------
+#
+# The staff website and the resident app used to have the API address COMPILED
+# IN as http://localhost:3000. That is only ever correct on the machine running
+# the API — on a resident's phone, "localhost" is the phone — so the apps could
+# not be used from anywhere else, and changing it meant rebuilding them with a
+# toolchain a council does not have.
+#
+# Now the static servers tell the page where the API is, from these variables.
+# Set NEITHER and the page works it out from the address it was opened at:
+# open the app at http://192.168.1.5:8081 and the API is taken to be
+# http://192.168.1.5:3000. That is right on a council network and still right on
+# the machine running both, so most installs need nothing here.
+#
+# Set LGERP_API_URL when the API is somewhere the page cannot infer — a real
+# hostname, a different machine, or TLS terminated by a reverse proxy:
+# LGERP_API_URL=https://services.council.nsw.gov.au
+#
+# Set LGERP_API_PORT when it is the same host on a different port:
+# LGERP_API_PORT=3100
+#
+# A page served on port 80 or 443 is assumed to be behind a reverse proxy, and
+# there the API is taken to share the page's own origin.
+
+
+# =============================================================================
+# Secure front door — proxy/proxy.cjs, started by Start-Secure.bat
+# =============================================================================
+# One HTTPS origin in front of all three servers, so staff tokens and resident
+# passwords are not sent in the clear across the council LAN — and so the
+# resident app gets the SECURE CONTEXT a service worker requires. Without HTTPS
+# there is no offline support and Android will not offer to install the app.
+#
+# These are normally written by Configure-Network.bat into local-network.ps1,
+# not set here by hand.
+#
+# LGERP_RESIDENT_HOST=my.council.nsw.gov.au
+# LGERP_RESIDENT_PORT=443
+# LGERP_STAFF_HOST=staff.council.nsw.gov.au
+# LGERP_STAFF_PORT=443          # 8443 when staff share the resident hostname
+# LGERP_STAFF_SITE=off          # serve the resident app only
+#
+# Certificate. PFX (what a Windows CA hands out) wins over PEM when both are set.
+# LGERP_TLS_PFX=C:\LGERP\certs\lgerp.pfx
+# LGERP_TLS_PFX_PASSWORD=
+# LGERP_TLS_CERT=C:\LGERP\certs\lgerp-cert.pem
+# LGERP_TLS_KEY=C:\LGERP\certs\lgerp-key.pem
+# LGERP_TLS_KEY_PASSWORD=
+#
+# NB: these are NOT the TLS_CERT / TLS_KEY above. Those make the API itself speak
+# HTTPS, which is the wrong shape behind a proxy and would break the front door's
+# plain-HTTP hop to it. Set one pair or the other, never both.
+#
+# LGERP_HTTP_REDIRECT_PORT=80   # 'off' if IIS or a gateway already owns port 80
+# LGERP_HSTS=on                 # forced off automatically for a self-signed cert
+# LGERP_HSTS_MAX_AGE=86400      # one day; raise once renewals are reliable
+# LGERP_PROXY_BIND=0.0.0.0
+# LGERP_PROXY_UPSTREAM_TIMEOUT_MS=120000
+#
+# Where the front door sends traffic. The defaults are right for one machine.
+# LGERP_API_HOST=127.0.0.1
+# LGERP_API_PORT_INTERNAL=3000
+# LGERP_STAFF_TARGET_PORT=5173      # the launcher overrides from .runtime-port
+# LGERP_RESIDENT_TARGET_PORT=8081   # the launcher overrides from .runtime-port
+#
+# Per-app API address, read ONLY by start-secure-windows.ps1, which hands the
+# right one to each app as LGERP_API_URL. Separate names so plain Start.bat,
+# which loads the same settings file, is unaffected.
+# LGERP_RESIDENT_API_URL=https://my.council.nsw.gov.au
+# LGERP_STAFF_API_URL=https://staff.council.nsw.gov.au
+
+# --- The council's display name (resident app install prompt) -----------------
+# What a resident sees in the "Add to Home Screen" prompt and under the icon on
+# their phone. LGERP_COUNCIL is a council CODE (DEMO); this is the name.
+# Unset, the app installs as "LGERP Resident Services" and everything works.
+# LGERP_COUNCIL_NAME=Blacktown City Council
+
+# --- The council's brand ------------------------------------------------------
+# THE BRAND IS SET IN THE PRODUCT, not here: the staff app, under
+#   Administration -> Council Identity -> Brand.
+# That is the source of truth. It is what every rate notice, certificate,
+# receipt and automated email is printed in, and both static servers ask the API
+# for it at start-up and again in the background — so a change reaches a running
+# app within about half a minute, with nothing restarted.
+#
+# The variables below, and the `brand.json` beside each static server, are the
+# FALLBACK: used when the API cannot be reached — a council PC that starts the
+# apps before the server, or a front end pointed at a server that is down. They
+# never override a brand somebody has actually set in the screen. The full
+# precedence, and why it is that way round, is written out at the top of
+# apps/web/brand-source.cjs (byte-identical copy in apps/mobile).
+#
+# LGERP_BRAND_COLOUR=#003b5c        # ONE hex value. The other eight tokens are
+#                                   # derived from it, and it is darkened first
+#                                   # if white text could not be read on it.
+# LGERP_COUNCIL_SHORT_NAME=Riverina # for the collapsed menu and the app icon
+# LGERP_BRAND_LOGO=logo.png         # a FILE NAME, in apps/web/dist (staff) or
+#                                   # apps/mobile/pwa (resident). A logo uploaded
+#                                   # in the Brand screen outranks it.
+#
+# How hard the static servers try to reach the API for it. The defaults are sized
+# so nothing ever waits: the fetch is started AFTER the port is open, never
+# before, and /lgerp-config.js is always answered from the cached copy.
+# LGERP_BRAND_TIMEOUT_MS=2500       # one attempt's budget. start-windows.ps1
+#                                   # polls /health with a 2-second timeout for
+#                                   # the same reason; this is that, with headroom.
+# LGERP_BRAND_POLL_MS=30000         # how often to re-ask once it has answered.
+#                                   # One cached read of one row.
+#
+# BRAND_RATE_LIMIT=240              # GET /api/brand, per IP per minute
+# BRAND_LOGO_RATE_LIMIT=240         # GET /api/brand/logo, same. Both routes are
+#                                   # public, because the screens that need them
+#                                   # most — staff and resident sign-in — have no
+#                                   # session; the limits exist only so an
+#                                   # unauthenticated route cannot be a free loop.
+
+# =============================================================================
+# Log file
+# =============================================================================
+# The API logs to a console window that a council closes, after which there is
+# no record of anything. Set LOG_DIR and it also writes a rotating file.
+# Everything here is a no-op unless LOG_DIR is set.
+#
+# Secrets, tokens, bearer headers, connection-string passwords, card-shaped
+# numbers and resident contact details are redacted before anything is written —
+# a log file is a copy of your most sensitive fields if you are careless, and it
+# lives outside every access control the product has.
+#
+# LOG_DIR=C:\LGERP\logs
+# LOG_FILE=lgerp-api.log
+# LOG_MAX_BYTES=5242880         # rotate at 5 MB
+# LOG_MAX_FILES=5               # worst case on disk is LOG_MAX_BYTES x 6
+# LOG_LEVEL=                    # lowest level to record; unset records all
+# LOG_CONSOLE=true              # false for a service install nobody can see
+# LOG_HTTP=errors               # access lines: errors | all | off
+# LOG_MAX_LINE=4000
+
+# =============================================================================
+# Watchdog and operational alerting
+# =============================================================================
+# Checks the things that are otherwise silent — the database, the job queue,
+# email, disk, and whether last night's BACKUP actually ran — on the existing
+# maintenance tick, and emails an operations address when one trips. Everything
+# is visible on Administration -> System Health with no email at all, which is
+# also the answer to "what if the broken thing is email".
+#
+# OPS_ALERT_EMAIL=              # comma-separated. Unset = nothing is ever emailed.
+# WATCHDOG=true
+# WATCHDOG_FAIL_THRESHOLD=2     # consecutive failures before anyone is told
+# WATCHDOG_ALERT_COOLDOWN_MINUTES=360
+# WATCHDOG_DB_TIMEOUT_MS=5000
+# WATCHDOG_STUCK_JOB_MS=900000
+# WATCHDOG_BACKLOG_MS=900000
+# WATCHDOG_DEAD_LETTER_MAX=0
+# WATCHDOG_DISK_MIN_PCT=10
+# WATCHDOG_DISK_MIN_MB=500
+# WATCHDOG_POOL_WAITING_MAX=5
+# WATCHDOG_BACKUP_MAX_HOURS=36  # age of the newest successful backup before it is a fault
+# OPS_DB_MAX_GB=0               # 0 = off; we cannot see the DB server's volume
+# OPS_EVENT_RETENTION_DAYS=180
+# BACKUP_DIR=C:\LGERP\backups  # lets the watchdog read the dumps directly too
+
+# =============================================================================
+# Push notifications (Web Push, resident app)
+# =============================================================================
+# A fourth notification channel alongside in-app, email and SMS — and the answer
+# to whether this app needed to be packaged natively. It needs no setup: the
+# council's VAPID keypair is generated on first use and stored in the database,
+# so Backup.bat already covers it. If that keypair is ever lost, every device
+# subscription dies silently, which is why it lives in the database and not here.
+#
+# Push is inert until a resident installs the app over HTTPS and turns alerts on.
+# That makes the secure front door a prerequisite, not a preference: without
+# HTTPS there is no service worker, and without a service worker there is no push.
+PUSH_ENABLED=true
+# RFC 8292 `sub` — the contact a push service uses to reach you about a
+# misbehaving sender. Must be a mailto: or https:// URL. Defaults to the
+# council's configured outbound email address.
+# PUSH_VAPID_SUBJECT=mailto:it@council.nsw.gov.au
+# How long a push service holds a message for a phone that is switched off.
+PUSH_TTL_SECONDS=86400
+PUSH_TIMEOUT_MS=10000
+# A device not heard from in this long is presumed gone and its subscription
+# deleted. A push service answering 404 or 410 deletes it immediately — that
+# means "permanently gone", not "try again".
+PUSH_SUBSCRIPTION_TTL_DAYS=180
+PORTAL_PUSH_RATE_LIMIT=30
+# TESTS ONLY. Push endpoints must be https; this allows an http loopback one so
+# db/notificationtest.js can stand up a mock push service. Leave it unset: with
+# it on, a resident account can make the API POST to the council's own network.
+# PUSH_ALLOW_LOOPBACK_ENDPOINT=true
+
+# =============================================================================
+# Staff single sign-on (OIDC) and multi-factor authentication
+# =============================================================================
+# Provider details are configured per council in Administration → System Users →
+# Single Sign-On, not here. Everything below is optional; with none of it set,
+# and no provider configured, sign-in behaves exactly as it always has.
+#
+# SSO needs outbound HTTPS from the council's server to the identity provider —
+# the same trade as push notifications. A council without Entra ID (or any other
+# OIDC provider) is unaffected.
+
+# EMERGENCY LOCAL ACCESS. Set to 1 to ignore a "single sign-on only" policy for
+# whoever can restart the service. This exists because the failure it guards
+# against — an expired certificate or a Friday firewall change locking every
+# administrator out of the system permanently — is not recoverable without a
+# database administrator. Two other layers protect against it as well: the API
+# refuses to enter sso_only unless a break-glass administrator exists, and local
+# sign-in resumes automatically while the provider is unreachable (recorded in
+# platform.login_event, and the second factor is still enforced during it —
+# falling back is not a bypass).
+# AUTH_SSO_BREAK_GLASS=
+
+# AUTH_SSO_RATE_LIMIT=60      # sign-in starts and callbacks per minute per IP
+# AUTH_MFA_RATE_LIMIT=12      # second-factor verifications per minute per IP
+# SSO_TIMEOUT_MS=8000         # ceiling on every call to the identity provider
+# SSO_METADATA_TTL_MS=600000  # how long the provider's metadata and key set are cached
+#
+# NB: DOWNLOAD_TICKET_SECRET (above) now also signs the short-lived second-factor
+# challenge ticket. The multi-node warning on it therefore applies to two things:
+# unset across a fleet, both downloads AND second-factor sign-in break on
+# (N-1)/N of requests.
+
+# =============================================================================
+# Privacy and erasure
+# =============================================================================
+# Erasure is entirely staff-driven from Administration → Privacy & Erasure and
+# needs no configuration. It is deliberately gated behind its own permissions
+# (privacy.assess, privacy.execute, privacy.hold) rather than administrator
+# rights, and the person who approves an erasure may not be the person who
+# carries it out. Seed 0086 creates a Privacy Officer and a Records Manager role
+# and grants neither to anybody.
+
+# =============================================================================
+# Community engagement — event invitations and RSVP
+# =============================================================================
+# An invitation carries a per-attendee RSVP link that needs no login, because an
+# invitee is usually a local business owner or a school principal with no portal
+# account: requiring a sign-in would make the feature useless. The link is a
+# signed, expiring, single-purpose ticket — identity, never authority. The
+# endpoint re-reads the attendee and the event and re-checks they belong
+# together, and it is rate limited.
+#
+# The signing key. Unset, it falls back to DOWNLOAD_TICKET_SECRET and then to a
+# per-process random value — which is fine on one machine and breaks on a fleet,
+# because a ticket minted by one instance fails on every other. Set it (and
+# DOWNLOAD_TICKET_SECRET) before running more than one instance.
+# COMMUNITY_RSVP_TICKET_SECRET=
+
+# The absolute base a resident's browser can actually reach, used to build the
+# RSVP link in the email. Unset, it falls back to LGERP_API_URL and then to a
+# relative path — harmless while the community gateway is in simulator mode, and
+# useless in a real email, which has no page to be relative to. MUST be set
+# before a council switches the gateway to live. Behind the secure front door
+# this is the resident hostname, e.g. https://my.council.nsw.gov.au
+# LGERP_PUBLIC_URL=
+
+# =============================================================================
+# Encryption at rest for stored secrets
+# =============================================================================
+# Six secrets used to sit in the database in clear text: the OIDC client secret,
+# the TOTP seed, the SMTP password, the AI provider key, the Web Push private
+# key and the NSW Planning Portal key. Anyone with a database dump had all of
+# them — and since Backup.bat writes unencrypted dumps, that is anyone with a
+# backup file. The TOTP seed is the sharpest: it defeats the second factor
+# silently. They are now sealed with AES-256-GCM, bound to their own row so a
+# ciphertext cannot be moved between records or between councils.
+#
+# NONE OF THIS NEEDS SETTING. On first use a random key is generated and written
+# to the keyring file below. There is no prompt and nothing to invent, because
+# this product is a zip a council starts by double-clicking a .bat file.
+#
+# LGERP_SECRET_KEY=            # base64 or hex, 32 bytes. Becomes the ACTIVE key;
+#                              # keys already in the keyring are kept for reading,
+#                              # so this is also how you hand-rotate.
+#                              # REQUIRED AND IDENTICAL ON EVERY NODE if you run
+#                              # more than one API instance — otherwise each one
+#                              # cannot read what the others stored.
+#                              # Generate:
+#                              #   node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
+#
+# Where the auto-generated keyring lives. It is deliberately OUTSIDE the program
+# folder: the documented upgrade is "extract the new zip, keep the old folder",
+# and a key inside C:\LGERP would be destroyed by the first upgrade — silently,
+# with email and single sign-on failing a week later.
+# LGERP_SECRET_KEY_FILE=%PROGRAMDATA%\LGERP\secret-keyring.json   (Windows default)
+#
+# BACK THE KEYRING UP, AND NOT BESIDE YOUR DATABASE BACKUPS. Keeping the key with
+# the dumps recreates exactly the problem this solves. Losing it does not brick
+# anything — each secret degrades to a state it already had a design for, and
+# Administration → System Health names which are unreadable — but the second
+# factor fails CLOSED (it refuses, rather than waving people through).
+
+# --- Password rules -----------------------------------------------------------
+# The minimum length is council configuration, not an environment variable:
+# platform.auth_policy.password_min_length, default 8, settable 8-64. The rules
+# are deliberately NIST-shaped — length and a blocklist of common and
+# context-specific passwords, rather than composition rules and forced expiry,
+# which push people towards Password1! and Password2!.
+# AUTH_PASSWORD_CHECK_RATE_LIMIT=60   # per IP per minute on the strength endpoint,
+#                                     # which is a rules oracle, so capped harder
+#                                     # than sign-in itself.
+
+# --- Content-Security-Policy ---------------------------------------------------
+# Set on every HTML document by both static servers and on API responses.
+# `script-src 'self'` is the directive that matters: it is what turns a stored
+# cross-site scripting bug from session theft into an inert string. Both built
+# pages contain zero inline scripts, so it costs nothing today.
+#
+# CSP=off                    # disable entirely (diagnosis only)
+# CSP_REPORT_ONLY=true       # report instead of block — find out what a policy
+#                            # would break before it breaks it
+# CSP_CONNECT_SRC='self'     # narrow once the API shares the pages' origin, i.e.
+#                            # behind Start-Secure.bat. Left open by default
+#                            # because plain Start.bat serves the apps and the
+#                            # API on different ports, and a strict connect-src
+#                            # would block every API call.
+
+# --- Route manifest (test tooling) --------------------------------------------
+# When set, the API writes every route it actually registered to this file after
+# it starts listening. db/securitytest.js reads it to enumerate the resident
+# surface, so a NEW resident endpoint that nobody classified fails the build
+# instead of being quietly untested. Unset — which is every install — the
+# function reads one variable and returns; there is no HTTP surface.
+# LGERP_ROUTE_MANIFEST=

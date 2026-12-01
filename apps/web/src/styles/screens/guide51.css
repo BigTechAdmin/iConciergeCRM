@@ -1,0 +1,35 @@
+/* The implementation guide (build 51, Changes v14). */
+.lg-guide { border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); background: var(--lg-white); margin-bottom: var(--lg-sp-4); }
+.lg-guide__top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: var(--lg-sp-3); padding: var(--lg-sp-4); border-bottom: 1px solid var(--lg-bd); background: linear-gradient(90deg, rgba(15, 94, 99, .08), transparent); }
+.lg-guide__title { margin: 0 0 2px; font-size: 18px; color: var(--lg-brand); }
+.lg-guide__search { min-width: 220px; }
+.lg-guide__body { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 420px; }
+@media (max-width: 900px) { .lg-guide__body { grid-template-columns: minmax(0, 1fr); } }
+.lg-guide__toc { border-right: 1px solid var(--lg-bd); padding: var(--lg-sp-3) 0; background: var(--lg-surface); }
+.lg-guide__toc ol { list-style: none; margin: 0; padding: 0; }
+.lg-guide__toc button { width: 100%; text-align: left; border: 0; background: transparent; padding: 8px 14px; font: inherit; font-size: 14px; cursor: pointer; display: flex; justify-content: space-between; gap: 8px; border-left: 3px solid transparent; }
+.lg-guide__toc button:hover, .lg-guide__toc button:focus-visible { background: rgba(15, 94, 99, .08); }
+.lg-guide__toc-on { font-weight: 700; color: var(--lg-brand); border-left-color: var(--lg-brand) !important; background: var(--lg-white) !important; }
+.lg-guide__toc-n { color: #6b7280; font-size: 12px; font-weight: 400; }
+.lg-guide__main { padding: var(--lg-sp-4); min-width: 0; }
+.lg-guide__chapter-head { display: flex; justify-content: space-between; align-items: center; gap: var(--lg-sp-2); flex-wrap: wrap; }
+.lg-guide__chapter-head h3 { margin: 0; font-size: 17px; color: var(--lg-brand); }
+.lg-guide__intro { font-style: italic; color: #374151; }
+.lg-guide__section { border: 1px solid var(--lg-bd); border-radius: var(--lg-r-md); padding: var(--lg-sp-3) var(--lg-sp-4); margin: var(--lg-sp-3) 0; }
+.lg-guide__section-head { display: flex; justify-content: space-between; align-items: center; gap: var(--lg-sp-2); flex-wrap: wrap; }
+.lg-guide__section-head h4 { margin: 0; font-size: 15px; color: #1f4d78; }
+.lg-guide__section p { margin: 6px 0; line-height: 1.5; }
+.lg-guide__section ul, .lg-guide__section ol { margin: 2px 0 8px 20px; padding: 0; }
+.lg-guide__section li { margin: 2px 0; line-height: 1.45; }
+.lg-guide__label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #6b7280; margin-top: 8px; }
+.lg-guide__checks { list-style: none; margin-left: 0 !important; }
+.lg-guide__checks label { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
+.lg-guide__checks input { margin-top: 3px; }
+.lg-guide__tips { background: #fffbe6; border-left: 3px solid #d4a017; padding: 4px 10px; margin-top: 8px; border-radius: 0 6px 6px 0; }
+.lg-guide__count { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: #e5e7eb; }
+.lg-guide__count--done { background: #dcfce7; color: #14532d; font-weight: 700; }
+.lg-guide__printframe { position: fixed; right: 0; bottom: 0; width: 0; height: 0; border: 0; }
+.lg-guide__step { margin: var(--lg-sp-2) 0 var(--lg-sp-3); }
+.lg-guide__step-toggle { font-weight: 600; }
+.lg-guide__step-body { border-left: 3px solid var(--lg-brand); padding-left: var(--lg-sp-3); margin-top: var(--lg-sp-2); }
+.lg-guide__launch { display: flex; justify-content: space-between; align-items: center; gap: var(--lg-sp-3); flex-wrap: wrap; border: 1px solid var(--lg-brand); border-radius: var(--lg-r-md); padding: var(--lg-sp-3) var(--lg-sp-4); margin-bottom: var(--lg-sp-4); background: rgba(15, 94, 99, .05); }

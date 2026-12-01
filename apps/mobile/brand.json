@@ -1,0 +1,35 @@
+{
+  "_what_this_file_is": "Your council's brand for the iConciergeCRM RESIDENT APP. Edit it in Notepad, save it, then close the RESIDENT APP window and start it again. Every setting below is optional: leave one empty and iConciergeCRM uses its own. Keep the quotes and the commas exactly as they are, or this file will not load (if that happens the RESIDENT APP window says so and starts with the default brand, so nothing breaks).",
+
+  "_where_the_brand_really_comes_from": "The staff app, under Administration, Council Identity, Brand. That is the one place a brand can be set without opening any files, and it is also what rate notices, certificates and emails are printed in, so it is the one that wins. This file is the fallback used before the server has answered, when it cannot be reached, and during an install before a council has been set up. If you have set a brand in the staff app and this file disagrees, the staff app wins.",
+
+  "_colour": "The ONE colour your council uses, as a six digit hex value such as #003b5c. Everything else (hover states, borders, the readable text colour on top of it) is worked out from this one value. The spelling color is accepted too.",
+  "colour": "",
+
+  "_councilName": "Your council's full published name, for example Riverina Shire Council. It appears on the sign in screen, on the home screen and in the prompt a resident sees when their phone offers to install the app.",
+  "councilName": "",
+
+  "_shortName": "Optional. A short form for the label under the app's icon on a resident's home screen, for example Riverina. Left empty, iConciergeCRM shortens the full name itself.",
+  "shortName": "",
+
+  "_logo": "Optional. Just the file name, never a path, for example logo.png. Put the image itself in the pwa folder beside this one (apps\\mobile\\pwa\\), and use a .png, .svg or .webp. If the file is not there, iConciergeCRM says so in the RESIDENT APP window and carries on with no logo, rather than showing a broken image to every resident. A logo uploaded in the staff app beats this one.",
+  "logo": "",
+
+  "_contact": "How a resident reaches you. Seventeen screens in the app end with something like 'please contact the council', and the app has no way of knowing your phone number unless you put it here. Whatever you fill in appears under 'Contact the council' in the app's menu, and the phone number is tappable so a resident on a phone can ring you from the screen. Every line is optional: leave one empty and the app simply does not show that row. Nothing is invented and nothing is guessed.",
+  "contact": {
+    "_phone": "Your main number, written the way you publish it, for example 02 6770 3600. The app strips the spaces when it dials.",
+    "phone": "",
+    "_email": "Your general enquiries address, for example council@example.nsw.gov.au. If it does not look like an email address the RESIDENT APP window says so and leaves it out.",
+    "email": "",
+    "_address": "Your customer service counter, for example 135 Rusden Street, Armidale NSW 2350.",
+    "address": "",
+    "_hours": "When that counter is open, for example Monday to Friday, 9am to 4pm.",
+    "hours": "",
+    "_web": "Your website, for example www.example.nsw.gov.au.",
+    "web": ""
+  },
+
+  "_the_staff_website_too": "The staff website has its own copy of this file at apps\\web\\brand.json, with the same keys. Set both, or set the brand once in the staff app and neither matters.",
+
+  "_upgrading": "This file is yours, not ours. When you move to a new build, copy it into the new folder along with local-config.ps1, local-network.ps1 and local-brand.ps1. See UPDATE-AND-VERIFY.txt."
+}

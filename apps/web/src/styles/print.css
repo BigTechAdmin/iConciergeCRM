@@ -1,0 +1,44 @@
+/* =============================================================================
+ * print.css: what a printed screen looks like (S2).
+ *
+ * A4, with the menu, the open-screen tabs, the toolbars, the filter row, the
+ * pager and the floating buttons left out, so a register or a record prints as
+ * the information on it. A register's scroll box gives up its height so every
+ * row on the page prints rather than the ones that happened to be scrolled into
+ * view, the header row repeats on each sheet, and a row is never split across
+ * two sheets.
+ *
+ * Documents the product produces for printing (rate notices, certificates, the
+ * print sheets opened by openPrintSheet) have their own layouts and are not
+ * affected: they open in a document of their own.
+ * ===========================================================================*/
+@page { size: A4; margin: 15mm 12mm 15mm 12mm; }
+
+@media print {
+  html, body { background: #fff !important; }
+  .lg-sidebar, .lg-open-tabs, .lg-skip, .lg-toolbar, .lg-pager, .lg-filterrow,
+  .lg-noprint, [data-noprint] { display: none !important; }
+
+  /* The shell becomes one plain column. */
+  .lg-shell { display: block !important; background: #fff !important; min-height: 0 !important; }
+  #lg-main { padding: 0 !important; }
+  .lg-screen, .lg-app {
+    margin: 0 !important; max-width: none !important; border: none !important;
+    border-radius: 0 !important; box-shadow: none !important;
+  }
+
+  /* Registers print every row, with the header on each sheet. */
+  .lg-gridwrap { max-height: none !important; overflow: visible !important; }
+  .lg-gridwrap thead th { position: static !important; }
+  thead { display: table-header-group; }
+  tr, img, svg { break-inside: avoid; page-break-inside: avoid; }
+  td.lg-cellreg { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
+  /* The row menu column (the ⋯ pinned to the right edge) does nothing on
+     paper and, pinned, it prints over the last column of text. */
+  .lg-gridwrap :is(th, td)[style*="position: sticky"][style*="right: 0"], .lg-gridwrap :is(th, td).lg-sticky-right { display: none !important; }
+
+  /* Colour that carries meaning still prints. */
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  /* Links print as their text; nobody can press a sheet of paper. */
+  a { color: inherit !important; text-decoration: none !important; }
+}

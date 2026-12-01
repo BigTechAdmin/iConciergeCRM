@@ -1,0 +1,10 @@
+{
+  "note": "Written by package.sh. The identity of what is in this copy of LGERP. Do not hand-edit: build-manifest.txt is hashed to produce `id`, and db/buildid.js --verify checks the two against each other.",
+  "id": "fb4f7488fd5a",
+  "manifestSha256": "fb4f7488fd5a05994c56981f156107645cd01c9f950c693b3e3456c8bdc9d396",
+  "apiBuild": "crm-2026-11-66",
+  "files": 4311,
+  "bytes": 107309854,
+  "scripts": "UNSIGNED (no code-signing certificate configured)",
+  "packagedAt": "2026-11-30T23:19:10.173Z"
+}

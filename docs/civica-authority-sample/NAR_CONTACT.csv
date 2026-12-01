@@ -1,0 +1,10 @@
+NAR_NO,CONTACT_TYPE,VALUE,IS_PREFERRED
+10001,EMAIL,h.okonkwobell@example.com,Y
+10001,MOBILE,0412 555 101,Y
+10002,PHONE,02 6772 5550,Y
+10003,EMAIL,des.faulkner@example.net,Y
+10004,EMAIL,accounts@wattlebrook.example.com,Y
+10004,FAX,02 9635 5559,
+10005,MOBILE,0433 555 772,Y
+10007,EMAIL,t.wierzbicki@example.org,Y
+10009,EMAIL,secretary@northsidenetball.example.org,Y

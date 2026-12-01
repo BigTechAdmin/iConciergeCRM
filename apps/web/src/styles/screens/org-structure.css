@@ -1,0 +1,50 @@
+/* Build 35: the organisation structure editor, tree and restructures (OrgStructurePanels.tsx). */
+.lg-org-editor__toolbar { display: flex; flex-wrap: wrap; gap: var(--lg-space-2, 8px); align-items: flex-end; }
+.lg-org-editor__structure { min-width: 260px; }
+.lg-org-editor__tree { border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); }
+.lg-org-editor__row { display: flex; align-items: center; gap: var(--lg-space-2, 8px); padding: 8px 12px; border-top: 1px solid var(--lg-line); background: var(--lg-white); }
+.lg-org-editor__row--dragging { opacity: 0.5; }
+.lg-org-editor__drop--on { outline: 2px dashed var(--lg-brand); outline-offset: -2px; background: var(--lg-brand-wash, var(--lg-grey-25-4)); }
+.lg-org-editor__drop-top { min-height: 6px; font-size: var(--lg-fs-sm); color: var(--lg-mut); text-align: center; }
+.lg-org-editor__grip { cursor: grab; color: var(--lg-mut); user-select: none; }
+.lg-org-editor__toggle { border: 1px solid var(--lg-line); background: var(--lg-white); border-radius: 4px; width: 26px; height: 26px; cursor: pointer; line-height: 1; }
+.lg-org-editor__toggle-space { display: inline-block; width: 26px; }
+.lg-org-editor__name { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.lg-org-editor__meta { display: flex; flex-wrap: wrap; gap: var(--lg-space-2, 8px); align-items: center; font-size: var(--lg-fs-xs, 12px); color: var(--lg-mut); }
+.lg-org-editor__link { background: none; border: none; color: var(--lg-brand); font-weight: 700; font-size: var(--lg-fs-sm); cursor: pointer; padding: 4px 6px; white-space: nowrap; }
+.lg-org-editor__link--danger { color: var(--lg-danger-text); }
+.lg-org-editor__inline { padding: 0 12px 12px; border-top: 1px solid var(--lg-line); }
+.lg-org-editor__form { border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); padding: var(--lg-space-3, 12px); background: var(--lg-grey-25-4, var(--lg-white)); margin: var(--lg-space-2, 8px) 0; }
+.lg-org-editor__form-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--lg-space-2, 8px); margin-bottom: var(--lg-space-2, 8px); }
+.lg-org-editor__history { border-left: 3px solid var(--lg-line); padding: 6px 10px; display: flex; flex-direction: column; gap: 4px; }
+/* Indentation by level: 32px a level, with a guide line, so eight levels stay readable. */
+.lg-org-depth-0 { padding-left: 12px; }
+.lg-org-depth-1 { padding-left: 44px; box-shadow: inset 30px 0 0 -28px var(--lg-line); }
+.lg-org-depth-2 { padding-left: 76px; box-shadow: inset 62px 0 0 -60px var(--lg-line); }
+.lg-org-depth-3 { padding-left: 108px; box-shadow: inset 94px 0 0 -92px var(--lg-line); }
+.lg-org-depth-4 { padding-left: 140px; box-shadow: inset 126px 0 0 -124px var(--lg-line); }
+.lg-org-depth-5 { padding-left: 172px; box-shadow: inset 158px 0 0 -156px var(--lg-line); }
+.lg-org-depth-6 { padding-left: 204px; box-shadow: inset 190px 0 0 -188px var(--lg-line); }
+.lg-org-depth-7 { padding-left: 236px; box-shadow: inset 222px 0 0 -220px var(--lg-line); }
+.lg-org-levels { border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); padding: var(--lg-space-3, 12px); margin: var(--lg-space-2, 8px) 0; }
+.lg-org-levels__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--lg-space-2, 8px); margin-bottom: var(--lg-space-2, 8px); }
+.lg-org-tree__row { display: flex; align-items: center; gap: var(--lg-space-3, 12px); padding-top: 10px; padding-bottom: 10px; padding-right: 18px; border-top: 1px solid var(--lg-line); }
+.lg-org-tree__badge { width: 30px; height: 30px; border-radius: 8px; background: var(--lg-brand); color: var(--lg-white); display: flex; align-items: center; justify-content: center; font-size: var(--lg-fs-xs, 12px); font-weight: 800; flex-shrink: 0; }
+.lg-org-tree__count { font-size: var(--lg-fs-sm); color: var(--lg-mut); white-space: nowrap; }
+.lg-org-tree__empty { padding-top: 8px; padding-bottom: 8px; font-size: var(--lg-fs-sm); color: var(--lg-mut); border-top: 1px solid var(--lg-line); }
+.lg-org-tree__tools { padding: 8px 18px 0; }
+.lg-org-preview { border: 1px solid var(--lg-line); border-radius: var(--lg-radius, 6px); margin-top: var(--lg-space-2, 8px); }
+.lg-org-asat { display: flex; gap: var(--lg-space-2, 8px); align-items: flex-end; flex-wrap: wrap; }
+@media (max-width: 760px) { .lg-org-levels__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.lg-structures-howto { margin: 8px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.lg-org-change { white-space: normal; overflow-wrap: anywhere; }
+
+/* Build 58 (Changes v18): one Org Structure screen; buttons lined up. */
+.lg-org-toolbar { display: flex; justify-content: flex-end; align-items: flex-end; gap: 8px; flex-wrap: wrap; }
+.lg-org-toolbar .lg-label { margin: 0; }
+.lg-org-toolbar .lg-btn--ghost { min-height: 38px; }
+.lg-structure-card__actions { display: grid; grid-template-columns: 1fr; gap: 8px; min-width: 130px; }
+.lg-structure-card__actions .lg-btn--ghost { width: 100%; text-align: center; }
+.lg-org-editor__row { flex-wrap: nowrap; }
+.lg-org-editor__name { flex: 1 1 auto; min-width: 0; }
+.lg-org-editor__link { flex: 0 0 auto; white-space: nowrap; min-width: 68px; text-align: center; }

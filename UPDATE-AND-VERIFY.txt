@@ -1,0 +1,304 @@
+LGERP - UPGRADING A LIVE INSTALL, AND PROVING IT WORKED
+=======================================================
+For the council IT person doing this, probably in a hurry, probably out of
+hours. Read section 1, then follow section 3. Everything else is here for when
+something does not go the way it should.
+
+Print this. If the upgrade goes wrong, the screen you would read it on is the
+one that is broken.
+
+
+1. THE ONE THING TO UNDERSTAND FIRST
+------------------------------------
+There is NO undo for a database change in LGERP.
+
+Migrations are forward-only. `db\run.js` applies `db\migrations\*.sql` in
+filename order, records each one in the table `public.schema_migrations`, and
+has no command that removes one. There are no "down" files. There is no
+`revert`. (`run.js reset` is not a rollback - it destroys every schema and
+rebuilds them empty.)
+
+So "keep the old folder" is NOT a rollback. It rolls back the code and leaves
+the new build's schema changes sitting in your live database, where the old code
+does not expect them.
+
+A real rollback is two things done together:
+
+    1. restore the database from a backup taken BEFORE the upgrade, and
+    2. run the old folder's code against it.
+
+Which means: an upgrade that does not take a backup first has no rollback at
+all. That is why `Upgrade.bat` takes one itself, and stops - changing nothing -
+if it cannot.
+
+WHAT A ROLLBACK COSTS. Everything recorded between the backup and the moment you
+roll back: requests lodged, bookings made, payments receipted, minutes edited.
+There is no version of this that does not have that cost. If the new build has
+been live for a working day, weigh a rollback against fixing forward.
+
+WHAT IS SAFE FROM ALL OF IT. The encryption keyring
+(`%PROGRAMDATA%\LGERP\secret-keyring.json`) is outside the install folder on
+purpose, is not in the database backup, and is not touched by an upgrade or a
+rollback. See section 6.
+
+
+2. BEFORE YOU START (10 minutes, do not skip)
+---------------------------------------------
+[ ] You have the new LGERP.zip and somewhere to extract it - a FRESH, EMPTY
+    folder. Never extract over the top of a working install: stale files
+    survive, and you destroy the folder you would have rolled back to.
+    Good:  C:\LGERP-2026-09-05      Bad:  extracting into C:\LGERP
+[ ] You know where the current install is (the folder with local-config.ps1).
+[ ] PostgreSQL is running and you can reach it - run Check-Database.bat in the
+    OLD folder. If that fails, fix it before upgrading, not during.
+[ ] `pg_dump` and `pg_restore` are on this PC. They ship with PostgreSQL, in a
+    folder like C:\Program Files\PostgreSQL\16\bin. Backup.bat will find them
+    there even if they are not on PATH.
+[ ] There is disk space for another database dump.
+[ ] You have a copy of the keyring file somewhere OTHER than the backups
+    folder. Section 6. It is the only thing a database restore cannot replace.
+[ ] Staff know the system is going down. Nobody should be typing into it.
+[ ] Write these down now, on paper:
+        old folder  ................................................
+        new folder  ................................................
+        old build   ....................  (http://localhost:3000/health)
+        new build   ....................  (new folder, apps\api\src\version.ts)
+
+
+3. THE UPGRADE
+--------------
+    1. Extract the new LGERP.zip into the fresh empty folder.
+
+    2. In the NEW folder, right-click Upgrade.bat -> "Run as administrator".
+       (Administrator is needed if your system starts at boot, which on a
+       council server it should.)
+
+    3. Answer three questions:
+         - where the old folder is;
+         - whether the old install was a real council install or an evaluation
+           (real council is the default and is almost always right - it decides
+           only whether sample data is loaded by any NEW seed this build adds);
+         - press Enter to confirm the old system is closed.
+
+    4. Wait. It does, in this order: check the package is complete, check the
+       keyring, copy your settings across, stop the old system, TAKE A BACKUP,
+       apply migrations and reference data, start the new build, verify it.
+
+    5. Read the last box it prints. Green "VERIFIED" means the new build is
+       running and the database matches it.
+
+    6. Then do the part no script can do: sign in, open two or three registers
+       you use every day, and check the most recent records you expect are
+       actually there.
+
+    7. Keep the old folder AND the backup for at least a week. Together they are
+       your rollback; separately, neither is.
+
+
+4. PROVING IT (this is not optional)
+------------------------------------
+Upgrade.bat does all four and prints the result. Do them by hand if you want to
+check for yourself, or if you upgraded some other way.
+
+  a) THE BUILD THAT IS RUNNING
+     Open  http://localhost:3000/health
+     You should see  "build":"<the new build id>"
+     If it shows the OLD id, the old server never actually stopped. That is the
+     single most common cause of "the update did not work". Close every LGERP
+     window (SERVER, WEBSITE, RESIDENT APP), or stop the LGERP background
+     tasks (schtasks /end /tn "LGERP API", and the other two), then start again
+     from the NEW folder.
+     Start.bat now checks this for you. It records which build is answering
+     BEFORE it starts anything, and if the same build is still answering
+     afterwards it says so in red and does NOT report success, because that
+     means nothing new started. The new SERVER window will have stopped with a
+     message saying the port is already in use.
+
+  a2) THE FOLDER IS THE ONE THAT WAS DELIVERED
+     On the same page, look at  "packageCheck"
+        "matches"  every shipped file is exactly as it left us, which is what
+                   you want.
+        "checking" the check was still running. Refresh the page.
+        "differs"  at least one file does not match, and "packageChangedCount"
+                   says how many. Almost always this is a new zip extracted ON
+                   TOP OF an old folder, which leaves a mixture of two builds:
+                   files that are no longer in the new release stay behind, and
+                   what you are running matches no release at all. Extract the
+                   zip again into a NEW, EMPTY folder and copy your own files
+                   across (section 7 step 5). Start.bat prints this warning in
+                   its own window too, so you do not have to go looking for it.
+
+  b) THE DATABASE VERSION
+     Upgrade.bat compares the number of rows in public.schema_migrations with
+     the number of .sql files in db\migrations. They must match.
+     By hand:  Check-Database.bat  in the new folder.
+
+  c) THE BOOT-TIME TASKS
+     Open TASK SCHEDULER - not the Services app. LGERP starts at boot with
+     three SCHEDULED TASKS, not Windows services (SERVICE.md says why: an
+     antivirus deleted a customer's download over the service wrapper the old
+     mechanism shipped). There should be three, all Running:
+        LGERP API            LGERP Web            LGERP Resident App
+     From a command prompt:  schtasks /query /tn "LGERP API"
+     "Ready" means registered but NOT currently running - only "Running" means
+     the server is up.
+     If "LGERP Resident App" is missing, the resident app is not auto-starting
+     and will disappear at the next reboot with nothing on the staff side
+     looking wrong. Run Install-Service.bat as administrator from the new
+     folder.
+     If you are upgrading from a build before ai-nlu-2026-08-27e, also check the
+     Services app is now EMPTY of LGERP entries - Uninstall-Service.bat removes
+     the old services, and one left behind would fight the new tasks for ports
+     3000, 5173 and 8081.
+
+  d) THE RESIDENT APP
+     Open  http://localhost:8081  and check it loads, in your council's colour
+     and name.
+
+  To re-run all of these later:   Upgrade.bat -VerifyOnly
+
+
+5. WHEN IT GOES WRONG - FIND YOUR BRANCH
+----------------------------------------
+Match the line you saw.
+
+  "STOPPED: the keyring would be destroyed by this upgrade"
+      Somebody moved the keyring inside an install folder. NOTHING HAS BEEN
+      CHANGED. Copy it to %PROGRAMDATA%\LGERP\secret-keyring.json, remove the
+      LGERP_SECRET_KEY_FILE line pointing at the old place, and run Upgrade.bat
+      again. Section 6.
+
+  "STOPPED: an upgrade without a backup has no rollback, so it does not start"
+      The backup failed. NOTHING HAS BEEN CHANGED - the database and the old
+      folder are exactly as they were. Start the old system again and it is as
+      if you never began. Usual causes: PostgreSQL not running, a wrong password
+      in local-config.ps1, pg_dump not installed, or the disk is full.
+
+  "This copy of LGERP is incomplete"
+      The extract was truncated, or it hit Windows' 260-character path limit.
+      Nothing has been changed. Extract the zip again into a fresh empty folder
+      closer to the root of the drive (C:\LGERP-new, not somewhere deep).
+
+  "A MIGRATION FAILED"
+      This is the serious one. Each migration runs in its own transaction, so
+      the one that failed was rolled back - but the migrations before it were
+      applied and CANNOT be un-applied. Your database is now between two builds.
+      DO NOT start either build against it. Run Rollback.bat.
+      Then send the error text and upgrade-state.json to support.
+
+  "Loading reference data failed"
+      The schema is up to date; some reference data may be missing. Less
+      serious. Read the error. If you cannot resolve it, Rollback.bat.
+
+  Verification says the build id is wrong
+      The old server is still running somewhere. Close every LGERP window, stop
+      every LGERP service, check Task Manager for leftover `node` processes,
+      then start from the new folder and run  Upgrade.bat -VerifyOnly.
+
+  Verification says the database is BEHIND this build
+      Migrations did not all apply. Run Check-Database.bat and read the error.
+      If it is not obvious, Rollback.bat.
+
+  It all worked, but something is wrong in the app
+      Do not reach for Rollback.bat first. Check two or three registers, get a
+      screenshot and the exact steps, and decide whether the fault is worth
+      losing the day's work. A rollback is a data-loss event.
+
+  ROLLING BACK
+      In the NEW folder, right-click Rollback.bat -> "Run as administrator".
+      It reads upgrade-state.json (written before anything was changed) and:
+        1. removes whatever starts the new folder at boot (the scheduled
+           tasks, and any old Windows service still registered);
+        2. restores the pre-upgrade backup over the live database (Restore.bat
+           asks you to confirm twice - that is correct, not a fault);
+        3. sets the OLD folder to start at boot again;
+        4. checks http://localhost:3000/health now shows the OLD build id.
+      Then tell staff exactly what window of work was lost.
+
+      If there is no upgrade-state.json (you upgraded by hand), do the same four
+      steps yourself. You need BOTH the old folder and a dump from before the
+      upgrade; with only one of them you do not have a rollback.
+
+
+6. THE KEYRING - WHY AN UPGRADE CANNOT LOSE IT
+----------------------------------------------
+One file decrypts five things in the database - the single sign-on client
+secret, every staff member's authenticator seed, the outgoing mail password and
+Graph client secret, the AI provider key, and the Web Push private key - plus,
+if you have turned that on, every attachment.
+
+    Windows:  %PROGRAMDATA%\LGERP\secret-keyring.json   (C:\ProgramData\LGERP\)
+    Or wherever LGERP_SECRET_KEY_FILE points.
+
+It is outside the install folder ON PURPOSE, exactly so that extracting a new
+build - or deleting the old folder once everything works - cannot destroy it.
+
+  * Upgrade.bat never writes to it, moves it or deletes it. It only looks.
+  * Upgrade.bat REFUSES TO RUN if the keyring is inside either install folder,
+    because that is the one arrangement an upgrade destroys - and the symptom
+    would be email and single sign-on quietly failing weeks later, long after
+    the folder left anybody's recycle bin.
+  * Rollback.bat does not touch it either. If you rotated the key after
+    upgrading, the rotation kept the previous key, so a restored older database
+    still decrypts.
+  * It is NOT in the database backup, and it must not be kept with the backups.
+    A key filed beside the ciphertext protects nothing.
+
+So: one copy on the server where it is, and one copy in the safe or the password
+manager. Do that before your first upgrade, not after your first incident.
+RUNBOOK sections 7.1 and 8.1.
+
+
+7. IF YOU ARE NOT USING Upgrade.bat
+-----------------------------------
+The same procedure, by hand. The order is the whole point.
+
+    1. Close every LGERP window, and stop and REMOVE the boot-time tasks FROM
+       THE OLD FOLDER (Uninstall-Service.bat - a scheduled task records the full
+       path of the script it runs, so one removed from the wrong copy stays
+       registered and keeps pointing at a folder you are about to abandon).
+       That script removes the old node-windows SERVICES too, if this PC has
+       them from a build before ai-nlu-2026-08-27e.
+    2. In the old folder: Backup.bat. Confirm a new .dump file appeared in
+       .\backups and write down its full path. If no new file appeared, STOP.
+    3. Note the old build id from apps\api\src\version.ts, and the row count of
+       public.schema_migrations.
+    4. Extract the new zip into a fresh empty folder.
+    5. Copy from old to new: local-config.ps1, local-network.ps1,
+       local-brand.ps1, apps\web\brand.json, apps\mobile\brand.json, and any
+       logo you put into apps\mobile\pwa\ or apps\web\dist\.
+       The two brand.json files SHIP with every build, as a template with every
+       key present and empty. So the new folder already has one, and copying
+       yours over the top of it is right: that is your council's brand and the
+       template is not. If you never edited yours, there is nothing to carry and
+       you can leave the new template alone. The other three files are created
+       on your PC by Setup.bat and Configure-Network.bat and never ship, so if
+       one of them is missing from the old folder it was simply never used.
+    6. In the new folder's db\ :   node run.js migrate
+       then                        node run.js seed --clean
+       (drop --clean only if this is an evaluation install with sample data in
+       it - on a real council it would add invented ratepayers to a live
+       register).
+    7. In the new folder: Install-Service.bat as administrator (or Start.bat and
+       Start-Resident-App.bat).
+    8. Verify with section 4. All four checks.
+
+Do NOT use Setup.bat to upgrade. It works, but it re-asks for the database
+password and rewrites local-config.ps1 wholesale, which is an easy way to break
+a working connection at the worst possible moment.
+
+
+8. WHERE TO FIND THINGS
+-----------------------
+  Build id, running        http://localhost:3000/health
+  Build id, in a folder    apps\api\src\version.ts
+  Upgrade record           upgrade-state.json (new folder), and
+                           last-upgrade.json beside the dumps
+  Backups                  .\backups  (14 kept; copy them OFF this machine)
+  Backup evidence          last-backup.json beside the dumps, and
+                           Administration -> System Health
+  Background task logs     logs\lgerp-api.log, logs\lgerp-web.log,
+                           logs\lgerp-resident.log
+  Starting at boot         SERVICE.md
+  Everything operational   RUNBOOK.md
+  What is still open       GO-LIVE.md

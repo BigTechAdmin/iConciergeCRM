@@ -1,0 +1,4 @@
+name,email,phone,abn,categoryCode,termsDays,openingBalance
+Acme Contractors Pty Ltd,accounts@acme.example,02 9000 0000,11222333444,COMMERCIAL,30,2500.00
+Riverbank Cafe,,0400 000 000,,SUNDRY,14,480.25
+Northern Districts Football Club,treasurer@ndfc.example,,,SUNDRY,30,1250.00
